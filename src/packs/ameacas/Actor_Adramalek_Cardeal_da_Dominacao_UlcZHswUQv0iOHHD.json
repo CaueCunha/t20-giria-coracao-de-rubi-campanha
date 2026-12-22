@@ -93,10 +93,10 @@
     },
     "attributes": {
       "nd": "20",
-      "cd": 49,
+      "cd": 51,
       "pv": {
-        "value": 1200,
-        "max": 1200,
+        "value": 1680,
+        "max": 1680,
         "temp": 0,
         "min": 0
       },
@@ -171,12 +171,12 @@
       "tipo": "mon",
       "raca": "Lefeu",
       "resistencias": "fortificação 25%, resistência a magia +5",
-      "ataquescac": "Lâmina Carmesim +45 (4d6+40, 16, mais 1d6 matéria vermelha).",
+      "ataquescac": "Lâmina Carmesim +47 (4d6+42, 16, mais 1d6 matéria vermelha).",
       "ataquesad": "",
       "equipamento": "Lâmina Carmesim (montante aumentado de matéria vermelha, certeira, cruel, precisa, ameaçadora e magnífica), couraça de matéria vermelha.",
       "tesouro": "Nenhum.",
       "biography": {
-        "value": "<p style=\"text-align:justify\">Outrora Velk, o Galo Louco, guerreiro humano da Companhia Rubra de Reynard, capturado e corrompido na incursão deles. Máquina de morte: sempre ataca quem mais o feriu na rodada anterior (ou o mais próximo). Não dialoga. Parte 3, Cena 3. Ao cair, vira pó e deixa a Essência da Dominação (pirâmide alaranjada).</p>",
+        "value": "<p><b>Ficha para 6 personagens:</b> PV 1680 (livro: 1200), +2 em testes e dano e CD 51 (livro: 49).</p><p style=\"text-align:justify\">Outrora Velk, o Galo Louco, guerreiro humano da Companhia Rubra de Reynard, capturado e corrompido na incursão deles. Máquina de morte: sempre ataca quem mais o feriu na rodada anterior (ou o mais próximo). Não dialoga. Parte 3, Cena 3. Ao cair, vira pó e deixa a Essência da Dominação (pirâmide alaranjada).</p>",
         "public": ""
       },
       "origem": "",
@@ -466,7 +466,7 @@
       },
       "fort": {
         "treinado": false,
-        "outros": 9,
+        "outros": 11,
         "custom": false,
         "label": "",
         "atributo": "con",
@@ -496,7 +496,7 @@
       },
       "inic": {
         "treinado": false,
-        "outros": 8,
+        "outros": 10,
         "custom": false,
         "label": "",
         "atributo": "des",
@@ -556,7 +556,7 @@
       },
       "luta": {
         "treinado": false,
-        "outros": 19,
+        "outros": 21,
         "custom": false,
         "label": "",
         "atributo": "for",
@@ -586,7 +586,7 @@
       },
       "perc": {
         "treinado": false,
-        "outros": 11,
+        "outros": 13,
         "custom": false,
         "label": "",
         "atributo": "sab",
@@ -606,7 +606,7 @@
       },
       "pont": {
         "treinado": false,
-        "outros": 0,
+        "outros": 2,
         "custom": false,
         "label": "",
         "atributo": "des",
@@ -616,7 +616,7 @@
       },
       "refl": {
         "treinado": false,
-        "outros": 7,
+        "outros": 9,
         "custom": false,
         "label": "",
         "atributo": "des",
@@ -646,7 +646,7 @@
       },
       "vont": {
         "treinado": false,
-        "outros": 8,
+        "outros": 10,
         "custom": false,
         "label": "",
         "atributo": "sab",
@@ -758,10 +758,11 @@
     "giriarpg-coracao-de-rubi": {
       "ato": "patamar4",
       "antigo": "patamar4-ameacas",
-      "assinatura": "1f2a6013",
+      "assinatura": "bc81a564",
       "assinaturas": [
         "85272762",
-        "1f2a6013"
+        "1f2a6013",
+        "bc81a564"
       ]
     }
   },
@@ -823,7 +824,7 @@
             "type": "dano",
             "parts": [
               [
-                "4d6+40",
+                "4d6+42",
                 "corte",
                 ""
               ],
@@ -996,7 +997,7 @@
       "img": "systems/tormenta20/icons/poderes/ameacas/magias.webp",
       "system": {
         "description": {
-          "value": "<p style=\"text-align:justify\">Usa uma habilidade da qual tenha sido alvo desde o início do seu turno anterior, com os parâmetros originais, mas CD 49.</p>",
+          "value": "<p style=\"text-align:justify\">Usa uma habilidade da qual tenha sido alvo desde o início do seu turno anterior, com os parâmetros originais, mas CD 51.</p>",
           "unidentified": ""
         },
         "source": "Coração de Rubi — Horizonte de Sangue",
@@ -1062,7 +1063,7 @@
       "img": "icons/magic/defensive/shield-barrier-glowing-triangle-red.webp",
       "system": {
         "description": {
-          "value": "<p style=\"text-align:justify\">Escudo elemental (role 1d4 no início do combate e sempre que se reformar: 1 ácido, 2 eletricidade, 3 fogo, 4 frio). Com o escudo ativo, Adramalek é imune a todo dano exceto o do tipo escolhido e, no início de cada turno, causa 10d10 desse tipo em todas as criaturas em alcance curto (Ref CD 49 reduz à metade). O escudo some se ele sofrer 50 de dano do tipo escolhido e volta duas rodadas depois.</p>",
+          "value": "<p style=\"text-align:justify\">Escudo elemental (role 1d4 no início do combate e sempre que se reformar: 1 ácido, 2 eletricidade, 3 fogo, 4 frio). Com o escudo ativo, Adramalek é imune a todo dano exceto o do tipo escolhido e, no início de cada turno, causa 10d10+2 desse tipo em todas as criaturas em alcance curto (Ref CD 51 reduz à metade). O escudo some se ele sofrer 50 de dano do tipo escolhido e volta duas rodadas depois.</p>",
           "unidentified": ""
         },
         "source": "Coração de Rubi — Horizonte de Sangue",
@@ -1108,7 +1109,7 @@
             "type": "formula",
             "parts": [
               [
-                "10d10",
+                "10d10+2",
                 "",
                 ""
               ]
@@ -1381,7 +1382,7 @@
       "img": "icons/svg/book.svg",
       "system": {
         "description": {
-          "value": "<p style=\"text-align:justify\">Criaturas que comecem o turno em alcance curto ou que vejam a criatura pela primeira vez na cena perdem 3d12 PM (Vontade CD 49 evita).</p><p class=\"cdr-ref\"><i>No sistema:</i> @UUID[Compendium.tormenta20.habilidades-de-criaturas.Item.8nFwKzbB32HSlNC5]{Insanidade da Tormenta}</p>",
+          "value": "<p style=\"text-align:justify\">Criaturas que comecem o turno em alcance curto ou que vejam a criatura pela primeira vez na cena perdem 3d12 PM (Vontade CD 51 evita).</p><p class=\"cdr-ref\"><i>No sistema:</i> @UUID[Compendium.tormenta20.habilidades-de-criaturas.Item.8nFwKzbB32HSlNC5]{Insanidade da Tormenta}</p>",
           "unidentified": ""
         },
         "source": "Coração de Rubi — Horizonte de Sangue",

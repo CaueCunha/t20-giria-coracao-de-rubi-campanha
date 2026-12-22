@@ -95,8 +95,8 @@
       "nd": "7",
       "cd": 10,
       "pv": {
-        "value": 525,
-        "max": 525,
+        "value": 735,
+        "max": 735,
         "temp": 0,
         "min": 0
       },
@@ -169,12 +169,12 @@
       "tipo": "hum",
       "raca": "Humano",
       "resistencias": "",
-      "ataquescac": "[bando] Espada bastarda +16 (2d12+30, 19).",
-      "ataquesad": "Besta pesada +22 (2d12+20, 19).",
+      "ataquescac": "[bando] Espada bastarda +18 (2d12+32, 19).",
+      "ataquesad": "Besta pesada +24 (2d12+22, 19).",
       "equipamento": "Besta pesada, escudo pesado, espada bastarda aumentada, meia armadura reforçada, virotes x10.",
       "tesouro": "Metade.",
       "biography": {
-        "value": "<p style=\"text-align:justify\">A menor unidade tática purista: dez soldados veteranos e embrutecidos liderados por um sargento. Parte 2: Cenas 2, 10 e 11, e emboscada na falha total da Caminhada pelo Inferno.</p>",
+        "value": "<p><b>Ficha para 6 personagens:</b> PV 735 (livro: 525), +2 em testes e dano.</p><p style=\"text-align:justify\">A menor unidade tática purista: dez soldados veteranos e embrutecidos liderados por um sargento. Parte 2: Cenas 2, 10 e 11, e emboscada na falha total da Caminhada pelo Inferno.</p>",
         "public": ""
       },
       "origem": "",
@@ -464,7 +464,7 @@
       },
       "fort": {
         "treinado": false,
-        "outros": 8,
+        "outros": 10,
         "custom": false,
         "label": "",
         "atributo": "con",
@@ -494,7 +494,7 @@
       },
       "inic": {
         "treinado": false,
-        "outros": 1,
+        "outros": 3,
         "custom": false,
         "label": "",
         "atributo": "des",
@@ -554,7 +554,7 @@
       },
       "luta": {
         "treinado": false,
-        "outros": 7,
+        "outros": 9,
         "custom": false,
         "label": "",
         "atributo": "for",
@@ -584,7 +584,7 @@
       },
       "perc": {
         "treinado": false,
-        "outros": 2,
+        "outros": 4,
         "custom": false,
         "label": "",
         "atributo": "sab",
@@ -604,7 +604,7 @@
       },
       "pont": {
         "treinado": false,
-        "outros": 17,
+        "outros": 19,
         "custom": false,
         "label": "",
         "atributo": "des",
@@ -614,7 +614,7 @@
       },
       "refl": {
         "treinado": false,
-        "outros": 6,
+        "outros": 8,
         "custom": false,
         "label": "",
         "atributo": "des",
@@ -644,7 +644,7 @@
       },
       "vont": {
         "treinado": false,
-        "outros": 4,
+        "outros": 6,
         "custom": false,
         "label": "",
         "atributo": "sab",
@@ -756,11 +756,12 @@
     "giriarpg-coracao-de-rubi": {
       "ato": "patamar3",
       "antigo": "patamar3-ameacas",
-      "assinatura": "e385d68a",
+      "assinatura": "8c7573da",
       "assinaturas": [
         "da6289db",
         "f62822f8",
-        "e385d68a"
+        "e385d68a",
+        "8c7573da"
       ]
     }
   },
@@ -844,7 +845,7 @@
             "type": "dano",
             "parts": [
               [
-                "2d12+30",
+                "2d12+32",
                 "corte",
                 ""
               ],
@@ -996,7 +997,7 @@
             "type": "dano",
             "parts": [
               [
-                "2d12+20",
+                "2d12+22",
                 "perfuracao",
                 ""
               ],

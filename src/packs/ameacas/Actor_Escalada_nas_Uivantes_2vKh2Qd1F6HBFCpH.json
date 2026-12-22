@@ -9,7 +9,7 @@
     },
     "detalhes": {
       "goal": "<p style=\"text-align:justify\"><b>Parte 4, Cenas 3 e 5.</b></p><p style=\"text-align:justify\">Chegar a Korm e depois ao santuário de Beluhga. Roupas de frio de Kirima: +5 em Fortitude contra frio.</p>",
-      "effects": "<p style=\"text-align:justify\"><b>Trilha até Korm:</b> Fortitude CD 20 ou @STATUS[fatigado] até o fim da cena. Depois, emboscada de 4 vermes do gelo larva no platô congelado.</p><p style=\"text-align:justify\"><b>Subida:</b> [[/r 4d8[frio]]] de frio e @STATUS[fatigado] (Fort CD 25 evita).</p><p style=\"text-align:justify\"><b>Tempestade:</b> cada um faz Atletismo CD 25 (+5 pelo equipamento de segurança); quem falha escorrega e sofre [[/r 10d6[impacto]]]. Reflexos CD 25 segura o companheiro da frente, com –2 no próprio Atletismo.</p>",
+      "effects": "<p style=\"text-align:justify\"><b>Trilha até Korm:</b> Fortitude CD 20 ou @STATUS[fatigado] até o fim da cena. Depois, emboscada de 6 vermes do gelo larva (livro: 4) no platô congelado.</p><p style=\"text-align:justify\"><b>Subida:</b> [[/r 4d8[frio]]] de frio e @STATUS[fatigado] (Fort CD 25 evita).</p><p style=\"text-align:justify\"><b>Tempestade:</b> cada um faz Atletismo CD 25 (+5 pelo equipamento de segurança); quem falha escorrega e sofre [[/r 10d6[impacto]]]. Reflexos CD 25 segura o companheiro da frente, com –2 no próprio Atletismo.</p>",
       "actions": "<p style=\"text-align:justify\">Kirima cobra T$ 100 por dia (comida e equipamento) e vende as roupas de frio por T$ 30. Defina a ordem de marcha: há passagens estreitas.</p>"
     }
   },
@@ -23,9 +23,10 @@
     "giriarpg-coracao-de-rubi": {
       "ato": "patamar2",
       "antigo": "patamar2-ameacas",
-      "assinatura": "a2cc041e",
+      "assinatura": "7819d465",
       "assinaturas": [
-        "a2cc041e"
+        "a2cc041e",
+        "7819d465"
       ]
     }
   },

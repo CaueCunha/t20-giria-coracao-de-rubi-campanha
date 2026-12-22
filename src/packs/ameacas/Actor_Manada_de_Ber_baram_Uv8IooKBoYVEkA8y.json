@@ -93,10 +93,10 @@
     },
     "attributes": {
       "nd": "12",
-      "cd": 28,
+      "cd": 30,
       "pv": {
-        "value": 1600,
-        "max": 1600,
+        "value": 2240,
+        "max": 2240,
         "temp": 0,
         "min": 0
       },
@@ -171,12 +171,12 @@
       "tipo": "esp",
       "raca": "Elemental",
       "resistencias": "imunidade a acertos críticos e a atordoamento, cansaço, fogo, metabolismo e paralisia; vulnerabilidade a frio",
-      "ataquescac": "[bando] Marrada +36 (4d10+24 mais 6d6 fogo).",
+      "ataquescac": "[bando] Marrada +38 (4d10+26 mais 6d6 fogo).",
       "ataquesad": "",
       "equipamento": "",
       "tesouro": "Nenhum.",
       "biography": {
-        "value": "<p style=\"text-align:justify\">Uma manada de ber'baram brincando de incendiar o Parque Normandia. Parte 2, Cena 8: quem falha em Furtividade CD 28 é atacado por ela (quem passa enfrenta só um ber'baram na saída).</p>",
+        "value": "<p><b>Ficha para 6 personagens:</b> PV 2240 (livro: 1600), +2 em testes e dano e CD 30 (livro: 28).</p><p style=\"text-align:justify\">Uma manada de ber'baram brincando de incendiar o Parque Normandia. Parte 2, Cena 8: quem falha em Furtividade CD 28 é atacado por ela (quem passa enfrenta só um ber'baram na saída).</p>",
         "public": ""
       },
       "origem": "",
@@ -471,7 +471,7 @@
       },
       "fort": {
         "treinado": false,
-        "outros": 11,
+        "outros": 13,
         "custom": false,
         "label": "",
         "atributo": "con",
@@ -501,7 +501,7 @@
       },
       "inic": {
         "treinado": false,
-        "outros": 0,
+        "outros": 2,
         "custom": false,
         "label": "",
         "atributo": "des",
@@ -561,7 +561,7 @@
       },
       "luta": {
         "treinado": false,
-        "outros": 22,
+        "outros": 24,
         "custom": false,
         "label": "",
         "atributo": "for",
@@ -591,7 +591,7 @@
       },
       "perc": {
         "treinado": false,
-        "outros": 4,
+        "outros": 6,
         "custom": false,
         "label": "",
         "atributo": "sab",
@@ -611,7 +611,7 @@
       },
       "pont": {
         "treinado": false,
-        "outros": 0,
+        "outros": 2,
         "custom": false,
         "label": "",
         "atributo": "des",
@@ -621,7 +621,7 @@
       },
       "refl": {
         "treinado": false,
-        "outros": 8,
+        "outros": 10,
         "custom": false,
         "label": "",
         "atributo": "des",
@@ -651,7 +651,7 @@
       },
       "vont": {
         "treinado": false,
-        "outros": 1,
+        "outros": 3,
         "custom": false,
         "label": "",
         "atributo": "sab",
@@ -763,11 +763,12 @@
     "giriarpg-coracao-de-rubi": {
       "ato": "patamar3",
       "antigo": "patamar3-ameacas",
-      "assinatura": "37e7d6c0",
+      "assinatura": "b805da00",
       "assinaturas": [
         "b5b2fdc4",
         "a30e6caa",
-        "37e7d6c0"
+        "37e7d6c0",
+        "b805da00"
       ]
     }
   },
@@ -829,7 +830,7 @@
             "type": "dano",
             "parts": [
               [
-                "4d10+24",
+                "4d10+26",
                 "impacto",
                 ""
               ],
@@ -1002,7 +1003,7 @@
       "img": "icons/svg/upgrade.svg",
       "system": {
         "description": {
-          "value": "<p style=\"text-align:justify\">Cone de 9 m: 14d6 de fogo e em chamas (Ref CD 28 reduz à metade e evita as chamas). Recarga (movimento).</p>",
+          "value": "<p style=\"text-align:justify\">Cone de 9 m: 14d6+2 de fogo e em chamas (Ref CD 30 reduz à metade e evita as chamas). Recarga (movimento).</p>",
           "unidentified": ""
         },
         "source": "Coração de Rubi — Mentes Malignas que Planejam Destruição",
@@ -1034,7 +1035,7 @@
             "type": "dano",
             "parts": [
               [
-                "14d6",
+                "14d6+2",
                 "fogo",
                 ""
               ]
@@ -1158,7 +1159,7 @@
       "img": "icons/magic/fire/flame-burning-embers-yellow.webp",
       "system": {
         "description": {
-          "value": "<p style=\"text-align:justify\">Quando acerta a marrada em investida, explosão num raio de 6 m ao redor do alvo: 12d6 de fogo e em chamas (Ref CD 28 reduz à metade e evita as chamas). Recarga (movimento).</p>",
+          "value": "<p style=\"text-align:justify\">Quando acerta a marrada em investida, explosão num raio de 6 m ao redor do alvo: 12d6+2 de fogo e em chamas (Ref CD 30 reduz à metade e evita as chamas). Recarga (movimento).</p>",
           "unidentified": ""
         },
         "source": "Coração de Rubi — Mentes Malignas que Planejam Destruição",
@@ -1190,7 +1191,7 @@
             "type": "dano",
             "parts": [
               [
-                "12d6",
+                "12d6+2",
                 "fogo",
                 ""
               ]
@@ -1314,7 +1315,7 @@
       "img": "icons/svg/upgrade.svg",
       "system": {
         "description": {
-          "value": "<p style=\"text-align:justify\">Quando sofre dano de corte ou perfuração, criaturas adjacentes sofrem 8d6 de fogo e ficam em chamas (Ref CD 28 reduz à metade e evita as chamas).</p>",
+          "value": "<p style=\"text-align:justify\">Quando sofre dano de corte ou perfuração, criaturas adjacentes sofrem 8d6+2 de fogo e ficam em chamas (Ref CD 30 reduz à metade e evita as chamas).</p>",
           "unidentified": ""
         },
         "source": "Coração de Rubi — Mentes Malignas que Planejam Destruição",
@@ -1346,7 +1347,7 @@
             "type": "dano",
             "parts": [
               [
-                "8d6",
+                "8d6+2",
                 "fogo",
                 ""
               ]

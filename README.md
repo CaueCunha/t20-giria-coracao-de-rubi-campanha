@@ -127,6 +127,17 @@ Toda ameaça do módulo vem com o nome visível ao passar o mouse (qualquer um),
 
 Os tokens feitos para a campanha ficam em [`assets/`](assets), uma pasta por aventura (A2: Guardião de Rubi, Abominação Rubi e K), em WebP de 512 px. As originais estão no Drive, em *Coração de Rubi / 2. NPCs*. Os geradores apontam para `modules/giriarpg-coracao-de-rubi/assets/...`.
 
+## Mesa de 6 personagens
+
+O livro é escrito para 4 personagens e a mesa tem 6. O ajuste usa o dobro da regra do livro para 5 (p. 5):
+
+- **Quem luta sozinho ou lidera:** +2 em testes, dano e CD das habilidades e +40% de PV. Defesa, cura acelerada, RD e perda de PM não mudam. Os geradores guardam os números do livro; [`tools/ajuste-mesa.mjs`](tools/ajuste-mesa.mjs) faz a conta no build, nas criaturas da lista `FICHAS_AJUSTADAS`, e anota na biografia os números do livro. Fica de fora Rhond, que luta um contra um.
+- **Grupos:** cerca de 50% mais criaturas, com a ficha do livro. As quantidades estão escritas nos geradores, no formato "6 guardiões de aço (livro: 4)".
+- **Perigos complexos do livro:** +2 nas CDs, também escritas nos geradores. Armadilhas, enigmas e outros testes estendidos não mudam.
+- **Criaturas do Giria T20** que lutam sozinhas: o roteiro avisa o que somar na mesa, porque a ficha é a do Giria.
+
+Para outro tamanho de mesa, mude `JOGADORES` (vale para as fichas) e revise as quantidades e CDs nos geradores. Cada diário "Como usar no Foundry" ganha a página "Mesa de 6 personagens" com a tabela das fichas ajustadas.
+
 ## Testes
 
 ```bash

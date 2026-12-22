@@ -20,6 +20,8 @@
  * Rodar de novo apaga (depois de confirmar) o que tem a marca flags.world.cdr = "a4" e recria tudo.
  *
  * Os links @GIRIA[nome|livro] viram links para o compêndio do Giria T20 no build do módulo.
+ * As fichas daqui têm os números do livro; o build aplica o ajuste para 6 personagens (tools/ajuste-mesa.mjs).
+ * As quantidades de criaturas e as CDs dos perigos complexos já estão escritas para 6.
  * Fichas conferidas com o livro Coração de Rubi, pp. 63–83.
  * ===================================================================== */
 if (!game.user.isGM) return ui.notifications.error("Só o Mestre pode rodar este gerador.");
@@ -419,7 +421,7 @@ const AMEACAS = [
 		pericias: { inic: 5, perc: 3, fort: 12, refl: 17, vont: 7, luta: 24, acro: 10, atle: 9 },
 		ataquescac: "[bando] Cimitarra x2 +24 (2d6+16, 18).",
 		equipamento: "Armadura de couro, cimitarra (1d6 cada).",
-		bio: "Tripulação do dirigível Vento Vasto, leal à Capitã Alurra (não sabe da chantagem de Aaron). Um bando por aventureiro na Parte 2, Cena 4; quatro no Vento Vasto (Cena 5, com as armas dos personagens); dois com Goblin (Parte 4, Cena 2,5); quatro no ataque final. Não lutam até a morte: com os líderes derrotados, fogem.",
+		bio: "Tripulação do dirigível Vento Vasto, leal à Capitã Alurra (não sabe da chantagem de Aaron). Um bando por aventureiro na Parte 2, Cena 4; seis no Vento Vasto (livro: quatro; Cena 5, com as armas dos personagens); três com Goblin (livro: dois; Parte 4, Cena 2,5); seis no ataque final (livro: quatro). Não lutam até a morte: com os líderes derrotados, fogem.",
 		itens: () => [arma("Cimitarra", { img: IMG.cimitarra, dano: "2d6+16", tipo: "corte", critM: 18, proficiencia: "marcial", desc: P("Dois ataques por ação agredir (bando).") }), BANDO("O bando pirata"), PERNAS("o bando pirata")]
 	},
 	{
@@ -467,7 +469,7 @@ const AMEACAS = [
 		ataquescac: "Mangual x2 +29 (2d10+20, 19, mais 1d12 perfurante).",
 		equipamento: "Armadura de couro, escudo pesado, mangual certeiro.",
 		tesouro: "Padrão.",
-		bio: "Bandido de elite de Sckharshantallas, endurecido pela vida ao lado das serpes. Montado numa serpe com armadura (voo 18 m). Parte 3, Cena 2: dois ginetes guiam uma revoada de serpes.",
+		bio: "Bandido de elite de Sckharshantallas, endurecido pela vida ao lado das serpes. Montado numa serpe com armadura (voo 18 m). Parte 3, Cena 2: três ginetes (livro: dois) guiam uma revoada de serpes.",
 		itens: () => [
 			arma("Mangual", { img: IMG.mangual, dano: "2d10+20", tipo: "impacto", critM: 19, proficiencia: "marcial", desc: P("Dois ataques por ação agredir. Montado: +1d12 de perfuração da serpe (entra sozinho)."), efeitos: [efUso("Montaria Feroz", [["dano", "1d12[perfuracao]"]], { automatic: true, img: ICONE("serpe"), desc: "+1d12 de perfuração enquanto montado." })] }),
 			habilidade("Escudo de Escamas", "Uma vez por rodada, o ginete pode fazer com que uma revoada de serpes em alcance curto sofra o dano de um ataque ou habilidade em seu lugar.", { img: IMG.bloqueio, execucao: "reaction" }),
@@ -497,7 +499,7 @@ const AMEACAS = [
 		ataquescac: "Presa da Tempestade +36 (4d8+26, 19).",
 		equipamento: "Presa da Tempestade (katana pungente de mitral e formidável).",
 		tesouro: "Padrão.",
-		bio: `Gêmeo aggelus, espadachim alado de Nitamu-ra (Valkaria), discípulo de Masaru; feições andróginas, maquiagem pesada, cabelo púrpura em coque samurai. Os gêmeos flanqueiam quem parece mais vulnerável. Parte 1, Cena 3: atacam no treino (Masaru interrompe se metade do grupo cair, ou se um gêmeo cair ou os dois tiverem menos de 10 PV).${nome === "Kaminari" ? " Cena 7: com Raijin raptado por Aaron, Kaminari ataca um herói sozinho, chorando e pedindo desculpas; foge com metade dos PV. Depois luta ao lado dos piratas." : " Raptado por Aaron depois da Parte 1, para chantagear Kaminari."}`,
+		bio: `Gêmeo aggelus, espadachim alado de Nitamu-ra (Valkaria), discípulo de Masaru; feições andróginas, maquiagem pesada, cabelo púrpura em coque samurai. Os gêmeos flanqueiam quem parece mais vulnerável. Parte 1, Cena 3: atacam no treino (Masaru interrompe se metade do grupo cair, ou se um gêmeo cair ou os dois tiverem menos de 10 PV).${nome === "Kaminari" ? " Cena 7: com Raijin raptado por Aaron, Kaminari ataca um herói sozinho, chorando e pedindo desculpas; foge com metade dos PV (como é um contra um, use os números do livro: 80 PV, ataque +36 e dano 4d8+26). Depois luta ao lado dos piratas." : " Raptado por Aaron depois da Parte 1, para chantagear Kaminari."}`,
 		itens: () => [
 			arma("Presa da Tempestade", { img: IMG.katana, dano: "4d8+26", tipo: "corte", critM: 19, proficiencia: "exotica", desc: P("Katana pungente de mitral e formidável.") }),
 			habilidade("Espadachim da Tempestade", "Percorre até o dobro do deslocamento voando e faz até três ataques contra criaturas diferentes no caminho.", { img: IMG.dobro ?? IMG.katana, execucao: "full" })
@@ -511,7 +513,7 @@ const AMEACAS = [
 		pericias: { inic: 7, perc: 9, fort: 12, refl: 18, vont: 7, luta: 27 },
 		ataquescac: "[bando] Mordida +27 (4d6+24) e ferrão +27 (2d8+24 mais veneno).",
 		tesouro: "8d4 doses de peçonha concentrada (CD 24 para extrair).",
-		bio: "Serpes criadas em cativeiro e usadas como armas por bandidos, couro marcado por chicotes e queimaduras. Parte 3, Cena 2, com dois ginetes de serpe.",
+		bio: "Serpes criadas em cativeiro e usadas como armas por bandidos, couro marcado por chicotes e queimaduras. Parte 3, Cena 2, com três ginetes de serpe.",
 		itens: () => [
 			arma("Mordida", { img: IMG.mordida, dano: "4d6+24", tipo: "perfuracao" }),
 			arma("Ferrão", { img: IMG.veneno, dano: "2d8+24", tipo: "perfuracao", desc: P(`Mais veneno: ${G("Peçonha Concentrada", "peçonha concentrada")} (perde 1d12 PV por rodada por 3 rodadas; Fort CD 20 reduz para uma rodada).`), efeitos: [efCondicao("envenenado")] }),
@@ -556,7 +558,7 @@ const AMEACAS = [
 		pv: 280, defesa: 20, desl: 9, cd: 19, sentidos: ["escuro"],
 		pericias: { inic: 2, perc: 5, fort: 16, refl: 11, vont: 6, luta: 26 },
 		ataquescac: "[bando] Pancada +26 (4d6+36).",
-		bio: "Mortos-vivos lentos, inchados e malcheirosos do Pântano dos Vermes, cheios de vermes e insetos (Int —). Evento 1 da travessia: duas turbas.",
+		bio: "Mortos-vivos lentos, inchados e malcheirosos do Pântano dos Vermes, cheios de vermes e insetos (Int —). Evento 1 da travessia: três turbas (livro: duas).",
 		itens: () => [
 			arma("Pancada", { img: IMG.pancada, dano: "4d6+36", tipo: "impacto" }),
 			habilidade("Inchaço da Turba", "Quando sofre 20 ou mais de dano de um só ataque, um zumbi explode: criaturas vivas adjacentes sofrem 10d6 de trevas e ficam enjoadas até o fim do próximo turno (Fort CD 19 reduz à metade e evita).", {
@@ -574,7 +576,7 @@ const AMEACAS = [
 		pericias: { inic: 10, perc: 13, fort: 22, refl: 16, vont: 10, luta: 29, furt: 5 },
 		ataquescac: "Mordida +29 (4d8+52 mais 4d6 frio).",
 		tesouro: "2d4 doses de gelo extremo (CD 25 para extrair).",
-		bio: `Verme branco-azulado de mais de dez metros das Uivantes; com o território encolhendo pela Tormenta, passou a caçar em grupo. Furtividade +20 no gelo. Parte 4, Cena 3: quatro emboscam no platô congelado. Tesouro: ${GL("Gelo Extremo", "AdA", "gelo extremo")}.`,
+		bio: `Verme branco-azulado de mais de dez metros das Uivantes; com o território encolhendo pela Tormenta, passou a caçar em grupo. Furtividade +20 no gelo. Parte 4, Cena 3: seis (livro: quatro) emboscam no platô congelado. Tesouro: ${GL("Gelo Extremo", "AdA", "gelo extremo")}.`,
 		itens: () => [
 			arma("Mordida", { img: IMG.mordida, dano: "4d8+52", tipo: "perfuracao", desc: P("Mais 4d6 de frio (entra sozinho)."), efeitos: [efUso("Frio", [["dano", "4d6[frio]"]], { automatic: true, img: IMG.frio, desc: "+4d6 de frio." })] }),
 			AGARRAR("a mordida", 34),
@@ -595,7 +597,7 @@ const AMEACAS = [
 		pv: 64, defesa: 28, desl: 9, nadar: 15, sentidos: ["escuro"],
 		pericias: { inic: 9, perc: 10, fort: 21, refl: 15, vont: 10, luta: 26 },
 		ataquescac: "Mordida +26 (4d8+18).",
-		bio: "Verme gigante nativo do pântano, de pele escura, lisa e pegajosa, que vê aventureiros como um hynne vê um assado. Evento 11 da travessia: dois engolem os zumbis e se viram contra o grupo.",
+		bio: "Verme gigante nativo do pântano, de pele escura, lisa e pegajosa, que vê aventureiros como um hynne vê um assado. Evento 11 da travessia: três (livro: dois) engolem os zumbis e se viram contra o grupo.",
 		itens: () => [
 			arma("Mordida", { img: IMG.mordida, dano: "4d8+18", tipo: "perfuracao" }),
 			AGARRAR("a mordida", 28),
@@ -615,13 +617,13 @@ const PERIGOS = [
 		nome: "Burocracia Arcana", nd: "12", local: "Parte 1, Cena 6 (Castelo Vectorius)",
 		goal: P("Conseguir o visto de permanência em Vectora e a permissão para usar a magia de Raisenzan na cidade: <b>7 sucessos</b> entre Preencher Formulário e Responder Entrevista."),
 		effects: P(
-			"No fim de cada rodada, cada personagem faz Vontade CD 20 (+2 por teste já feito). Falha: @STATUS[frustrado]; falha por 10+: também @STATUS[atordoado] por uma rodada. Já frustrado: @STATUS[esmorecido]. Já esmorecido: surta e sai da cena.",
+			"No fim de cada rodada, cada personagem faz Vontade CD 22 (+2 por teste já feito). Falha: @STATUS[frustrado]; falha por 10+: também @STATUS[atordoado] por uma rodada. Já frustrado: @STATUS[esmorecido]. Já esmorecido: surta e sai da cena.",
 			"Todos surtaram antes dos 7 sucessos: sem visto (tentar de novo em uma semana, sem a proteção da lei). Todos os testes com sucesso: carta de recomendação de Vectorius (20% de desconto por conta dos cofres da cidade)."
 		),
 		actions: P(
-			"<b>Preencher Formulário</b> (Conhecimento ou Nobreza CD 25).",
-			"<b>Responder Entrevista</b> (Diplomacia ou Enganação CD 25): convencer uma cópia de Vectorius.",
-			"<b>Debater Planos</b> (qualquer perícia justificável, CD 10): ajudar um colega.",
+			"<b>Preencher Formulário</b> (Conhecimento ou Nobreza CD 27).",
+			"<b>Responder Entrevista</b> (Diplomacia ou Enganação CD 27): convencer uma cópia de Vectorius.",
+			"<b>Debater Planos</b> (qualquer perícia justificável, CD 12): ajudar um colega.",
 			"Use a macro <b>CdR · Teste estendido</b> (7 sucessos)."
 		)
 	},
@@ -640,17 +642,17 @@ const PERIGOS = [
 			"Cada sucesso acima de 7: presente de [[/r 1d6*1000]] T$ de nobres satisfeitos. Sem os 7: um nobre pede T$ 10.000 de suborno para interceder."
 		),
 		actions: P(
-			"<b>Atrapalhar Alurra</b> (Intuição CD 20): próximo Intimidação dela com –5.",
-			"<b>Conduzir a Conversa</b> (Enganação CD 25): +5 no próximo teste de um colega.",
-			"<b>Estabelecer Presença</b> (Intimidação CD 30). <b>Performance</b> (Atuação CD 32). <b>Politicagem</b> (Diplomacia CD 30).",
-			"<b>Seguir Protocolos</b> (Nobreza CD 20): +5 no próprio próximo teste ou no de um colega."
+			"<b>Atrapalhar Alurra</b> (Intuição CD 22): próximo Intimidação dela com –5.",
+			"<b>Conduzir a Conversa</b> (Enganação CD 27): +5 no próximo teste de um colega.",
+			"<b>Estabelecer Presença</b> (Intimidação CD 32). <b>Performance</b> (Atuação CD 34). <b>Politicagem</b> (Diplomacia CD 32).",
+			"<b>Seguir Protocolos</b> (Nobreza CD 22): +5 no próprio próximo teste ou no de um colega."
 		)
 	},
 	{
 		nome: "Escalada nas Uivantes", nd: "—", local: "Parte 4, Cenas 3 e 5",
 		goal: P("Chegar a Korm e depois ao santuário de Beluhga. Roupas de frio de Kirima: +5 em Fortitude contra frio."),
 		effects: P(
-			"<b>Trilha até Korm:</b> Fortitude CD 20 ou @STATUS[fatigado] até o fim da cena. Depois, emboscada de 4 vermes do gelo larva no platô congelado.",
+			"<b>Trilha até Korm:</b> Fortitude CD 20 ou @STATUS[fatigado] até o fim da cena. Depois, emboscada de 6 vermes do gelo larva (livro: 4) no platô congelado.",
 			`<b>Subida:</b> ${R("4d8", "frio")} de frio e @STATUS[fatigado] (Fort CD 25 evita).`,
 			`<b>Tempestade:</b> cada um faz Atletismo CD 25 (+5 pelo equipamento de segurança); quem falha escorrega e sofre ${R("10d6", "impacto")}. Reflexos CD 25 segura o companheiro da frente, com –2 no próprio Atletismo.`
 		),
@@ -659,10 +661,10 @@ const PERIGOS = [
 	{
 		nome: "Desmoronamento", nd: "14", local: "Parte 4, Cena 6 (caverna congelada)",
 		goal: P("Avançar pelos túneis até o centro do santuário com toneladas de neve e rocha nos calcanhares: <b>7 sucessos</b> em Avançar."),
-		effects: P(`No fim de cada rodada, cada personagem faz Reflexos CD 25 (+1 por teste já feito). Falha: ${R("4d6", "impacto")} de impacto e ${R("4d6", "frio")} de frio, e só pode Escapar.`),
+		effects: P(`No fim de cada rodada, cada personagem faz Reflexos CD 27 (+1 por teste já feito). Falha: ${R("4d6", "impacto")} de impacto e ${R("4d6", "frio")} de frio, e só pode Escapar.`),
 		actions: P(
-			"<b>Avançar</b> (CD 30): qualquer perícia justificável, cada uma no máximo duas vezes.",
-			"<b>Escapar/Soltar Colega</b> (Força CD 20): quem falhou nos Reflexos se solta (ou outro o solta) e pode agir na rodada seguinte.",
+			"<b>Avançar</b> (CD 32): qualquer perícia justificável, cada uma no máximo duas vezes.",
+			"<b>Escapar/Soltar Colega</b> (Força CD 22): quem falhou nos Reflexos se solta (ou outro o solta) e pode agir na rodada seguinte.",
 			"Use a macro <b>CdR · Teste estendido</b> (7 sucessos)."
 		)
 	},
@@ -773,7 +775,7 @@ for (const i of await Item.implementation.createDocuments(itens)) {
 // Tabela
 const L = (n, rotulo) => (fichas[n] ? `@UUID[${fichas[n].uuid}]{${rotulo ?? n}}` : rotulo ?? n);
 const EVENTOS = [
-	["Pântano dos Mortos", `Corpos humanoides inchados se erguem das águas, com fome. Duas ${L("Turba de Zumbis do Pântano", "turbas de zumbis do pântano")}.`],
+	["Pântano dos Mortos", `Corpos humanoides inchados se erguem das águas, com fome. Três ${L("Turba de Zumbis do Pântano", "turbas de zumbis do pântano")} (livro: duas).`],
 	["Macaquinhos Travessos", "Micos com pelo de folhagem na barriga jogam uma pedra que faz faísca no gás: todos sofrem [[/r 8d6[fogo]]] de fogo (Ref CD 20 reduz à metade)."],
 	["Lamaçal", "Lodo como piche: Fortitude CD 20 ou @STATUS[fatigado] até o fim do dia. Ideias e habilidades podem dar bônus."],
 	["Mensagem Numa Garrafa", "Garrafa esverdeada com um papel em anão (Conhecimento CD 15): \"Morreram todos. Logo morrerei. Não faça como nós. Proteja-se do ácido.\""],
@@ -783,7 +785,7 @@ const EVENTOS = [
 	["Poção Surpresa", `Uma garrafa amarrada num cipó esbarra no ombro: ${G("Poção de Resistência a Energia", "poção de resistência a energia")}.`],
 	["Gases Venenosos", "Nuvem esverdeada que queima os pulmões: todos ficam @STATUS[envenenado], perdem [[/r 2d12]] PV por 3 rodadas e ficam @STATUS[fraco] (Fort CD 20 reduz para 1 rodada e evita a condição)."],
 	["Um Tronco no Caminho", "Árvore gigantesca tombada: contornar leva duas horas, menos 15 minutos por personagem que passe em Atletismo ou Sobrevivência CD 20 (Controlar Plantas, Desintegrar etc. contam como sucesso)."],
-	["Pântano dos Mortos 2: o Inimigo Agora é Outro!", `Zumbis bloqueiam a passagem, mas dois ${L("Verme do Pântano", "vermes do pântano")} explodem do lodo, engolem os zumbis e se viram contra o grupo.`],
+	["Pântano dos Mortos 2: o Inimigo Agora é Outro!", `Zumbis bloqueiam a passagem, mas três ${L("Verme do Pântano", "vermes do pântano")} (livro: dois) explodem do lodo, engolem os zumbis e se viram contra o grupo.`],
 	["Macaquinhos Solícitos", "Micos com pelo de caveira deixam cair uma pedra colorida. Percepção CD 15 para devolver: os micos guiam o grupo (conta como um sucesso no teste estendido, uma hora a menos). Se forem grossos, jogam fezes e fogem."]
 ];
 const tabela = await RollTable.implementation.create({
@@ -862,26 +864,26 @@ const roteiro = [
 		linha("Cena 2 — Pântano dos Vermes", `${L("Travessia do Pântano dos Vermes")} com a tabela ${T}.`),
 		linha("Cena 3 — Pudim Alvinegro", `Um esqueleto de dragão envolto em gosma negra se ergue do lamaçal: ${L("Pudim Alvinegro")}. Derrotado, o Parvathar absorve o ácido.`),
 		linha("Cena 4 — Piratas!", `O dirigível Vento Vasto (proa de raposa, peças de navios diferentes). ${L("Capitã Alurra")}, ${L("Goblin")}, ${L("Kaminari")} e um ${L("Bando Pirata", "bando pirata")} por aventureiro. Líderes derrotados: fogem (vá para a Parte 3). Piratas vencem: Cena 5.`),
-		linha("Cena 5 — Prisioneiros num Navio", `Vento Vasto: 90 × 15 m, dois andares. Desarmados, amarrados, conjuradores amordaçados; acordam com metade do nível em PV e PM. Soltar-se: Força ou Acrobacia CD 25 (falha: 1d3 de dano). Porta: fechadura CD 20 (–5 sem ferramentas) ou Força CD 15 (barulho). Os piratas dividem o butim numa sala de estoque: 4 ${L("Bando Pirata", "bandos piratas")} com as armas dos heróis; tesouro de [[/r 2d4*10000]] T$. Subir é suicídio (6 bandos e os líderes; Alurra joga os heróis para fora). O navio já está nas docas de Vectora.`)
+		linha("Cena 5 — Prisioneiros num Navio", `Vento Vasto: 90 × 15 m, dois andares. Desarmados, amarrados, conjuradores amordaçados; acordam com metade do nível em PV e PM. Soltar-se: Força ou Acrobacia CD 25 (falha: 1d3 de dano). Porta: fechadura CD 20 (–5 sem ferramentas) ou Força CD 15 (barulho). Os piratas dividem o butim numa sala de estoque: 6 ${L("Bando Pirata", "bandos piratas")} (livro: 4) com as armas dos heróis; tesouro de [[/r 2d4*10000]] T$. Subir é suicídio (6 bandos e os líderes; Alurra joga os heróis para fora). O navio já está nas docas de Vectora.`)
 	]) },
 	{ name: "Parte 3 — A Chama do Rei", html: ul([
 		linha("Cena 1 — Presente de Dragão", `Raisenzan não entra em Sckharshantallas (\"Tenho apenas 600 anos, sou jovem demais para morrer!\"), mas entrega a ${I("Tiara de Beluhga")}.`),
-		linha("Cena 2 — Sob a Sombra do Dragão", `Tyros, feudo de Trebuck. Só se entra por terra. Fortitude CD 15 (20 de armadura pesada) ou fatigado até o fim da jornada. Emboscada: 2 ${L("Ginete de Serpe", "ginetes de serpe")} e uma ${L("Revoada de Serpes", "revoada de serpes")}.`),
+		linha("Cena 2 — Sob a Sombra do Dragão", `Tyros, feudo de Trebuck. Só se entra por terra. Fortitude CD 15 (20 de armadura pesada) ou fatigado até o fim da jornada. Emboscada: 3 ${L("Ginete de Serpe", "ginetes de serpe")} (livro: 2) e uma ${L("Revoada de Serpes", "revoada de serpes")}.`),
 		linha("Cena 3 — Dia do Tributo", "Ghallistryx. Fila de oferendas ao castelo; com a tiara de Beluhga, as aias levam o grupo a Schaven, filho de Sckhar, que convida para o jantar. Trajes: T$ 100 (aceitáveis) ou T$ 1.000 (luxuosos, +2 na cena); presentes T$ 300 cada. Alurra também foi convidada (deu a Sckhar o crânio do \"dragão que ela matou\")."),
 		linha("Cena 4 — Que Convença o Melhor", `Sckhar entra em forma élfica com o crânio, elogia Alurra e sai. Schaven escolhe Alurra como agente. ${L("Jogo de Influências")}.`),
 		linha("Cena 5 — A Ordem do Rei", `Schaven quer remover o irmão Thalliathos, barão de Tyros, que parou de repassar tributos. ${I("Parceiro: Schaven (destruidor mestre)", "Schaven acompanha como parceiro destruidor mestre")}.`),
-		linha("Cena 6 — Jantar à Luz de Chamas", `${L("Thalliathos")} põe a coroa de rubi e cresce. A 0 PV vira um ${G("Dragão Adulto", "dragão adulto")} com PV e PM restaurados. Derrotado, a coroa se despedaça e o rubi solta a névoa de fogo para o Parvathar. Saquear Tyros (tesouro de ND 14 dobrado) é escolha moral do grupo. O apito chama a nuvem de volta.`)
+		linha("Cena 6 — Jantar à Luz de Chamas", `${L("Thalliathos")} põe a coroa de rubi e cresce. A 0 PV vira um ${G("Dragão Adulto", "dragão adulto")} com PV e PM restaurados (sozinho contra 6 personagens: PV ×1,4 e +2 em testes, dano e CDs). Derrotado, a coroa se despedaça e o rubi solta a névoa de fogo para o Parvathar. Saquear Tyros (tesouro de ND 14 dobrado) é escolha moral do grupo. O apito chama a nuvem de volta.`)
 	]) },
 	{ name: "Parte 4 — Enterrem Meu Coração nas Uivantes", html: ul([
 		linha("Cena 1 — Entrando Numa Fria", "Masaru indica o santuário de Beluhga; a nuvem só leva até a base. Dhormûg quer inspecionar o Parvathar."),
 		linha("Cena 2 — O Cliente sem Razão", "Aaron negocia uma harpa com Dhormûg (\"Oh, seus clientes preferidos chegaram\"). Quando as Uivantes forem mencionadas: Percepção oposta à Furtividade de Aaron (+17); quem passar o vê ouvindo pela janela."),
-		linha("Cena 2,5 — Tá Chovendo Goblin", `Quem seguir Aaron é interceptado por ${L("Goblin")} e 2 ${L("Bando Pirata", "bandos piratas")}. Goblin capturado fala (Intimidação ou oferta); Intimidação CD 25: Aaron é purista e contratou o Vento Vasto.`),
-		linha("Cena 3 — A Montanha dos Ventos", `${L("Escalada nas Uivantes")}. Platô congelado: 4 ${L("Verme do Gelo Larva", "vermes do gelo larva")}.`),
+		linha("Cena 2,5 — Tá Chovendo Goblin", `Quem seguir Aaron é interceptado por ${L("Goblin")} e 3 ${L("Bando Pirata", "bandos piratas")} (livro: 2). Goblin capturado fala (Intimidação ou oferta); Intimidação CD 25: Aaron é purista e contratou o Vento Vasto.`),
+		linha("Cena 3 — A Montanha dos Ventos", `${L("Escalada nas Uivantes")}. Platô congelado: 6 ${L("Verme do Gelo Larva", "vermes do gelo larva")} (livro: 4).`),
 		linha("Cena 4 — A Vila no Gelo", `Korm (humanos e anões). Kirima, o guia de bigode espesso com dois lobos: T$ 100 por dia; ${I("Roupas de frio de Kirima")} por T$ 30.`),
 		linha("Cena 5 — Para o Alto e ao Vento", `Subida e tempestade (${L("Escalada nas Uivantes", "veja o perigo")}).`),
 		linha("Cena 6 — Caverna Congelada", `Kirima espera do lado de fora. Caverna de gelo eterno. ${L("Desmoronamento")}.`),
 		linha("Cena 7 — O Guardião do Inverno", `Câmara de pilastras de gelo e o corpo de Beluhga em forma humana. Quem não tem imunidade a frio ou resistência a frio 10+ fica @STATUS[lento]. ${L("Bhalorg")}; a 0 PV volta a ser humano: conversar (ele devolve a joia, energiza o Parvathar com frio e cura 10d8+10 PV e 2d8 PM de cada um) ou matar (vira cristais; a joia fica).`),
-		linha("Cena 8 — Ases nas Alturas", `O Vento Vasto arpoa a nuvem. ${L("Aaron Sauer")} com Alurra, Kaminari, Goblin (se vivos) e 4 bandos piratas. ${L("Ases nas Alturas")} e a macro <b>A4 · Ases nas Alturas</b>.`),
+		linha("Cena 8 — Ases nas Alturas", `O Vento Vasto arpoa a nuvem. ${L("Aaron Sauer")} com Alurra, Kaminari, Goblin (se vivos) e 6 ${L("Bando Pirata", "bandos piratas")} (livro: 4). ${L("Ases nas Alturas")} e a macro <b>A4 · Ases nas Alturas</b>.`),
 		linha("Epílogo", "Dhormûg refaz costuras, entalhes e verniz entoando cantigas; Masaru estabiliza com energia neutra. Uma pequena explosão quebra as janelas do quarteirão, e o Pulmão brilha furta-cor. Hora de voltar a Yuvalin... onde uma surpresa desagradável espera. Personagens no 15º nível.")
 	]) },
 	{ name: "Masaru e Mahou-Jutsu", html: P(
@@ -902,7 +904,7 @@ await JournalEntry.implementation.createDocuments([
 		{ name: "Visão geral", html: P(
 			"Tudo desta aventura fica nas pastas <b>A4 · Caravana Cartesiana</b> (Atores, Itens, Tabelas, Macros e Diários). Ameaças em <i>Ameaças</i>; perigos e testes em <i>Perigos e Testes</i>. Cenas e mapas ficam por sua conta.",
 			"Serpe, dragão adulto, dragão celestial, peçonha concentrada, gelo extremo, bacamarte e Mahou-Jutsu vêm do <b>Giria T20</b> pelos links do roteiro.",
-			"Kaminari e Raijin têm a mesma ficha (o livro dá um bloco para os dois). Fichas conferidas com o livro (pp. 79–83)."
+			"Kaminari e Raijin têm a mesma ficha (o livro dá um bloco para os dois). Fichas conferidas com o livro (pp. 79–83) e ajustadas para 6 personagens (veja \"Mesa de 6 personagens\")."
 		) },
 		{ name: "Automações", html: ul([
 			linha("Aaron Sauer", "Florete com botão \"Sangrando\"; Ataque Furtivo (+8d6) e Ódio Puro (+2) como opções no ataque."),

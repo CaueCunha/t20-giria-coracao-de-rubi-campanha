@@ -9,6 +9,24 @@
 - Tabelas: 1 documento(s)
 - Macros: 3 documento(s)
 
+### Fichas ajustadas para 6 personagens (13)
+
+| Ameaça | PV do livro | PV |
+|---|---|---|
+| Mamãe Glop | 70 | 98 |
+| Stagh | 35 | 49 |
+| Zelin Alexevich | 70 | 98 |
+| Milla Hofforva | 30 | 42 |
+| Ruschel Vodorov | 35 | 49 |
+| Igor Raitter | 40 | 56 |
+| Stroka | 105 | 147 |
+| Zhura | 145 | 203 |
+| Jaren | 140 | 196 |
+| Guardião de Rubi | 190 | 266 |
+| Troll Rubi | 200 | 280 |
+| Abominação Rubi | 322 | 451 |
+| K (hostil) | 190 | 266 |
+
 ### Ligações com o sistema e o Giria T20 (70)
 
 | Dono | Item | Tipo | O que foi feito |
@@ -95,6 +113,25 @@
 - Diários: 6 documento(s)
 - Tabelas: 2 documento(s)
 - Macros: 3 documento(s)
+
+### Fichas ajustadas para 6 personagens (14)
+
+| Ameaça | PV do livro | PV |
+|---|---|---|
+| Dazan, o Vampiro Falido | 550 | 770 |
+| Enxame de Papa-dim | 69 | 97 |
+| Rà | 280 | 392 |
+| Sihnion | 52 | 73 |
+| Sillion | 52 | 73 |
+| Siora | 134 | 188 |
+| Aaron Sauer | 295 | 413 |
+| Capitã Alurra | 280 | 392 |
+| Goblin | 105 | 147 |
+| Kaminari | 80 | 112 |
+| Raijin | 80 | 112 |
+| Pudim Alvinegro | 650 | 910 |
+| Thalliathos | 480 | 672 |
+| Bhalorg | 700 | 980 |
 
 ### Ligações com o sistema e o Giria T20 (93)
 
@@ -205,6 +242,20 @@
 - Diários: 3 documento(s)
 - Macros: 1 documento(s)
 
+### Fichas ajustadas para 6 personagens (9)
+
+| Ameaça | PV do livro | PV |
+|---|---|---|
+| Hidra Helicoide | 600 | 840 |
+| Diligência Dracocérbera | 600 | 840 |
+| Corvo de Krauser | 700 | 980 |
+| Grupo de Assalto de Elite | 525 | 735 |
+| Ber'baram | 320 | 448 |
+| Manada de Ber'baram | 1600 | 2240 |
+| Príncipe Conrad Kor Kovith | 800 | 1120 |
+| ARQUEMIS-B | 1020 | 1428 |
+| Reator de Tormenta | 714 | 1000 |
+
 ### Ligações com o sistema e o Giria T20 (38)
 
 | Dono | Item | Tipo | O que foi feito |
@@ -259,6 +310,24 @@
 - Diários: 3 documento(s)
 - Tabelas: 1 documento(s)
 - Macros: 1 documento(s)
+
+### Fichas ajustadas para 6 personagens (13)
+
+| Ameaça | PV do livro | PV |
+|---|---|---|
+| Ezzayn com Batalhão Burodron | 650 | 910 |
+| Ezzayn com Cavalaria Hurobakk | 750 | 1050 |
+| Ezzayn com Esquadrão Veridak | 650 | 910 |
+| Lefeu, Zirradak | 1050 | 1470 |
+| Lefeu, Sarektril | 700 | 980 |
+| Elemental Corrompido | 800 | 1120 |
+| Queklain, Cardeal da Devoção | 916 | 1282 |
+| Adramalek, Cardeal da Dominação | 1200 | 1680 |
+| Hashmalan, Cardeal da Assimilação | 800 | 1120 |
+| Eridibus, Cardeal da Evolução (Bisão da Montanha) | 700 | 980 |
+| Eridibus, Cardeal da Evolução (Centopeia-Dragão) | 400 | 560 |
+| Eridibus, Cardeal da Evolução (Lula Abissal) | 400 | 560 |
+| Ezequias Heldret (sumo-sacerdote) | 900 | 1260 |
 
 ### Ligações com o sistema e o Giria T20 (83)
 

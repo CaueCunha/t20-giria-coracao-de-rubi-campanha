@@ -95,8 +95,8 @@
       "nd": "5",
       "cd": 10,
       "pv": {
-        "value": 52,
-        "max": 52,
+        "value": 73,
+        "max": 73,
         "temp": 0,
         "min": 0
       },
@@ -171,12 +171,12 @@
       "tipo": "hum",
       "raca": "Elfo",
       "resistencias": "",
-      "ataquescac": "Florete x2 +22 (1d6+14, 17).",
-      "ataquesad": "Adaga +16 (1d4+10, 19).",
+      "ataquescac": "Florete x2 +24 (1d6+16, 17).",
+      "ataquesad": "Adaga +18 (1d4+12, 19).",
       "equipamento": "Adaga x2, florete pungente de mitral, couro batido reforçado sob medida.",
       "tesouro": "Padrão.",
       "biography": {
-        "value": "<p style=\"text-align:justify\">Um dos gêmeos espadachins do Trio de Elfos (com Sihnion e a irmã Siora): cabelos longos e brancos, armadura de couro negro, arrogantes e dispostos a matar por uma vida de luxo. Parte 1, Cena 5: atacam pelas moedas-convite de Bac Arat.</p>",
+        "value": "<p><b>Ficha para 6 personagens:</b> PV 73 (livro: 52), +2 em testes e dano.</p><p style=\"text-align:justify\">Um dos gêmeos espadachins do Trio de Elfos (com Sihnion e a irmã Siora): cabelos longos e brancos, armadura de couro negro, arrogantes e dispostos a matar por uma vida de luxo. Parte 1, Cena 5: atacam pelas moedas-convite de Bac Arat.</p>",
         "public": ""
       },
       "origem": "",
@@ -376,7 +376,7 @@
     "pericias": {
       "acro": {
         "treinado": false,
-        "outros": 7,
+        "outros": 9,
         "custom": false,
         "label": "",
         "atributo": "des",
@@ -466,7 +466,7 @@
       },
       "fort": {
         "treinado": false,
-        "outros": 9,
+        "outros": 11,
         "custom": false,
         "label": "",
         "atributo": "con",
@@ -496,7 +496,7 @@
       },
       "inic": {
         "treinado": false,
-        "outros": 5,
+        "outros": 7,
         "custom": false,
         "label": "",
         "atributo": "des",
@@ -506,7 +506,7 @@
       },
       "inti": {
         "treinado": false,
-        "outros": 5,
+        "outros": 7,
         "custom": false,
         "label": "",
         "atributo": "car",
@@ -556,7 +556,7 @@
       },
       "luta": {
         "treinado": false,
-        "outros": 20,
+        "outros": 22,
         "custom": false,
         "label": "",
         "atributo": "for",
@@ -586,7 +586,7 @@
       },
       "perc": {
         "treinado": false,
-        "outros": 7,
+        "outros": 9,
         "custom": false,
         "label": "",
         "atributo": "sab",
@@ -606,7 +606,7 @@
       },
       "pont": {
         "treinado": false,
-        "outros": 8,
+        "outros": 10,
         "custom": false,
         "label": "",
         "atributo": "des",
@@ -616,7 +616,7 @@
       },
       "refl": {
         "treinado": false,
-        "outros": 10,
+        "outros": 12,
         "custom": false,
         "label": "",
         "atributo": "des",
@@ -646,7 +646,7 @@
       },
       "vont": {
         "treinado": false,
-        "outros": 5,
+        "outros": 7,
         "custom": false,
         "label": "",
         "atributo": "sab",
@@ -758,11 +758,12 @@
     "giriarpg-coracao-de-rubi": {
       "ato": "patamar2",
       "antigo": "patamar2-ameacas",
-      "assinatura": "702962e6",
+      "assinatura": "f61fd5f9",
       "assinaturas": [
         "1a76a3c8",
         "1bf9d0dd",
-        "702962e6"
+        "702962e6",
+        "f61fd5f9"
       ]
     }
   },
@@ -846,7 +847,7 @@
             "type": "dano",
             "parts": [
               [
-                "1d6+14",
+                "1d6+16",
                 "perfuracao",
                 ""
               ],
@@ -998,7 +999,7 @@
             "type": "dano",
             "parts": [
               [
-                "1d4+10",
+                "1d4+12",
                 "perfuracao",
                 ""
               ],
@@ -1093,7 +1094,7 @@
       "img": "icons/skills/melee/shield-damaged-broken-blue.webp",
       "system": {
         "description": {
-          "value": "<p style=\"text-align:justify\">Uma vez por rodada, quando é atingido por um ataque, pode fazer um teste de ataque (+27). Se o resultado for maior que o do oponente, evita o ataque.</p>",
+          "value": "<p style=\"text-align:justify\">Uma vez por rodada, quando é atingido por um ataque, pode fazer um teste de ataque (+29). Se o resultado for maior que o do oponente, evita o ataque.</p>",
           "unidentified": ""
         },
         "source": "Coração de Rubi — Blefe Fatal",
@@ -1120,12 +1121,12 @@
         },
         "rolls": [
           {
-            "name": "Aparar (+27)",
+            "name": "Aparar (+29)",
             "key": "formula0",
             "type": "formula",
             "parts": [
               [
-                "1d20+27",
+                "1d20+29",
                 "",
                 ""
               ]

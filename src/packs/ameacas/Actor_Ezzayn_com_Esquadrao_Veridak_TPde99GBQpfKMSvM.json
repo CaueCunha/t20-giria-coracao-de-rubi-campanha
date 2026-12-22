@@ -93,10 +93,10 @@
     },
     "attributes": {
       "nd": "17",
-      "cd": 44,
+      "cd": 46,
       "pv": {
-        "value": 650,
-        "max": 650,
+        "value": 910,
+        "max": 910,
         "temp": 0,
         "min": 0
       },
@@ -171,12 +171,12 @@
       "tipo": "mon",
       "raca": "Lefeu",
       "resistencias": "redução de dano 10",
-      "ataquescac": "[bando] Garra +49 (4d8+29, 19).",
+      "ataquescac": "[bando] Garra +51 (4d8+31, 19).",
       "ataquesad": "",
       "equipamento": "",
       "tesouro": "Nenhum.",
       "biography": {
-        "value": "<p style=\"text-align:justify\">Variação do @UUID[Compendium.giria-t20.ameacas.Actor.iyw5BEMbEtquOLqT]{ezzayn} (p. 125) com apoio aéreo veridak, louva-a-deus bípedes de 2,5 m. Encontro 6 (Patrulha Aérea). Ajustes já aplicados: +5 em Iniciativa e Reflexos, voo 18 m.</p>",
+        "value": "<p><b>Ficha para 6 personagens:</b> PV 910 (livro: 650), +2 em testes e dano e CD 46 (livro: 44).</p><p style=\"text-align:justify\">Variação do @UUID[Compendium.giria-t20.ameacas.Actor.iyw5BEMbEtquOLqT]{ezzayn} (p. 125) com apoio aéreo veridak, louva-a-deus bípedes de 2,5 m. Encontro 6 (Patrulha Aérea). Ajustes já aplicados: +5 em Iniciativa e Reflexos, voo 18 m.</p>",
         "public": ""
       },
       "origem": "",
@@ -466,7 +466,7 @@
       },
       "fort": {
         "treinado": false,
-        "outros": 16,
+        "outros": 18,
         "custom": false,
         "label": "",
         "atributo": "con",
@@ -496,7 +496,7 @@
       },
       "inic": {
         "treinado": false,
-        "outros": 7,
+        "outros": 9,
         "custom": false,
         "label": "",
         "atributo": "des",
@@ -556,7 +556,7 @@
       },
       "luta": {
         "treinado": false,
-        "outros": 29,
+        "outros": 31,
         "custom": false,
         "label": "",
         "atributo": "for",
@@ -586,7 +586,7 @@
       },
       "perc": {
         "treinado": false,
-        "outros": 7,
+        "outros": 9,
         "custom": false,
         "label": "",
         "atributo": "sab",
@@ -606,7 +606,7 @@
       },
       "pont": {
         "treinado": false,
-        "outros": 0,
+        "outros": 2,
         "custom": false,
         "label": "",
         "atributo": "des",
@@ -616,7 +616,7 @@
       },
       "refl": {
         "treinado": false,
-        "outros": 17,
+        "outros": 19,
         "custom": false,
         "label": "",
         "atributo": "des",
@@ -646,7 +646,7 @@
       },
       "vont": {
         "treinado": false,
-        "outros": 5,
+        "outros": 7,
         "custom": false,
         "label": "",
         "atributo": "sab",
@@ -758,10 +758,11 @@
     "giriarpg-coracao-de-rubi": {
       "ato": "patamar4",
       "antigo": "patamar4-ameacas",
-      "assinatura": "cf03cc3a",
+      "assinatura": "30172ab2",
       "assinaturas": [
         "1dbff59b",
-        "cf03cc3a"
+        "cf03cc3a",
+        "30172ab2"
       ]
     }
   },
@@ -823,7 +824,7 @@
             "type": "dano",
             "parts": [
               [
-                "4d8+29",
+                "4d8+31",
                 "corte",
                 ""
               ],
@@ -1058,7 +1059,7 @@
       "img": "icons/svg/upgrade.svg",
       "system": {
         "description": {
-          "value": "<p style=\"text-align:justify\">Criaturas no espaço do ezzayn no fim do turno dele sofrem 14d8 de corte.</p><p class=\"cdr-ref\"><i>No sistema:</i> @UUID[Compendium.tormenta20.ameacas.Actor.ZPxFnXhUZ2dbcedC.Item.nz0XHpkunR0VxXVd]{Enxame (Enxame Kobold)}</p>",
+          "value": "<p style=\"text-align:justify\">Criaturas no espaço do ezzayn no fim do turno dele sofrem 14d8+2 de corte.</p><p class=\"cdr-ref\"><i>No sistema:</i> @UUID[Compendium.tormenta20.ameacas.Actor.ZPxFnXhUZ2dbcedC.Item.nz0XHpkunR0VxXVd]{Enxame (Enxame Kobold)}</p>",
           "unidentified": ""
         },
         "source": "Coração de Rubi — Horizonte de Sangue",
@@ -1090,7 +1091,7 @@
             "type": "dano",
             "parts": [
               [
-                "14d8",
+                "14d8+2",
                 "corte",
                 ""
               ]
@@ -1139,7 +1140,7 @@
       "img": "icons/svg/book.svg",
       "system": {
         "description": {
-          "value": "<p style=\"text-align:justify\">Criaturas que comecem o turno em alcance curto ou que vejam a criatura pela primeira vez na cena perdem 4d6 PM (Vontade CD 44 evita).</p><p class=\"cdr-ref\"><i>No sistema:</i> @UUID[Compendium.tormenta20.habilidades-de-criaturas.Item.8nFwKzbB32HSlNC5]{Insanidade da Tormenta}</p>",
+          "value": "<p style=\"text-align:justify\">Criaturas que comecem o turno em alcance curto ou que vejam a criatura pela primeira vez na cena perdem 4d6 PM (Vontade CD 46 evita).</p><p class=\"cdr-ref\"><i>No sistema:</i> @UUID[Compendium.tormenta20.habilidades-de-criaturas.Item.8nFwKzbB32HSlNC5]{Insanidade da Tormenta}</p>",
           "unidentified": ""
         },
         "source": "Coração de Rubi — Horizonte de Sangue",
@@ -1220,7 +1221,7 @@
       "img": "icons/svg/upgrade.svg",
       "system": {
         "description": {
-          "value": "<p style=\"text-align:justify\">No fim de cada turno, usa a manobra derrubar (teste +54) contra cada criatura no seu espaço: um único teste comparado com o de cada uma. Quem perde por 5 ou mais ainda sofre 8d8 de corte.</p>",
+          "value": "<p style=\"text-align:justify\">No fim de cada turno, usa a manobra derrubar (teste +56) contra cada criatura no seu espaço: um único teste comparado com o de cada uma. Quem perde por 5 ou mais ainda sofre 8d8+2 de corte.</p>",
           "unidentified": ""
         },
         "source": "Coração de Rubi — Horizonte de Sangue",
@@ -1252,7 +1253,7 @@
             "type": "formula",
             "parts": [
               [
-                "1d20+54",
+                "1d20+56",
                 "",
                 ""
               ]
@@ -1266,7 +1267,7 @@
             "type": "dano",
             "parts": [
               [
-                "8d8",
+                "8d8+2",
                 "corte",
                 ""
               ]
@@ -1470,7 +1471,7 @@
       "img": "systems/tormenta20/icons/poderes/ameacas/dilacerar.webp",
       "system": {
         "description": {
-          "value": "<p style=\"text-align:justify\">Criaturas num quadrado de 6 m à frente sofrem 4d6+31 de corte (Ref CD 44 reduz à metade). Quem falha faz agarrar contra CD 44; se falhar, é erguido e largado de 12 m.</p>",
+          "value": "<p style=\"text-align:justify\">Criaturas num quadrado de 6 m à frente sofrem 4d6+33 de corte (Ref CD 46 reduz à metade). Quem falha faz agarrar contra CD 46; se falhar, é erguido e largado de 12 m.</p>",
           "unidentified": ""
         },
         "source": "Coração de Rubi — Horizonte de Sangue",
@@ -1502,7 +1503,7 @@
             "type": "dano",
             "parts": [
               [
-                "4d6+31",
+                "4d6+33",
                 "corte",
                 ""
               ]

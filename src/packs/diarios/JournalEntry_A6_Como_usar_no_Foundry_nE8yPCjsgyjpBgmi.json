@@ -9,9 +9,10 @@
     "giriarpg-coracao-de-rubi": {
       "ato": "patamar4",
       "antigo": "patamar4-diarios",
-      "assinatura": "bd64bb20",
+      "assinatura": "54e2e43f",
       "assinaturas": [
-        "bd64bb20"
+        "bd64bb20",
+        "54e2e43f"
       ]
     }
   },
@@ -42,7 +43,7 @@
         "level": 1
       },
       "text": {
-        "content": "<p style=\"text-align:justify\">Tudo desta aventura fica nas pastas <b>A6 · Horizonte de Sangue</b> (Atores, Itens, Tabelas, Macros e Diários). Ameaças em <i>Ameaças</i>; perigos e testes em <i>Perigos e Testes</i>. Cenas e mapas ficam por sua conta.</p><p style=\"text-align:justify\">O ezzayn comum, o sacerdote de Aharadak, o thuwarokk e as magias de Reynard vêm do <b>Giria T20</b> pelos links. Os três ezzayn com burodrons, hurobakks e veridaks são fichas próprias, com os ajustes do livro já aplicados.</p><p style=\"text-align:justify\">Eridibus tem uma ficha por forma: troque o token quando ele mudar. Fichas conferidas com o livro (pp. 122–127).</p>",
+        "content": "<p style=\"text-align:justify\">Tudo desta aventura fica nas pastas <b>A6 · Horizonte de Sangue</b> (Atores, Itens, Tabelas, Macros e Diários). Ameaças em <i>Ameaças</i>; perigos e testes em <i>Perigos e Testes</i>. Cenas e mapas ficam por sua conta.</p><p style=\"text-align:justify\">O ezzayn comum, o sacerdote de Aharadak, o thuwarokk e as magias de Reynard vêm do <b>Giria T20</b> pelos links. Os três ezzayn com burodrons, hurobakks e veridaks são fichas próprias, com os ajustes do livro já aplicados.</p><p style=\"text-align:justify\">Eridibus tem uma ficha por forma: troque o token quando ele mudar. Fichas conferidas com o livro (pp. 122–127) e ajustadas para 6 personagens (veja \"Mesa de 6 personagens\").</p>",
         "format": 1,
         "markdown": ""
       },
@@ -108,6 +109,44 @@
         "exportSource": null
       },
       "_key": "!journal.pages!nE8yPCjsgyjpBgmi.sKGeTjsk0sBZDsS3"
+    },
+    {
+      "name": "Mesa de 6 personagens",
+      "type": "text",
+      "sort": 300,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>O livro é escrito para 4 personagens. O ajuste usa o dobro da regra dele para 5 (<i>Coração de Rubi</i>, p. 5).</p><ul><li><b>Quem luta sozinho ou lidera:</b> +2 em testes, dano e CD das habilidades e +40% de PV. Já está na ficha. Defesa, cura acelerada e RD ficam como no livro.</li><li><b>Grupos:</b> cerca de 50% mais criaturas, com a ficha do livro. O roteiro traz o número novo e o do livro entre parênteses.</li><li><b>Perigos complexos do livro:</b> +2 nas CDs. Armadilhas, enigmas e outros testes estendidos não mudam.</li><li><b>Criaturas do Giria T20:</b> a ficha é a de lá. Onde uma delas luta sozinha, o roteiro avisa o que somar na mesa.</li><li><b>Rhond:</b> luta um contra um, então a ficha é a do livro.</li></ul><table><thead><tr><th>Ficha ajustada</th><th>PV do livro</th><th>PV</th><th>CD</th></tr></thead><tbody><tr><td>@UUID[Compendium.giriarpg-coracao-de-rubi.ameacas.Actor.u68KZIERTIkubrRr]{Ezzayn com Batalhão Burodron}</td><td>650</td><td>910</td><td>44 → 46</td></tr><tr><td>@UUID[Compendium.giriarpg-coracao-de-rubi.ameacas.Actor.gwR8grEPmZhDylkF]{Ezzayn com Cavalaria Hurobakk}</td><td>750</td><td>1050</td><td>44 → 46</td></tr><tr><td>@UUID[Compendium.giriarpg-coracao-de-rubi.ameacas.Actor.TPde99GBQpfKMSvM]{Ezzayn com Esquadrão Veridak}</td><td>650</td><td>910</td><td>44 → 46</td></tr><tr><td>@UUID[Compendium.giriarpg-coracao-de-rubi.ameacas.Actor.WpsuFowoB7BZCN3M]{Lefeu, Zirradak}</td><td>1050</td><td>1470</td><td>46 → 48</td></tr><tr><td>@UUID[Compendium.giriarpg-coracao-de-rubi.ameacas.Actor.viEQ3d9URPIwAovi]{Lefeu, Sarektril}</td><td>700</td><td>980</td><td>38 → 40</td></tr><tr><td>@UUID[Compendium.giriarpg-coracao-de-rubi.ameacas.Actor.iJ50Yw7uhjVBPIMT]{Elemental Corrompido}</td><td>800</td><td>1120</td><td>42 → 44</td></tr><tr><td>@UUID[Compendium.giriarpg-coracao-de-rubi.ameacas.Actor.t9fbIYKY1FtfeKUV]{Queklain, Cardeal da Devoção}</td><td>916</td><td>1282</td><td>47 → 49</td></tr><tr><td>@UUID[Compendium.giriarpg-coracao-de-rubi.ameacas.Actor.UlcZHswUQv0iOHHD]{Adramalek, Cardeal da Dominação}</td><td>1200</td><td>1680</td><td>49 → 51</td></tr><tr><td>@UUID[Compendium.giriarpg-coracao-de-rubi.ameacas.Actor.Fa5I1MsqzJRmGys7]{Hashmalan, Cardeal da Assimilação}</td><td>800</td><td>1120</td><td>51 → 53</td></tr><tr><td>@UUID[Compendium.giriarpg-coracao-de-rubi.ameacas.Actor.3u74iulAspYEi9XC]{Eridibus, Cardeal da Evolução (Bisão da Montanha)}</td><td>700</td><td>980</td><td>49 → 51</td></tr><tr><td>@UUID[Compendium.giriarpg-coracao-de-rubi.ameacas.Actor.JssW0bc4OoWjDvzr]{Eridibus, Cardeal da Evolução (Centopeia-Dragão)}</td><td>400</td><td>560</td><td>49 → 51</td></tr><tr><td>@UUID[Compendium.giriarpg-coracao-de-rubi.ameacas.Actor.RW8lxuQQ0Vfelwcu]{Eridibus, Cardeal da Evolução (Lula Abissal)}</td><td>400</td><td>560</td><td>49 → 51</td></tr><tr><td>@UUID[Compendium.giriarpg-coracao-de-rubi.ameacas.Actor.tmnHARWJNEEUCL3K]{Ezequias Heldret (sumo-sacerdote)}</td><td>900</td><td>1260</td><td>51 → 53</td></tr></tbody></table>",
+        "format": 1,
+        "markdown": ""
+      },
+      "_id": "m1RfGyWSXEJo51eG",
+      "system": {},
+      "image": {
+        "caption": ""
+      },
+      "video": {},
+      "src": null,
+      "category": null,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.366",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.4",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!nE8yPCjsgyjpBgmi.m1RfGyWSXEJo51eG"
     }
   ],
   "_key": "!journal!nE8yPCjsgyjpBgmi"

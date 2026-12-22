@@ -19,6 +19,8 @@
  * Rodar de novo apaga (depois de confirmar) o que tem a marca flags.world.cdr = "a5" e recria tudo.
  *
  * Os links @GIRIA[nome|livro] viram links para o compêndio do Giria T20 no build do módulo.
+ * As fichas daqui têm os números do livro; o build aplica o ajuste para 6 personagens (tools/ajuste-mesa.mjs).
+ * As quantidades de criaturas e as CDs dos perigos complexos já estão escritas para 6.
  * Fichas conferidas com o livro Coração de Rubi, pp. 85–103.
  * ===================================================================== */
 if (!game.user.isGM) return ui.notifications.error("Só o Mestre pode rodar este gerador.");
@@ -412,7 +414,7 @@ const AMEACAS = [
 		resistencias: "redução de dano 10, vulnerabilidade a fogo",
 		pericias: { inic: 2, perc: 12, fort: 15, refl: 9, vont: 21, pont: 25 },
 		ataquesad: "Dois canhões +25 (4d10+17, 19/x3, alcance longo).",
-		bio: "Autômato de grande poder de fogo e pouca mobilidade, usado em quantidade para defender fortificações. Parte 2: quatro nos Jardins-Estufa (Cena 3) e duas nos Portões da Fundição (Cena 11).",
+		bio: "Autômato de grande poder de fogo e pouca mobilidade, usado em quantidade para defender fortificações. Parte 2: seis nos Jardins-Estufa (Cena 3; livro: quatro) e três nos Portões da Fundição (Cena 11; livro: duas).",
 		itens: () => [
 			arma("Canhão", { img: IMG.canhao, pericia: "pont", dano: "4d10+17", tipo: "impacto", critM: 19, critX: 3, alcance: "long", proposito: "disparo", proficiencia: "fogo", desc: P("Dois disparos por ação agredir.") }),
 			habilidade("Explosivo", "Quando chega a 0 PV ou menos, treme e solta fumaça; no início do próximo turno explode: 12d6 de fogo em alcance curto (Ref CD 30 reduz à metade).", { img: IMG.canhao, alcance: "short", resistencia: "Reflexos reduz à metade", rolls: [rolagemDano("Explosão", "12d6", "fogo")] }),
@@ -495,7 +497,7 @@ const AMEACAS = [
 		resistencias: "imunidade a eletricidade, redução de dano 10",
 		pericias: { inic: 13, perc: 13, fort: 13, refl: 17, vont: 7, luta: 26, pont: 26, sobr: 13 },
 		ataquescac: "Pancada x2 +26 (3d8+18, x3).", ataquesad: "Arco embutido x2 +26 (2d10+18, x3, alcance médio).",
-		bio: "Construto de ferro com jeito de caçador de proporções exageradas e um arco forjado no corpo. Parte 2, Cena 9: três consertam a Sede da Guilda e atacam quem invade o perímetro.",
+		bio: "Construto de ferro com jeito de caçador de proporções exageradas e um arco forjado no corpo. Parte 2, Cena 9: cinco (livro: três) consertam a Sede da Guilda e atacam quem invade o perímetro.",
 		itens: () => [
 			arma("Pancada", { img: IMG.pancada, dano: "3d8+18", tipo: "impacto", critX: 3, desc: P("Dois ataques por ação agredir.") }),
 			arma("Arco embutido", { img: EQ("arco-longo"), pericia: "pont", dano: "2d10+18", tipo: "perfuracao", critX: 3, alcance: "medium", proposito: "disparo", desc: P("Dois ataques por ação agredir.") }),
@@ -585,16 +587,16 @@ const PERIGOS = [
 		nome: "Perseguição Celeste", nd: "15", local: "Parte 1, Cena 4 (a bordo do Mariposa)",
 		goal: P("Encontrar um dos Três Espectros Invisíveis: <b>5 sucessos</b> em Olhos no Céu em até <b>5 rodadas</b>. Role 1d6 para o espectro: 1–2 Hidra Helicoide, 3–4 Diligência Dracocérbera, 5–6 Corvo de Krauser (role de novo se já foi destruído). Três noites para destruir os três."),
 		effects: P(
-			"No fim de cada rodada, cada personagem faz Fortitude CD 20 (+2 por teste anterior); falha: @STATUS[enjoado] e não age na rodada seguinte.",
-			`No fim de cada rodada, o espectro atinge o Mariposa (Ref CD 30 reduz à metade): Hidra ${R("12d6", "eletricidade")}, Diligência ${R("6d12", "trevas")}, Corvo ${R("6d8+10", "impacto")}.`,
+			"No fim de cada rodada, cada personagem faz Fortitude CD 22 (+2 por teste anterior); falha: @STATUS[enjoado] e não age na rodada seguinte.",
+			`No fim de cada rodada, o espectro atinge o Mariposa (Ref CD 32 reduz à metade): Hidra ${R("12d6", "eletricidade")}, Diligência ${R("6d12", "trevas")}, Corvo ${R("6d8+10", "impacto")}.`,
 			"Com os 5 sucessos, o espectro perde a Invisibilidade Noturna e começa o combate (o Mariposa é um aliado destruidor mestre). Sem eles, o espectro encontra o grupo: combate com todos surpreendidos."
 		),
 		actions: P(
-			"<b>Olhos no Céu</b> (Percepção CD 30).",
-			"<b>Recompor</b> (Diplomacia ou Intimidação CD 20): tira um colega do enjoo.",
+			"<b>Olhos no Céu</b> (Percepção CD 32).",
+			"<b>Recompor</b> (Diplomacia ou Intimidação CD 22): tira um colega do enjoo.",
 			"<b>Prestar Ajuda</b>: Conhecimento (estrelas faltando), Guerra, Investigação, Misticismo, Sobrevivência etc.",
-			"<b>Manobras Defensivas</b> (Pilotagem CD 30): o Mariposa não é atingido nesta rodada.",
-			`<b>No combate:</b> abordar com Atletismo CD 30 (sem ataques à distância do navio; Acrobacia CD 20 no início de cada turno ou cai, ${R("40d6", "impacto")}; quem voa não testa).`
+			"<b>Manobras Defensivas</b> (Pilotagem CD 32): o Mariposa não é atingido nesta rodada.",
+			`<b>No combate:</b> abordar com Atletismo CD 32 (sem ataques à distância do navio; Acrobacia CD 22 no início de cada turno ou cai, ${R("40d6", "impacto")}; quem voa não testa).`
 		)
 	},
 	{
@@ -617,12 +619,12 @@ const PERIGOS = [
 		nome: "O Código Lefeu", nd: "16", local: "Parte 3, Cena 2 (caderno de Ezequias)",
 		goal: P("Estudar as anotações de Ezequias em <b>3 dias</b> para descobrir as fraquezas do ARQUEMIS-B. No início de cada dia, cada personagem faz uma das ações (ou ajuda um colega)."),
 		effects: P(
-			"No fim de cada dia, quem fez uma ação faz Vontade CD 30 (+2 por teste já feito): 1 falha @STATUS[frustrado]; 2 falhas @STATUS[alquebrado]; 3 falhas perde para sempre 1 ponto de Int, Sab ou Car (aleatório).",
+			"No fim de cada dia, quem fez uma ação faz Vontade CD 32 (+2 por teste já feito): 1 falha @STATUS[frustrado]; 2 falhas @STATUS[alquebrado]; 3 falhas perde para sempre 1 ponto de Int, Sab ou Car (aleatório).",
 			"Cada sucesso revela um trecho do caderno e a vantagem dele (veja \"O Código Lefeu\" no roteiro)."
 		),
 		actions: P(
-			"<b>Brecha na Armadura</b> (Ofício [armeiro] CD 35). <b>É Grande, mas não É Dois</b> (Iniciativa CD 35). <b>Explosão de Raiva</b> (Luta CD 35).",
-			"<b>Fogo de Suporte</b> (Pontaria CD 35). <b>Fonte de Mana</b> (Misticismo CD 35). <b>Referências Religiosas</b> (Religião CD 35)."
+			"<b>Brecha na Armadura</b> (Ofício [armeiro] CD 37). <b>É Grande, mas não É Dois</b> (Iniciativa CD 37). <b>Explosão de Raiva</b> (Luta CD 37).",
+			"<b>Fogo de Suporte</b> (Pontaria CD 37). <b>Fonte de Mana</b> (Misticismo CD 37). <b>Referências Religiosas</b> (Religião CD 37)."
 		)
 	},
 	{
@@ -791,15 +793,15 @@ const roteiro = [
 		"<b>Avançando:</b> depois de cada cena, explorar outra do mesmo distrito ou avançar. Ao entrar num distrito novo, Percepção ou Sobrevivência CD 30 para escolher a cena (falha: o mestre escolhe). Quem chega numa cena em andamento entra rolando Iniciativa. <b>Sem descanso</b>: quanto mais exploram, mais gastos chegam à Fundição."
 	) + ul([
 		linha("Cena 2 — Carvão: Muros Externos", `Pátio de soldados descansando. ${L("Grupo de Assalto de Elite")}. Depois, os mecanismos abrem os portões para o exército de Zakharov.`),
-		linha("Cena 3 — Carvão: Jardins-Estufa", `4 ${L("Bateria de Artilharia", "baterias de artilharia")} atacam quem invade o perímetro (não atiram nas estufas). Dentro: Fortitude CD 25 contra o calor ou fatigado por um dia (redução de fogo imuniza) e um ${G("Golem de Ferro", "golem de ferro")}.`),
-		linha("Cena 4 — Carvão: Bairro Boêmio", `Um ${G("Capitão-Baluarte", "capitão-baluarte")} e 2 ${G("Capelão de Guerra", "capelães de guerra")} interrogam pessoas na praça. Nenhum não humano no bairro: foram levados para a Fundição.`),
+		linha("Cena 3 — Carvão: Jardins-Estufa", `6 ${L("Bateria de Artilharia", "baterias de artilharia")} (livro: 4) atacam quem invade o perímetro (não atiram nas estufas). Dentro: Fortitude CD 25 contra o calor ou fatigado por um dia (redução de fogo imuniza) e um ${G("Golem de Ferro", "golem de ferro")} (sozinho contra 6 personagens: PV ×1,4 e +2 em testes, dano e CDs).`),
+		linha("Cena 4 — Carvão: Bairro Boêmio", `Um ${G("Capitão-Baluarte", "capitão-baluarte")} e 3 ${G("Capelão de Guerra", "capelães de guerra")} (livro: 2) interrogam pessoas na praça. Nenhum não humano no bairro: foram levados para a Fundição.`),
 		linha("Cena 5 — Bigorna: Oficina Beluhga", "Destruída por explosão, sem sinal de Penellope. Investigação CD 25: cofre (RD 10, 50 PV, Ladinagem CD 25) com quatro armas de gelo eterno com dois encantos cada (role)."),
 		linha("Cena 6 — Bigorna: Taverna Fim do Mundo", L("Pólvora Goblin")),
-		linha("Cena 7 — Bigorna: Minérios Maravilhosos", `Percepção CD 20: 2 ${G("Cavaleiro do Leopardo", "cavaleiros do Leopardo Negro")} revirando a oficina de Ezequias. Investigação CD 20: compartimento secreto com 1d4 poções e o ${I("Caderno de anotações de Ezequias")}.`),
+		linha("Cena 7 — Bigorna: Minérios Maravilhosos", `Percepção CD 20: 3 ${G("Cavaleiro do Leopardo", "cavaleiros do Leopardo Negro")} (livro: 2) revirando a oficina de Ezequias. Investigação CD 20: compartimento secreto com 1d4 poções e o ${I("Caderno de anotações de Ezequias")}.`),
 		linha("Cena 8 — Forja: Parque Normandia", `Redoma estilhaçada, neve e fogo. Furtividade CD 28: falha, ${L("Manada de Ber'baram")}; passa, um ${L("Ber'baram")} na saída.`),
-		linha("Cena 9 — Forja: Sede da Guilda", `Quartel purista meio destruído pela resistência. 3 ${L("Golem de Reconhecimento", "golens de reconhecimento")}.`),
+		linha("Cena 9 — Forja: Sede da Guilda", `Quartel purista meio destruído pela resistência. 5 ${L("Golem de Reconhecimento", "golens de reconhecimento")} (livro: 3).`),
 		linha("Cena 10 — Forja: Kanpeki", `A oficina em chamas; um espadachim solitário contra um ${L("Grupo de Assalto de Elite", "grupo de assalto de elite")}: ${I("Parceiro: Mestre Muramune (combatente e guardião mestre)", "Mestre Muramune")}. Goro foi levado para a Fundição; quem jurar resgatá-lo recebe a ${I("Hariken")}.`),
-		linha("Cena 11 — Portões da Fundição", `2 ${L("Bateria de Artilharia", "baterias de artilharia")} e um ${L("Grupo de Assalto de Elite", "grupo de assalto de elite")}. Quem chega direto do céu surpreende as tropas.`),
+		linha("Cena 11 — Portões da Fundição", `3 ${L("Bateria de Artilharia", "baterias de artilharia")} (livro: 2) e um ${L("Grupo de Assalto de Elite", "grupo de assalto de elite")}. Quem chega direto do céu surpreende as tropas.`),
 		linha("Cena 12 — Caminhada pelo Inferno", L("Caminhada pelo Inferno")),
 		linha("Cena 13 — O Príncipe do Submundo", `Prisioneiros acorrentados em volta da fornalha: ${I("Parceiros: reféns da Fundição", "Penellope, Goro, Artemis e Galix")}. ${L("Príncipe Conrad Kor Kovith")}. No início de cada rodada, todos sofrem ${R("2d6", "fogo")} de fogo pelo calor (role também para os quatro prisioneiros; 20 de dano mata) e o príncipe se cura com isso. Desativar a fornalha (ação completa, Ofício [engenhoqueiro] ou Ladinagem CD 30; ou destruir o mecanismo, RD 10, 100 PV) acaba com o calor e a cura, e derruba o campo de interferência mágica.`),
 		linha("Cena 14 — Balde de Água Fria", "Sem a Fundição, a cidade congela e os puristas ficam presos, mas não se rendem. Ezequias sumiu: foi levado prisioneiro. Escaramuças ou descanso por alguns dias.")
@@ -839,7 +841,7 @@ await JournalEntry.implementation.createDocuments([
 		{ name: "Visão geral", html: P(
 			"Tudo desta aventura fica nas pastas <b>A5 · Mentes Malignas</b> (Atores, Itens, Macros e Diários). Ameaças em <i>Ameaças</i>; perigos e testes em <i>Perigos e Testes</i>. Cenas e mapas ficam por sua conta.",
 			"Golem de ferro, capitão-baluarte, capelão de guerra, cavaleiro do Leopardo Negro e o lefeu ezzayn vêm do <b>Giria T20</b> pelos links do roteiro.",
-			"Os Espectros e o ARQUEMIS-B são construtos colossais: o combate com eles é abstrato (o dano representa abordagens, tripulantes derrotados e pontos estruturais). Fichas conferidas com o livro (pp. 100–103)."
+			"Os Espectros e o ARQUEMIS-B são construtos colossais: o combate com eles é abstrato (o dano representa abordagens, tripulantes derrotados e pontos estruturais). Fichas conferidas com o livro (pp. 100–103) e ajustadas para 6 personagens (veja \"Mesa de 6 personagens\")."
 		) },
 		{ name: "Automações", html: ul([
 			linha("ARQUEMIS-B e Corvo de Krauser", "Cura acelerada automática no início do turno (30 e 20). Quando a tripulação ou os goblins forem afetados por uma condição, apague a habilidade de cura da ficha para desligar."),

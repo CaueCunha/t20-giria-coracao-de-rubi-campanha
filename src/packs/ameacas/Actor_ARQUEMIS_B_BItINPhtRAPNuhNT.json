@@ -93,10 +93,10 @@
     },
     "attributes": {
       "nd": "17",
-      "cd": 44,
+      "cd": 46,
       "pv": {
-        "value": 1020,
-        "max": 1020,
+        "value": 1428,
+        "max": 1428,
         "temp": 0,
         "min": 0
       },
@@ -169,12 +169,12 @@
       "tipo": "con",
       "raca": "",
       "resistencias": "imunidade a atordoamento, ilusão e movimento, imunidade a camuflagem e escuridão (inclusive mágicas), redução de dano 20, resistência a magia +5",
-      "ataquescac": "Quatro espadas titânicas +47 (4d12+23, 19).",
+      "ataquescac": "Quatro espadas titânicas +49 (4d12+25, 19).",
       "ataquesad": "",
       "equipamento": "",
       "tesouro": "Nenhum.",
       "biography": {
-        "value": "<p style=\"text-align:justify\">Colosso de guerra purista: esqueleto de gigante reanimado banhado em adamante líquido, com dois braços biônicos extras e canhões nos ombros; rios de metal líquido escorrem das frestas e colunas de fumaça vermelha saem dos tubos. O ARQUEMIS-A explodiu nos testes. No cerne, o Reator de Tormenta. Parte 3, Cena 4. A 0 PV desaba (10d6 de impacto em alcance curto, Ref CD 25 reduz à metade) e pode se reerguer pela cura acelerada; se a tripulação estiver desabilitada, entra em Fissão do Reator. Com Lislah atacando com o Mariposa, está sempre flanqueado. Veja as vantagens do Código Lefeu no roteiro.</p>",
+        "value": "<p><b>Ficha para 6 personagens:</b> PV 1428 (livro: 1020), +2 em testes e dano e CD 46 (livro: 44).</p><p style=\"text-align:justify\">Colosso de guerra purista: esqueleto de gigante reanimado banhado em adamante líquido, com dois braços biônicos extras e canhões nos ombros; rios de metal líquido escorrem das frestas e colunas de fumaça vermelha saem dos tubos. O ARQUEMIS-A explodiu nos testes. No cerne, o Reator de Tormenta. Parte 3, Cena 4. A 0 PV desaba (10d6 de impacto em alcance curto, Ref CD 27 reduz à metade) e pode se reerguer pela cura acelerada; se a tripulação estiver desabilitada, entra em Fissão do Reator. Com Lislah atacando com o Mariposa, está sempre flanqueado. Veja as vantagens do Código Lefeu no roteiro.</p>",
         "public": ""
       },
       "origem": "",
@@ -466,7 +466,7 @@
       },
       "fort": {
         "treinado": false,
-        "outros": 10,
+        "outros": 12,
         "custom": false,
         "label": "",
         "atributo": "con",
@@ -496,7 +496,7 @@
       },
       "inic": {
         "treinado": false,
-        "outros": 7,
+        "outros": 9,
         "custom": false,
         "label": "",
         "atributo": "des",
@@ -556,7 +556,7 @@
       },
       "luta": {
         "treinado": false,
-        "outros": 24,
+        "outros": 26,
         "custom": false,
         "label": "",
         "atributo": "for",
@@ -586,7 +586,7 @@
       },
       "perc": {
         "treinado": false,
-        "outros": 7,
+        "outros": 9,
         "custom": false,
         "label": "",
         "atributo": "sab",
@@ -606,7 +606,7 @@
       },
       "pont": {
         "treinado": false,
-        "outros": 0,
+        "outros": 2,
         "custom": false,
         "label": "",
         "atributo": "des",
@@ -616,7 +616,7 @@
       },
       "refl": {
         "treinado": false,
-        "outros": 9,
+        "outros": 11,
         "custom": false,
         "label": "",
         "atributo": "des",
@@ -646,7 +646,7 @@
       },
       "vont": {
         "treinado": false,
-        "outros": 14,
+        "outros": 16,
         "custom": false,
         "label": "",
         "atributo": "sab",
@@ -763,10 +763,11 @@
     "giriarpg-coracao-de-rubi": {
       "ato": "patamar3",
       "antigo": "patamar3-ameacas",
-      "assinatura": "bbe03b33",
+      "assinatura": "53671503",
       "assinaturas": [
         "d1450cee",
-        "bbe03b33"
+        "bbe03b33",
+        "53671503"
       ]
     }
   },
@@ -828,7 +829,7 @@
             "type": "dano",
             "parts": [
               [
-                "4d12+23",
+                "4d12+25",
                 "corte",
                 ""
               ],
@@ -997,7 +998,7 @@
       "img": "icons/svg/eye.svg",
       "system": {
         "description": {
-          "value": "<p style=\"text-align:justify\">Criaturas que terminem o turno em alcance médio ficam esmorecidas e debilitadas por uma rodada e perdem 1d6 PM (Fort CD 44 evita). Tormenta.</p>",
+          "value": "<p style=\"text-align:justify\">Criaturas que terminem o turno em alcance médio ficam esmorecidas e debilitadas por uma rodada e perdem 1d6 PM (Fort CD 46 evita). Tormenta.</p>",
           "unidentified": ""
         },
         "source": "Coração de Rubi — Mentes Malignas que Planejam Destruição",
@@ -1444,7 +1445,7 @@
       "img": "icons/svg/explosion.svg",
       "system": {
         "description": {
-          "value": "<p style=\"text-align:justify\">Quando é reduzido a 0 PV ou menos numa rodada em que a Tripulação de Elite está inativa, o reator entra em fissão: uma sirene soa por duas rodadas e o colosso explode num raio de 30 m. Criaturas na área sofrem 150 de essência e itens mágicos (exceto artefatos) viram mundanos para sempre (Fort CD 44 reduz o dano à metade e o efeito nos itens para 1 dia). Depois surge o Reator de Tormenta.</p>",
+          "value": "<p style=\"text-align:justify\">Quando é reduzido a 0 PV ou menos numa rodada em que a Tripulação de Elite está inativa, o reator entra em fissão: uma sirene soa por duas rodadas e o colosso explode num raio de 30 m. Criaturas na área sofrem 152 de essência e itens mágicos (exceto artefatos) viram mundanos para sempre (Fort CD 46 reduz o dano à metade e o efeito nos itens para 1 dia). Depois surge o Reator de Tormenta.</p>",
           "unidentified": ""
         },
         "source": "Coração de Rubi — Mentes Malignas que Planejam Destruição",
@@ -1476,7 +1477,7 @@
             "type": "dano",
             "parts": [
               [
-                "150",
+                "152",
                 "essencia",
                 ""
               ]
@@ -1525,7 +1526,7 @@
       "img": "systems/tormenta20/icons/poderes/ameacas/pancada.webp",
       "system": {
         "description": {
-          "value": "<p style=\"text-align:justify\">O ARQUEMIS-B sempre percorre seu deslocamento em direção a Yuvalin, passando por qualquer criatura Grande ou menor no caminho: 6d8 de impacto (Ref CD 44 reduz à metade).</p>",
+          "value": "<p style=\"text-align:justify\">O ARQUEMIS-B sempre percorre seu deslocamento em direção a Yuvalin, passando por qualquer criatura Grande ou menor no caminho: 6d8+2 de impacto (Ref CD 46 reduz à metade).</p>",
           "unidentified": ""
         },
         "source": "Coração de Rubi — Mentes Malignas que Planejam Destruição",
@@ -1557,7 +1558,7 @@
             "type": "dano",
             "parts": [
               [
-                "6d8",
+                "6d8+2",
                 "impacto",
                 ""
               ]
@@ -1606,7 +1607,7 @@
       "img": "icons/magic/fire/flame-burning-embers-yellow.webp",
       "system": {
         "description": {
-          "value": "<p style=\"text-align:justify\">Quem causa dano ao colosso com ataque corpo a corpo sofre 4d6 de fogo e perde 1d6 PM (não vale para armas alongadas).</p>",
+          "value": "<p style=\"text-align:justify\">Quem causa dano ao colosso com ataque corpo a corpo sofre 4d6+2 de fogo e perde 1d6 PM (não vale para armas alongadas).</p>",
           "unidentified": ""
         },
         "source": "Coração de Rubi — Mentes Malignas que Planejam Destruição",
@@ -1638,7 +1639,7 @@
             "type": "dano",
             "parts": [
               [
-                "4d6",
+                "4d6+2",
                 "fogo",
                 ""
               ]
@@ -2212,7 +2213,7 @@
             "type": "dano",
             "parts": [
               [
-                "2d4+2",
+                "2d4+4",
                 "essencia",
                 ""
               ]
@@ -2656,7 +2657,7 @@
             "type": "dano",
             "parts": [
               [
-                "4d6",
+                "4d6+2",
                 "acido",
                 ""
               ]
@@ -2982,7 +2983,7 @@
             "type": "dano",
             "parts": [
               [
-                "4d6",
+                "4d6+2",
                 "fogo",
                 ""
               ],
@@ -3299,7 +3300,7 @@
             "type": "dano",
             "parts": [
               [
-                "10d8",
+                "10d8+2",
                 "frio",
                 ""
               ]

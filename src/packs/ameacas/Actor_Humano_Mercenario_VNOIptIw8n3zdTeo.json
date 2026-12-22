@@ -174,7 +174,7 @@
       "equipamento": "Adaga x4, couro batido, escudo leve, espada longa.",
       "tesouro": "Nenhum.",
       "biography": {
-        "value": "<p style=\"text-align:justify\">Andar 1: área 3 (x2, acampamento), área 4 (vigia dorminhoco: Furtividade CD 5 para passar; Intimidação CD 15 o expulsa) e área 5 (com o lobo de estimação).</p>",
+        "value": "<p style=\"text-align:justify\">Andar 1: área 3 (x3; livro: 2; acampamento), área 4 (vigia dorminhoco: Furtividade CD 5 para passar; Intimidação CD 15 o expulsa) e área 5 (x2; livro: 1; com o lobo de estimação).</p>",
         "public": ""
       },
       "origem": "",
@@ -756,11 +756,12 @@
     "giriarpg-coracao-de-rubi": {
       "ato": "patamar1",
       "antigo": "patamar1-ameacas",
-      "assinatura": "b3d187b9",
+      "assinatura": "7023de63",
       "assinaturas": [
         "84fda851",
         "73c6e5e2",
-        "b3d187b9"
+        "b3d187b9",
+        "7023de63"
       ]
     }
   },

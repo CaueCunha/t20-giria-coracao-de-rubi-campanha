@@ -176,7 +176,7 @@
       "equipamento": "",
       "tesouro": "Nenhum.",
       "biography": {
-        "value": "<p style=\"text-align:justify\">Gigante de matéria vermelha feito de humanoides vivos fundidos, com dezenas de cabeças, braços e pernas e um coro de gemidos. Agarra a vítima e a absorve. Parte 1, Cena 3 (dois, na câmara de Reynard) e encontro 2 da tabela.</p>",
+        "value": "<p style=\"text-align:justify\">Gigante de matéria vermelha feito de humanoides vivos fundidos, com dezenas de cabeças, braços e pernas e um coro de gemidos. Agarra a vítima e a absorve. Parte 1, Cena 3 (três, na câmara de Reynard; livro: dois) e encontro 2 da tabela.</p>",
         "public": ""
       },
       "origem": "",
@@ -760,10 +760,11 @@
     "giriarpg-coracao-de-rubi": {
       "ato": "patamar4",
       "antigo": "patamar4-ameacas",
-      "assinatura": "fd0baaf1",
+      "assinatura": "3da60675",
       "assinaturas": [
         "bbb49a13",
-        "fd0baaf1"
+        "fd0baaf1",
+        "3da60675"
       ]
     }
   },

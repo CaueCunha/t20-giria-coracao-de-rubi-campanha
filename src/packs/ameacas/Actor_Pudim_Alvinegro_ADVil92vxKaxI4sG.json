@@ -93,10 +93,10 @@
     },
     "attributes": {
       "nd": "13",
-      "cd": 30,
+      "cd": 32,
       "pv": {
-        "value": 650,
-        "max": 650,
+        "value": 910,
+        "max": 910,
         "temp": 0,
         "min": 0
       },
@@ -171,12 +171,12 @@
       "tipo": "mon",
       "raca": "",
       "resistencias": "imunidade a atordoamento, metamorfose, paralisia e sono, resistência a magia +4",
-      "ataquescac": "Pancada +37 (4d8+10 mais 4d8 ácido) e protuberâncias ósseas +37 (4d12+26 perfuração mais 4d8 ácido).",
+      "ataquescac": "Pancada +39 (4d8+12 mais 4d8 ácido) e protuberâncias ósseas +39 (4d12+28 perfuração mais 4d8 ácido).",
       "ataquesad": "",
       "equipamento": "",
       "tesouro": "Nenhum.",
       "biography": {
-        "value": "<p style=\"text-align:justify\">Pudim negro único do Pântano dos Vermes: englobou o esqueleto de um dragão que os experimentos necromânticos de Mzzylein tornaram indigerível, ganhou certa consciência e acredita ser um dragão (vive tentando voar de pontos altos). Perdeu a divisão; as protuberâncias ósseas o tornaram mais perigoso. Parte 2, Cena 3. Alurra depois presenteia Sckhar com o crânio do \"dragão que ela matou\".</p>",
+        "value": "<p><b>Ficha para 6 personagens:</b> PV 910 (livro: 650), +2 em testes e dano e CD 32 (livro: 30).</p><p style=\"text-align:justify\">Pudim negro único do Pântano dos Vermes: englobou o esqueleto de um dragão que os experimentos necromânticos de Mzzylein tornaram indigerível, ganhou certa consciência e acredita ser um dragão (vive tentando voar de pontos altos). Perdeu a divisão; as protuberâncias ósseas o tornaram mais perigoso. Parte 2, Cena 3. Alurra depois presenteia Sckhar com o crânio do \"dragão que ela matou\".</p>",
         "public": ""
       },
       "origem": "",
@@ -469,7 +469,7 @@
       },
       "fort": {
         "treinado": false,
-        "outros": 18,
+        "outros": 20,
         "custom": false,
         "label": "",
         "atributo": "con",
@@ -499,7 +499,7 @@
       },
       "inic": {
         "treinado": false,
-        "outros": 4,
+        "outros": 6,
         "custom": false,
         "label": "",
         "atributo": "des",
@@ -559,7 +559,7 @@
       },
       "luta": {
         "treinado": false,
-        "outros": 21,
+        "outros": 23,
         "custom": false,
         "label": "",
         "atributo": "for",
@@ -589,7 +589,7 @@
       },
       "perc": {
         "treinado": false,
-        "outros": 4,
+        "outros": 6,
         "custom": false,
         "label": "",
         "atributo": "sab",
@@ -609,7 +609,7 @@
       },
       "pont": {
         "treinado": false,
-        "outros": 0,
+        "outros": 2,
         "custom": false,
         "label": "",
         "atributo": "des",
@@ -619,7 +619,7 @@
       },
       "refl": {
         "treinado": false,
-        "outros": 18,
+        "outros": 20,
         "custom": false,
         "label": "",
         "atributo": "des",
@@ -649,7 +649,7 @@
       },
       "vont": {
         "treinado": false,
-        "outros": 13,
+        "outros": 15,
         "custom": false,
         "label": "",
         "atributo": "sab",
@@ -761,10 +761,11 @@
     "giriarpg-coracao-de-rubi": {
       "ato": "patamar2",
       "antigo": "patamar2-ameacas",
-      "assinatura": "738f2ff6",
+      "assinatura": "7d82da24",
       "assinaturas": [
         "4daee41e",
-        "738f2ff6"
+        "738f2ff6",
+        "7d82da24"
       ]
     }
   },
@@ -826,7 +827,7 @@
             "type": "dano",
             "parts": [
               [
-                "4d8+10",
+                "4d8+12",
                 "impacto",
                 ""
               ],
@@ -1034,7 +1035,7 @@
             "type": "dano",
             "parts": [
               [
-                "4d12+26",
+                "4d12+28",
                 "perfuracao",
                 ""
               ],
@@ -1207,7 +1208,7 @@
       "img": "systems/tormenta20/icons/poderes/ameacas/agarrar.webp",
       "system": {
         "description": {
-          "value": "<p style=\"text-align:justify\">Quando acerta a pancada, pode fazer a manobra agarrar como ação livre (teste +39).</p><p class=\"cdr-ref\"><i>No sistema:</i> @UUID[Compendium.tormenta20.habilidades-de-criaturas.Item.uor3YTotDJ33vJYN]{Agarrar Aprimorado}</p>",
+          "value": "<p style=\"text-align:justify\">Quando acerta a pancada, pode fazer a manobra agarrar como ação livre (teste +41).</p><p class=\"cdr-ref\"><i>No sistema:</i> @UUID[Compendium.tormenta20.habilidades-de-criaturas.Item.uor3YTotDJ33vJYN]{Agarrar Aprimorado}</p>",
           "unidentified": ""
         },
         "source": "Coração de Rubi — Caravana Cartesiana",
@@ -1239,7 +1240,7 @@
             "type": "formula",
             "parts": [
               [
-                "1d20+39",
+                "1d20+41",
                 "",
                 ""
               ]
@@ -1288,7 +1289,7 @@
       "img": "systems/tormenta20/icons/itens/gerais/acido.webp",
       "system": {
         "description": {
-          "value": "<p style=\"text-align:justify\">Quem acerta o pudim com ataque desarmado ou arma natural, ou começa o turno agarrado a ele, sofre 6d6 de ácido. Arma de metal ou madeira não mágica que o acerte é destruída (Ref CD 30 evita).</p>",
+          "value": "<p style=\"text-align:justify\">Quem acerta o pudim com ataque desarmado ou arma natural, ou começa o turno agarrado a ele, sofre 6d6+2 de ácido. Arma de metal ou madeira não mágica que o acerte é destruída (Ref CD 32 evita).</p>",
           "unidentified": ""
         },
         "source": "Coração de Rubi — Caravana Cartesiana",
@@ -1320,7 +1321,7 @@
             "type": "dano",
             "parts": [
               [
-                "6d6",
+                "6d6+2",
                 "acido",
                 ""
               ]
@@ -1369,7 +1370,7 @@
       "img": "icons/svg/upgrade.svg",
       "system": {
         "description": {
-          "value": "<p style=\"text-align:justify\">Bola de muco numa criatura em alcance médio: 10d12 de ácido e fica vulnerável (Ref CD 30 reduz à metade e evita a condição). Recarga (movimento).</p>",
+          "value": "<p style=\"text-align:justify\">Bola de muco numa criatura em alcance médio: 10d12+2 de ácido e fica vulnerável (Ref CD 32 reduz à metade e evita a condição). Recarga (movimento).</p>",
           "unidentified": ""
         },
         "source": "Coração de Rubi — Caravana Cartesiana",
@@ -1401,7 +1402,7 @@
             "type": "dano",
             "parts": [
               [
-                "10d12",
+                "10d12+2",
                 "acido",
                 ""
               ]

@@ -176,7 +176,7 @@
       "equipamento": "",
       "tesouro": "Nenhum.",
       "biography": {
-        "value": "<p style=\"text-align:justify\">Construto sem consciência (Int —), criado para guardar a câmara anã das Minas Heldret. Tarefa \"Investigação nas Minas Heldret\" (x2): atacam quando um personagem chega ao centro da sala de 18 × 18 m, não saem dela e voltam ao lugar se todos saírem. Se metade do grupo cair, Haldor e os ajudantes arrastam os caídos para fora.</p>",
+        "value": "<p style=\"text-align:justify\">Construto sem consciência (Int —), criado para guardar a câmara anã das Minas Heldret. Tarefa \"Investigação nas Minas Heldret\" (x3; livro: 2): atacam quando um personagem chega ao centro da sala de 18 × 18 m, não saem dela e voltam ao lugar se todos saírem. Se metade do grupo cair, Haldor e os ajudantes arrastam os caídos para fora.</p>",
         "public": ""
       },
       "origem": "",
@@ -758,9 +758,10 @@
     "giriarpg-coracao-de-rubi": {
       "ato": "patamar1",
       "antigo": "patamar1-ameacas",
-      "assinatura": "db93a532",
+      "assinatura": "058dce46",
       "assinaturas": [
-        "db93a532"
+        "db93a532",
+        "058dce46"
       ]
     }
   },

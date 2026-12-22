@@ -93,10 +93,10 @@
     },
     "attributes": {
       "nd": "16",
-      "cd": 42,
+      "cd": 44,
       "pv": {
-        "value": 800,
-        "max": 800,
+        "value": 1120,
+        "max": 1120,
         "temp": 0,
         "min": 0
       },
@@ -171,12 +171,12 @@
       "tipo": "esp",
       "raca": "Elemental",
       "resistencias": "imunidade a acertos críticos e a atordoamento, cansaço, eletricidade, fogo, frio, luz, metabolismo, paralisia e trevas",
-      "ataquescac": "Mordida +46 (3d12+15 mais 4d6 ácido) e duas pancadas +46 (3d8+15 mais 4d6 ácido).",
+      "ataquescac": "Mordida +48 (3d12+17 mais 4d6 ácido) e duas pancadas +48 (3d8+17 mais 4d6 ácido).",
       "ataquesad": "",
       "equipamento": "",
       "tesouro": "Nenhum.",
       "biography": {
-        "value": "<p style=\"text-align:justify\">Outrora um grande elemental da água protetor do Rio Panteão, assimilado pela Tormenta: larva de corpo líquido com presas de gelo vermelho, feita de sangue e ácido. Parte 2, Cena 2 (Travessia Cáustica). No rio, tem cura acelerada 50.</p>",
+        "value": "<p><b>Ficha para 6 personagens:</b> PV 1120 (livro: 800), +2 em testes e dano e CD 44 (livro: 42).</p><p style=\"text-align:justify\">Outrora um grande elemental da água protetor do Rio Panteão, assimilado pela Tormenta: larva de corpo líquido com presas de gelo vermelho, feita de sangue e ácido. Parte 2, Cena 2 (Travessia Cáustica). No rio, tem cura acelerada 50.</p>",
         "public": ""
       },
       "origem": "",
@@ -471,7 +471,7 @@
       },
       "fort": {
         "treinado": false,
-        "outros": 9,
+        "outros": 11,
         "custom": false,
         "label": "",
         "atributo": "con",
@@ -501,7 +501,7 @@
       },
       "inic": {
         "treinado": false,
-        "outros": 6,
+        "outros": 8,
         "custom": false,
         "label": "",
         "atributo": "des",
@@ -561,7 +561,7 @@
       },
       "luta": {
         "treinado": false,
-        "outros": 26,
+        "outros": 28,
         "custom": false,
         "label": "",
         "atributo": "for",
@@ -591,7 +591,7 @@
       },
       "perc": {
         "treinado": false,
-        "outros": 6,
+        "outros": 8,
         "custom": false,
         "label": "",
         "atributo": "sab",
@@ -611,7 +611,7 @@
       },
       "pont": {
         "treinado": false,
-        "outros": 0,
+        "outros": 2,
         "custom": false,
         "label": "",
         "atributo": "des",
@@ -621,7 +621,7 @@
       },
       "refl": {
         "treinado": false,
-        "outros": 11,
+        "outros": 13,
         "custom": false,
         "label": "",
         "atributo": "des",
@@ -651,7 +651,7 @@
       },
       "vont": {
         "treinado": false,
-        "outros": 8,
+        "outros": 10,
         "custom": false,
         "label": "",
         "atributo": "sab",
@@ -768,10 +768,11 @@
     "giriarpg-coracao-de-rubi": {
       "ato": "patamar4",
       "antigo": "patamar4-ameacas",
-      "assinatura": "7ac475e8",
+      "assinatura": "a482e334",
       "assinaturas": [
         "872bc840",
-        "7ac475e8"
+        "7ac475e8",
+        "a482e334"
       ]
     }
   },
@@ -833,7 +834,7 @@
             "type": "dano",
             "parts": [
               [
-                "3d12+15",
+                "3d12+17",
                 "perfuracao",
                 ""
               ],
@@ -1041,7 +1042,7 @@
             "type": "dano",
             "parts": [
               [
-                "3d8+15",
+                "3d8+17",
                 "impacto",
                 ""
               ],
@@ -1214,7 +1215,7 @@
       "img": "systems/tormenta20/icons/poderes/ameacas/agarrar.webp",
       "system": {
         "description": {
-          "value": "<p style=\"text-align:justify\">Quando acerta um ataque de mordida, pode fazer a manobra agarrar como ação livre (teste +56).</p><p class=\"cdr-ref\"><i>No sistema:</i> @UUID[Compendium.tormenta20.habilidades-de-criaturas.Item.uor3YTotDJ33vJYN]{Agarrar Aprimorado}</p>",
+          "value": "<p style=\"text-align:justify\">Quando acerta um ataque de mordida, pode fazer a manobra agarrar como ação livre (teste +58).</p><p class=\"cdr-ref\"><i>No sistema:</i> @UUID[Compendium.tormenta20.habilidades-de-criaturas.Item.uor3YTotDJ33vJYN]{Agarrar Aprimorado}</p>",
           "unidentified": ""
         },
         "source": "Coração de Rubi — Horizonte de Sangue",
@@ -1246,7 +1247,7 @@
             "type": "formula",
             "parts": [
               [
-                "1d20+56",
+                "1d20+58",
                 "",
                 ""
               ]
@@ -1295,7 +1296,7 @@
       "img": "icons/svg/upgrade.svg",
       "system": {
         "description": {
-          "value": "<p style=\"text-align:justify\">Se sofrer 20 ou mais de eletricidade ou fogo mágicos, a água evapora numa nuvem corrosiva de 6 m ao redor. Quem começa o turno nela sofre 10d6 de ácido e fica enjoado (Fort CD 42 reduz à metade e evita). Dentro da nuvem: deslocamento 3 m, –2 em ataque e dano, camuflagem leve até 1,5 m e total além disso.</p>",
+          "value": "<p style=\"text-align:justify\">Se sofrer 20 ou mais de eletricidade ou fogo mágicos, a água evapora numa nuvem corrosiva de 6 m ao redor. Quem começa o turno nela sofre 10d6+2 de ácido e fica enjoado (Fort CD 44 reduz à metade e evita). Dentro da nuvem: deslocamento 3 m, –2 em ataque e dano, camuflagem leve até 1,5 m e total além disso.</p>",
           "unidentified": ""
         },
         "source": "Coração de Rubi — Horizonte de Sangue",
@@ -1327,7 +1328,7 @@
             "type": "dano",
             "parts": [
               [
-                "10d6",
+                "10d6+2",
                 "acido",
                 ""
               ]
@@ -1443,7 +1444,7 @@
       "img": "icons/svg/upgrade.svg",
       "system": {
         "description": {
-          "value": "<p style=\"text-align:justify\">Se começa o turno agarrando uma criatura Grande ou menor, faz um teste de agarrar; se vencer, a engolfa: continua agarrada, submersa, sufocando e sofrendo 10d6 de ácido no início de cada rodada do elemental. Escapa com Atletismo (natação) CD 42.</p>",
+          "value": "<p style=\"text-align:justify\">Se começa o turno agarrando uma criatura Grande ou menor, faz um teste de agarrar; se vencer, a engolfa: continua agarrada, submersa, sufocando e sofrendo 10d6+2 de ácido no início de cada rodada do elemental. Escapa com Atletismo (natação) CD 44.</p>",
           "unidentified": ""
         },
         "source": "Coração de Rubi — Horizonte de Sangue",
@@ -1475,7 +1476,7 @@
             "type": "dano",
             "parts": [
               [
-                "10d6",
+                "10d6+2",
                 "acido",
                 ""
               ]
@@ -1605,7 +1606,7 @@
       "img": "icons/svg/upgrade.svg",
       "system": {
         "description": {
-          "value": "<p style=\"text-align:justify\">Uma criatura em alcance médio sofre 10d6 (metade ácido, metade impacto) e fica caída (Ref CD 42 reduz à metade e evita). Falha por 10+: empurrada 6 m e armadura/escudo corroído (–1 na Defesa). Recarga (movimento).</p>",
+          "value": "<p style=\"text-align:justify\">Uma criatura em alcance médio sofre 10d6+2 (metade ácido, metade impacto) e fica caída (Ref CD 44 reduz à metade e evita). Falha por 10+: empurrada 6 m e armadura/escudo corroído (–1 na Defesa). Recarga (movimento).</p>",
           "unidentified": ""
         },
         "source": "Coração de Rubi — Horizonte de Sangue",
@@ -1637,7 +1638,7 @@
             "type": "dano",
             "parts": [
               [
-                "5d6",
+                "5d6+2",
                 "acido",
                 ""
               ]

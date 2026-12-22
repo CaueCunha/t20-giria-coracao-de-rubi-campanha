@@ -9,7 +9,7 @@
     },
     "detalhes": {
       "goal": "<p style=\"text-align:justify\"><b>Parte 1, Cenas 2 a 4 (Academia Arcana).</b></p><p style=\"text-align:justify\">A prova de três etapas de Reynard numa câmara planar de 30 m de lado que simula a Tormenta. Depois de cada vitória, Reynard pergunta se o grupo quer continuar.</p>",
-      "effects": "<p style=\"text-align:justify\"><b>Etapa 1 — Amostra Grátis:</b> @UUID[Compendium.giria-t20.ameacas.Actor.iyw5BEMbEtquOLqT]{ezzayn}. Derrota (mais da metade inconsciente): Reynard manda o grupo embora, sem prêmio. Vitória e parada: uma armadura rubra por herói.</p><p style=\"text-align:justify\"><b>Etapa 2 — Fauna Lefeu:</b> 2 esmagadores coletivos (absorvidos reaparecem inconscientes). Derrota: armaduras, com desapontamento. Vitória e parada: armaduras e o mapa de Reynard.</p><p style=\"text-align:justify\"><b>Etapa 3 — Das Profundezas Carmesim:</b> o zirradak (Conhecimento CD 36). Derrota (alguém em risco de morte): mesmas recompensas da etapa 2. Vitória: noite na Academia, as histórias da Companhia Rubra e Reynard como parceiro a partir da Parte 2.</p>",
+      "effects": "<p style=\"text-align:justify\"><b>Etapa 1 — Amostra Grátis:</b> @UUID[Compendium.giria-t20.ameacas.Actor.iyw5BEMbEtquOLqT]{ezzayn}. Derrota (mais da metade inconsciente): Reynard manda o grupo embora, sem prêmio. Vitória e parada: uma armadura rubra por herói.</p><p style=\"text-align:justify\"><b>Etapa 2 — Fauna Lefeu:</b> 3 esmagadores coletivos (livro: 2; absorvidos reaparecem inconscientes). Derrota: armaduras, com desapontamento. Vitória e parada: armaduras e o mapa de Reynard.</p><p style=\"text-align:justify\"><b>Etapa 3 — Das Profundezas Carmesim:</b> o zirradak (Conhecimento CD 36). Derrota (alguém em risco de morte): mesmas recompensas da etapa 2. Vitória: noite na Academia, as histórias da Companhia Rubra e Reynard como parceiro a partir da Parte 2.</p>",
       "actions": "<p style=\"text-align:justify\">Reynard assiste por uma janela de campo de força (com quem não quiser participar). Ao fim, vá para a Cena 5.</p>"
     }
   },
@@ -23,9 +23,10 @@
     "giriarpg-coracao-de-rubi": {
       "ato": "patamar4",
       "antigo": "patamar4-ameacas",
-      "assinatura": "3f3e8399",
+      "assinatura": "d836876d",
       "assinaturas": [
-        "3f3e8399"
+        "3f3e8399",
+        "d836876d"
       ]
     }
   },

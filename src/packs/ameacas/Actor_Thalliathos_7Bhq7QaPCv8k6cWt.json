@@ -93,10 +93,10 @@
     },
     "attributes": {
       "nd": "14",
-      "cd": 40,
+      "cd": 42,
       "pv": {
-        "value": 480,
-        "max": 480,
+        "value": 672,
+        "max": 672,
         "temp": 0,
         "min": 0
       },
@@ -176,7 +176,7 @@
       "equipamento": "",
       "tesouro": "Padrão (ou tesouro de ND 14 dobrado, se o grupo saquear Tyros).",
       "biography": {
-        "value": "<p style=\"text-align:justify\">Filho de Sckhar e barão-fantoche de Tyros, estudioso de magia arcana. Parou de repassar os tributos e gastou fortunas para virar um dragão verdadeiro; conseguiu prender a essência de um dragão num rubi da coroa. Lança magias como um conjurador arcano de 15º nível (CD 40). Parte 3, Cena 6. Ao ser derrotado, a coroa se despedaça e o rubi solta a névoa vermelha que energiza o Parvathar com fogo.</p>",
+        "value": "<p><b>Ficha para 6 personagens:</b> PV 672 (livro: 480), +2 em testes e dano e CD 42 (livro: 40).</p><p style=\"text-align:justify\">Filho de Sckhar e barão-fantoche de Tyros, estudioso de magia arcana. Parou de repassar os tributos e gastou fortunas para virar um dragão verdadeiro; conseguiu prender a essência de um dragão num rubi da coroa. Lança magias como um conjurador arcano de 15º nível (CD 42). Parte 3, Cena 6. Ao ser derrotado, a coroa se despedaça e o rubi solta a névoa vermelha que energiza o Parvathar com fogo.</p>",
         "public": ""
       },
       "origem": "",
@@ -426,7 +426,7 @@
       },
       "conh": {
         "treinado": false,
-        "outros": 4,
+        "outros": 6,
         "custom": false,
         "label": "",
         "atributo": "int",
@@ -466,7 +466,7 @@
       },
       "fort": {
         "treinado": false,
-        "outros": 5,
+        "outros": 7,
         "custom": false,
         "label": "",
         "atributo": "con",
@@ -496,7 +496,7 @@
       },
       "inic": {
         "treinado": false,
-        "outros": 4,
+        "outros": 6,
         "custom": false,
         "label": "",
         "atributo": "des",
@@ -506,7 +506,7 @@
       },
       "inti": {
         "treinado": false,
-        "outros": 4,
+        "outros": 6,
         "custom": false,
         "label": "",
         "atributo": "car",
@@ -556,7 +556,7 @@
       },
       "luta": {
         "treinado": false,
-        "outros": 0,
+        "outros": 2,
         "custom": false,
         "label": "",
         "atributo": "for",
@@ -566,7 +566,7 @@
       },
       "mist": {
         "treinado": false,
-        "outros": 6,
+        "outros": 8,
         "custom": false,
         "label": "",
         "atributo": "int",
@@ -576,7 +576,7 @@
       },
       "nobr": {
         "treinado": false,
-        "outros": 6,
+        "outros": 8,
         "custom": false,
         "label": "",
         "atributo": "int",
@@ -586,7 +586,7 @@
       },
       "perc": {
         "treinado": false,
-        "outros": 4,
+        "outros": 6,
         "custom": false,
         "label": "",
         "atributo": "sab",
@@ -606,7 +606,7 @@
       },
       "pont": {
         "treinado": false,
-        "outros": 0,
+        "outros": 2,
         "custom": false,
         "label": "",
         "atributo": "des",
@@ -616,7 +616,7 @@
       },
       "refl": {
         "treinado": false,
-        "outros": 15,
+        "outros": 17,
         "custom": false,
         "label": "",
         "atributo": "des",
@@ -646,7 +646,7 @@
       },
       "vont": {
         "treinado": false,
-        "outros": 22,
+        "outros": 24,
         "custom": false,
         "label": "",
         "atributo": "sab",
@@ -758,10 +758,11 @@
     "giriarpg-coracao-de-rubi": {
       "ato": "patamar2",
       "antigo": "patamar2-ameacas",
-      "assinatura": "12312e93",
+      "assinatura": "65c9ff75",
       "assinaturas": [
         "0261189c",
-        "12312e93"
+        "12312e93",
+        "65c9ff75"
       ]
     }
   },
@@ -2379,7 +2380,7 @@
             "type": "dano",
             "parts": [
               [
-                "6d6",
+                "6d6+2",
                 "fogo",
                 ""
               ]
@@ -3354,7 +3355,7 @@
             "type": "dano",
             "parts": [
               [
-                "2d6+12",
+                "2d6+14",
                 "impacto",
                 ""
               ]
@@ -3619,7 +3620,7 @@
             "type": "dano",
             "parts": [
               [
-                "10d8",
+                "10d8+2",
                 "corte",
                 ""
               ]

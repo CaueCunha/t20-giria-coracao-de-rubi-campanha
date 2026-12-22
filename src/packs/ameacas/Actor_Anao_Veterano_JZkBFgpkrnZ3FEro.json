@@ -176,7 +176,7 @@
       "equipamento": "Besta pesada, escudo pesado, machado anão, meia armadura, virotes x10.",
       "tesouro": "Nenhum.",
       "biography": {
-        "value": "<p style=\"text-align:justify\">Andar 1: área 2 (x2, pedem ajuda na 2ª rodada; os humanos da área 3 chegam na 3ª) e área 7 (x3, com Zhura; cada um mata um refém se o grupo atacar). Andar 2: área 3 (x3, emboscada atrás dos caixotes de bombas).</p>",
+        "value": "<p style=\"text-align:justify\">Andar 1: área 2 (x3; livro: 2; pedem ajuda na 2ª rodada, os humanos da área 3 chegam na 3ª) e área 7 (x4; livro: 3; com Zhura, cada um mata um refém se o grupo atacar). Andar 2: área 3 (x5; livro: 3; emboscada atrás dos caixotes de bombas).</p>",
         "public": ""
       },
       "origem": "",
@@ -758,11 +758,12 @@
     "giriarpg-coracao-de-rubi": {
       "ato": "patamar1",
       "antigo": "patamar1-ameacas",
-      "assinatura": "d030d949",
+      "assinatura": "e280fe57",
       "assinaturas": [
         "dae54edd",
         "24fe7592",
-        "d030d949"
+        "d030d949",
+        "e280fe57"
       ]
     }
   },

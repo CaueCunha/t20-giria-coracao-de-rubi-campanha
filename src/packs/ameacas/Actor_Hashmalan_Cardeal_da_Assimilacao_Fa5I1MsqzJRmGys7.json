@@ -93,10 +93,10 @@
     },
     "attributes": {
       "nd": "20",
-      "cd": 51,
+      "cd": 53,
       "pv": {
-        "value": 800,
-        "max": 800,
+        "value": 1120,
+        "max": 1120,
         "temp": 0,
         "min": 0
       },
@@ -176,7 +176,7 @@
       "equipamento": "",
       "tesouro": "Nenhum.",
       "biography": {
-        "value": "<p style=\"text-align:justify\">Lefeu construído por Aharadak para assimilar todo o conhecimento de Arton, paródia do sumo-sacerdote de Tanna-Toh: corpo de matéria fibrosa vermelha, globo luminoso no lugar da cabeça, quatro livros flutuantes. Parte 3, Cena 4: testa o grupo com enigmas (perigo Enigmas de Hashmalan); só luta se o grupo acertar menos de sete. Atacado antes disso, teletransporta o globo e volta com corpo novo sete segundos depois. A 0 PV, o globo vira a Essência da Assimilação.</p>",
+        "value": "<p><b>Ficha para 6 personagens:</b> PV 1120 (livro: 800), +2 em testes e dano e CD 53 (livro: 51).</p><p style=\"text-align:justify\">Lefeu construído por Aharadak para assimilar todo o conhecimento de Arton, paródia do sumo-sacerdote de Tanna-Toh: corpo de matéria fibrosa vermelha, globo luminoso no lugar da cabeça, quatro livros flutuantes. Parte 3, Cena 4: testa o grupo com enigmas (perigo Enigmas de Hashmalan); só luta se o grupo acertar menos de sete. Atacado antes disso, teletransporta o globo e volta com corpo novo sete segundos depois. A 0 PV, o globo vira a Essência da Assimilação.</p>",
         "public": ""
       },
       "origem": "",
@@ -426,7 +426,7 @@
       },
       "conh": {
         "treinado": false,
-        "outros": 11,
+        "outros": 13,
         "custom": false,
         "label": "",
         "atributo": "int",
@@ -466,7 +466,7 @@
       },
       "fort": {
         "treinado": false,
-        "outros": 16,
+        "outros": 18,
         "custom": false,
         "label": "",
         "atributo": "con",
@@ -496,7 +496,7 @@
       },
       "inic": {
         "treinado": false,
-        "outros": 17,
+        "outros": 19,
         "custom": false,
         "label": "",
         "atributo": "des",
@@ -556,7 +556,7 @@
       },
       "luta": {
         "treinado": false,
-        "outros": 0,
+        "outros": 2,
         "custom": false,
         "label": "",
         "atributo": "for",
@@ -566,7 +566,7 @@
       },
       "mist": {
         "treinado": false,
-        "outros": 11,
+        "outros": 13,
         "custom": false,
         "label": "",
         "atributo": "int",
@@ -586,7 +586,7 @@
       },
       "perc": {
         "treinado": false,
-        "outros": 13,
+        "outros": 15,
         "custom": false,
         "label": "",
         "atributo": "sab",
@@ -606,7 +606,7 @@
       },
       "pont": {
         "treinado": false,
-        "outros": 0,
+        "outros": 2,
         "custom": false,
         "label": "",
         "atributo": "des",
@@ -616,7 +616,7 @@
       },
       "refl": {
         "treinado": false,
-        "outros": 17,
+        "outros": 19,
         "custom": false,
         "label": "",
         "atributo": "des",
@@ -646,7 +646,7 @@
       },
       "vont": {
         "treinado": false,
-        "outros": 13,
+        "outros": 15,
         "custom": false,
         "label": "",
         "atributo": "sab",
@@ -758,10 +758,11 @@
     "giriarpg-coracao-de-rubi": {
       "ato": "patamar4",
       "antigo": "patamar4-ameacas",
-      "assinatura": "10aaab34",
+      "assinatura": "ac821447",
       "assinaturas": [
         "5083ca9c",
-        "10aaab34"
+        "10aaab34",
+        "ac821447"
       ]
     }
   },
@@ -788,7 +789,7 @@
       "img": "systems/tormenta20/icons/poderes/ameacas/magias.webp",
       "system": {
         "description": {
-          "value": "<p style=\"text-align:justify\">Faz testes de qualquer perícia como se fosse treinado, com +33.</p>",
+          "value": "<p style=\"text-align:justify\">Faz testes de qualquer perícia como se fosse treinado, com +35.</p>",
           "unidentified": ""
         },
         "source": "Coração de Rubi — Horizonte de Sangue",
@@ -820,7 +821,7 @@
             "type": "formula",
             "parts": [
               [
-                "1d20+33",
+                "1d20+35",
                 "",
                 ""
               ]
@@ -935,7 +936,7 @@
       "img": "icons/svg/book.svg",
       "system": {
         "description": {
-          "value": "<p style=\"text-align:justify\">Criaturas que comecem o turno em alcance curto ou que vejam a criatura pela primeira vez na cena perdem 3d12 PM (Vontade CD 49 evita).</p><p class=\"cdr-ref\"><i>No sistema:</i> @UUID[Compendium.tormenta20.habilidades-de-criaturas.Item.8nFwKzbB32HSlNC5]{Insanidade da Tormenta}</p>",
+          "value": "<p style=\"text-align:justify\">Criaturas que comecem o turno em alcance curto ou que vejam a criatura pela primeira vez na cena perdem 3d12 PM (Vontade CD 51 evita).</p><p class=\"cdr-ref\"><i>No sistema:</i> @UUID[Compendium.tormenta20.habilidades-de-criaturas.Item.8nFwKzbB32HSlNC5]{Insanidade da Tormenta}</p>",
           "unidentified": ""
         },
         "source": "Coração de Rubi — Horizonte de Sangue",
@@ -1016,7 +1017,7 @@
       "img": "systems/tormenta20/icons/poderes/ameacas/magias.webp",
       "system": {
         "description": {
-          "value": "<p style=\"text-align:justify\">Lança e sustenta qualquer magia arcana ou divina sem gastar PM, como conjurador de 20º nível (CD 51, limite de PM 32), mas só sustenta uma magia por rodada.</p>",
+          "value": "<p style=\"text-align:justify\">Lança e sustenta qualquer magia arcana ou divina sem gastar PM, como conjurador de 20º nível (CD 53, limite de PM 32), mas só sustenta uma magia por rodada.</p>",
           "unidentified": ""
         },
         "source": "Coração de Rubi — Horizonte de Sangue",

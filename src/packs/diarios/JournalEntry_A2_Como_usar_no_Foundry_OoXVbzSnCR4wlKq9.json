@@ -9,10 +9,11 @@
     "giriarpg-coracao-de-rubi": {
       "ato": "patamar1",
       "antigo": "patamar1-diarios",
-      "assinatura": "16e0e404",
+      "assinatura": "3d30e495",
       "assinaturas": [
         "b71b7086",
-        "16e0e404"
+        "16e0e404",
+        "3d30e495"
       ]
     }
   },
@@ -43,7 +44,7 @@
         "level": 1
       },
       "text": {
-        "content": "<p>Tudo desta aventura fica nas pastas <strong>Coração de Rubi / Aventura 2 · O Segredo das Minas</strong> (Atores, Itens, Macros e Diários). As ameaças estão em <em>Ameaças</em>, os perigos em <em>Armadilhas e Enigmas</em> e os parceiros em <em>Parceiros</em>. Cenas e mapas ficam por sua conta.</p>\n<p>Fonte: livro <em>Coração de Rubi</em>, pp. 29–45. Os valores das fichas foram conferidos contra o livro: Defesa, PV, CD, iniciativa, percepção, resistências e ataques batem em todas.</p>",
+        "content": "<p>Tudo desta aventura fica nas pastas <strong>Coração de Rubi / Aventura 2 · O Segredo das Minas</strong> (Atores, Itens, Macros e Diários). As ameaças estão em <em>Ameaças</em>, os perigos em <em>Armadilhas e Enigmas</em> e os parceiros em <em>Parceiros</em>. Cenas e mapas ficam por sua conta.</p>\n<p>Fonte: livro <em>Coração de Rubi</em>, pp. 29–45. Os valores foram conferidos contra o livro; Stroka, Zhura, Jaren, Guardião de Rubi, Troll Rubi, Abominação Rubi e K (hostil) vêm ajustados para 6 personagens (veja \"Mesa de 6 personagens\").</p>",
         "format": 1,
         "markdown": ""
       },
@@ -81,7 +82,7 @@
         "level": 1
       },
       "text": {
-        "content": "<table>\n<thead>\n<tr>\n<th>Ameaça</th>\n<th>ND</th>\n<th>Onde</th>\n<th>Automação</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Anão Capanga</td>\n<td>½</td>\n<td>Cena 3 (x4)</td>\n<td>Ataque e dano prontos</td>\n</tr>\n<tr>\n<td>Stroka</td>\n<td>3</td>\n<td>Cena 3</td>\n<td>Bloqueio com Escudo (RD 5 por 1 rodada, pelo cartão); Contra-golpe usa o ataque de escudo</td>\n</tr>\n<tr>\n<td>Anão Veterano</td>\n<td>2</td>\n<td>A1 áreas 2 e 7; A2 área 3</td>\n<td>Machado anão e besta pesada</td>\n</tr>\n<tr>\n<td>Humano Mercenário</td>\n<td>1</td>\n<td>A1 áreas 3, 4 e 5</td>\n<td>Golpe Covarde opcional (+2 ataque, +2d6)</td>\n</tr>\n<tr>\n<td>Lobo</td>\n<td>½</td>\n<td>A1 área 5</td>\n<td>Copiado do compêndio do sistema</td>\n</tr>\n<tr>\n<td>Zhura</td>\n<td>4</td>\n<td>A1 área 7</td>\n<td>Ferreira Elemental (escolhe o elemento na janela do ataque, +1d6); Ordens (+2 em perícias até o fim da cena, pelo cartão)</td>\n</tr>\n<tr>\n<td>Humano Matador</td>\n<td>2</td>\n<td>A2 áreas 6 e 8</td>\n<td>Golpe Covarde opcional (+2 ataque, +3d6)</td>\n</tr>\n<tr>\n<td>Mago Matador</td>\n<td>3</td>\n<td>A2 áreas 6 e 8</td>\n<td>8 magias do compêndio, CD 19, 28 PM; Arcano de Batalha (+4 automático em Seta Infalível e Bola de Fogo)</td>\n</tr>\n<tr>\n<td>Jaren</td>\n<td>5</td>\n<td>A2 área 8</td>\n<td>Espada com +2d4 ácido automático; Bomba de Ácido (6d4+6, Ref CD 23, botão Vulnerável); Pasmo (1 rodada) ao ouvir falar de Lonien</td>\n</tr>\n<tr>\n<td>Guardião de Aço</td>\n<td>4</td>\n<td>A3 área 6; A4 áreas 2 e 6</td>\n<td>Pancada com botão Atordoado (1 rodada), que some sozinho e leva o Desprevenido junto</td>\n</tr>\n<tr>\n<td>Guardião de Rubi</td>\n<td>5</td>\n<td>A3 área 7; A4 área 2</td>\n<td>Pancada ignora RD 10 sozinha; botão Sangrando; Sensores; rolagem de fortificação 75%</td>\n</tr>\n<tr>\n<td>Troll Rubi</td>\n<td>5</td>\n<td>A3 áreas 5 e 7</td>\n<td>Garra ignora RD 10 sozinha; Dilacerar; cura acelerada 15 (automática); imune a fogo; fortificação 50%</td>\n</tr>\n<tr>\n<td>Abominação Rubi</td>\n<td>8</td>\n<td>A4 área 7</td>\n<td>Pancada ignora RD 15 + Sangrando; mordida com Atordoado (1 rodada); Dilacerar; cura acelerada 10 (automática); imune a atordoado e paralisado</td>\n</tr>\n<tr>\n<td>K (hostil)</td>\n<td>5</td>\n<td>A3 área 3 ou epílogo</td>\n<td>Guardião de rubi com Int 2 (o livro diz \"Inteligência 15\", notação antiga)</td>\n</tr>\n</tbody>\n</table>\n<p>Gorloggs (A2 área 5) ficaram de fora, como você decidiu antes. As fichas de Guardião de Rubi, Abominação Rubi e K usam as artes da pasta <em>2. NPCs/Aventura 2</em>.</p>",
+        "content": "<table>\n<thead>\n<tr>\n<th>Ameaça</th>\n<th>ND</th>\n<th>Onde</th>\n<th>Automação</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Anão Capanga</td>\n<td>½</td>\n<td>Cena 3 (x6)</td>\n<td>Ataque e dano prontos</td>\n</tr>\n<tr>\n<td>Stroka</td>\n<td>3</td>\n<td>Cena 3</td>\n<td>Bloqueio com Escudo (RD 5 por 1 rodada, pelo cartão); Contra-golpe usa o ataque de escudo</td>\n</tr>\n<tr>\n<td>Anão Veterano</td>\n<td>2</td>\n<td>A1 áreas 2 e 7; A2 área 3</td>\n<td>Machado anão e besta pesada</td>\n</tr>\n<tr>\n<td>Humano Mercenário</td>\n<td>1</td>\n<td>A1 áreas 3, 4 e 5</td>\n<td>Golpe Covarde opcional (+2 ataque, +2d6)</td>\n</tr>\n<tr>\n<td>Lobo</td>\n<td>½</td>\n<td>A1 área 5</td>\n<td>Copiado do compêndio do sistema</td>\n</tr>\n<tr>\n<td>Zhura</td>\n<td>4</td>\n<td>A1 área 7</td>\n<td>Ferreira Elemental (escolhe o elemento na janela do ataque, +1d6); Ordens (+2 em perícias até o fim da cena, pelo cartão)</td>\n</tr>\n<tr>\n<td>Humano Matador</td>\n<td>2</td>\n<td>A2 áreas 6 e 8</td>\n<td>Golpe Covarde opcional (+2 ataque, +3d6)</td>\n</tr>\n<tr>\n<td>Mago Matador</td>\n<td>3</td>\n<td>A2 áreas 6 e 8</td>\n<td>8 magias do compêndio, CD 19, 28 PM; Arcano de Batalha (+4 automático em Seta Infalível e Bola de Fogo)</td>\n</tr>\n<tr>\n<td>Jaren</td>\n<td>5</td>\n<td>A2 área 8</td>\n<td>Espada com +2d4 ácido automático; Bomba de Ácido (6d4+8, Ref CD 25, botão Vulnerável); Pasmo (1 rodada) ao ouvir falar de Lonien</td>\n</tr>\n<tr>\n<td>Guardião de Aço</td>\n<td>4</td>\n<td>A3 área 6; A4 áreas 2 e 6</td>\n<td>Pancada com botão Atordoado (1 rodada), que some sozinho e leva o Desprevenido junto</td>\n</tr>\n<tr>\n<td>Guardião de Rubi</td>\n<td>5</td>\n<td>A3 área 7; A4 área 2</td>\n<td>Pancada ignora RD 10 sozinha; botão Sangrando; Sensores; rolagem de fortificação 75%</td>\n</tr>\n<tr>\n<td>Troll Rubi</td>\n<td>5</td>\n<td>A3 áreas 5 e 7</td>\n<td>Garra ignora RD 10 sozinha; Dilacerar; cura acelerada 15 (automática); imune a fogo; fortificação 50%</td>\n</tr>\n<tr>\n<td>Abominação Rubi</td>\n<td>8</td>\n<td>A4 área 7</td>\n<td>Pancada ignora RD 15 + Sangrando; mordida com Atordoado (1 rodada); Dilacerar; cura acelerada 10 (automática); imune a atordoado e paralisado</td>\n</tr>\n<tr>\n<td>K (hostil)</td>\n<td>5</td>\n<td>A3 área 3 ou epílogo</td>\n<td>Guardião de rubi com Int 2 (o livro diz \"Inteligência 15\", notação antiga)</td>\n</tr>\n</tbody>\n</table>\n<p>Gorloggs (A2 área 5) ficaram de fora, como você decidiu antes. As fichas de Guardião de Rubi, Abominação Rubi e K usam as artes da pasta <em>2. NPCs/Aventura 2</em>.</p>",
         "format": 1,
         "markdown": ""
       },
@@ -261,6 +262,44 @@
         "exportSource": null
       },
       "_key": "!journal.pages!OoXVbzSnCR4wlKq9.qXHe6nZ7EG8lbv4O"
+    },
+    {
+      "name": "Mesa de 6 personagens",
+      "type": "text",
+      "sort": 700,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>O livro é escrito para 4 personagens. O ajuste usa o dobro da regra dele para 5 (<i>Coração de Rubi</i>, p. 5).</p><ul><li><b>Quem luta sozinho ou lidera:</b> +2 em testes, dano e CD das habilidades e +40% de PV. Já está na ficha. Defesa, cura acelerada e RD ficam como no livro.</li><li><b>Grupos:</b> cerca de 50% mais criaturas, com a ficha do livro. O roteiro traz o número novo e o do livro entre parênteses.</li><li><b>Perigos complexos do livro:</b> +2 nas CDs. Armadilhas, enigmas e outros testes estendidos não mudam.</li><li><b>Criaturas do Giria T20:</b> a ficha é a de lá. Onde uma delas luta sozinha, o roteiro avisa o que somar na mesa.</li><li><b>Trolls rubi (Andar 3, área 5):</b> continuam 2, com a ficha ajustada, em vez de um terceiro troll.</li></ul><table><thead><tr><th>Ficha ajustada</th><th>PV do livro</th><th>PV</th><th>CD</th></tr></thead><tbody><tr><td>@UUID[Compendium.giriarpg-coracao-de-rubi.ameacas.Actor.xKjy59Oo80vbJuYR]{Stroka}</td><td>105</td><td>147</td><td>—</td></tr><tr><td>@UUID[Compendium.giriarpg-coracao-de-rubi.ameacas.Actor.8nF417WMPtOsk3Va]{Zhura}</td><td>145</td><td>203</td><td>—</td></tr><tr><td>@UUID[Compendium.giriarpg-coracao-de-rubi.ameacas.Actor.ZLiUT36p3ZxOVNFO]{Jaren}</td><td>140</td><td>196</td><td>23 → 25</td></tr><tr><td>@UUID[Compendium.giriarpg-coracao-de-rubi.ameacas.Actor.1wlNB8OincRyIcRm]{Guardião de Rubi}</td><td>190</td><td>266</td><td>20 → 22</td></tr><tr><td>@UUID[Compendium.giriarpg-coracao-de-rubi.ameacas.Actor.xeorJiEASGyQ8e8V]{Troll Rubi}</td><td>200</td><td>280</td><td>—</td></tr><tr><td>@UUID[Compendium.giriarpg-coracao-de-rubi.ameacas.Actor.S1zN7ZeUIIMzPKhZ]{Abominação Rubi}</td><td>322</td><td>451</td><td>26 → 28</td></tr><tr><td>@UUID[Compendium.giriarpg-coracao-de-rubi.ameacas.Actor.I5nmDojbL3CulmVG]{K (hostil)}</td><td>190</td><td>266</td><td>20 → 22</td></tr></tbody></table>",
+        "format": 1,
+        "markdown": ""
+      },
+      "_id": "m95kh3rDomZ9NwtN",
+      "system": {},
+      "image": {
+        "caption": ""
+      },
+      "video": {},
+      "src": null,
+      "category": null,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.366",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.4",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!OoXVbzSnCR4wlKq9.m95kh3rDomZ9NwtN"
     }
   ],
   "_key": "!journal!OoXVbzSnCR4wlKq9"

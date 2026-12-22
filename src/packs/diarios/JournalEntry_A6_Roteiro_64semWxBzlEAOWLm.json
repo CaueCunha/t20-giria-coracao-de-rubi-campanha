@@ -9,9 +9,10 @@
     "giriarpg-coracao-de-rubi": {
       "ato": "patamar4",
       "antigo": "patamar4-diarios",
-      "assinatura": "fa3a4c7e",
+      "assinatura": "718897e8",
       "assinaturas": [
-        "fa3a4c7e"
+        "fa3a4c7e",
+        "718897e8"
       ]
     }
   },
@@ -80,7 +81,7 @@
         "level": 1
       },
       "text": {
-        "content": "<ul><li><b>Introdução:</b> Ezequias manda o grupo à Academia Arcana com a @UUID[Compendium.giriarpg-coracao-de-rubi.itens.Item.05Bo79vCYTZWBGEt]{Chave de Wynna}: procurar Venturella Hoffart, assistente do Arquimago Reynard.</li><li><b>Cena 1 — A Academia Arcana:</b> Venturella, sulfure de pele rubra e terno cinza, leva o grupo ao Centro de Testes. Reynard, líder da lendária Companhia Rubra, quer ter certeza de que não os manda para a morte e propõe uma prova em três etapas.</li><li><b>Cenas 2 a 4 — A Prova:</b> @UUID[Compendium.giriarpg-coracao-de-rubi.ameacas.Actor.iBVXOc0DiBoFlmGe]{Prova da Câmara Planar}: @UUID[Compendium.giria-t20.ameacas.Actor.iyw5BEMbEtquOLqT]{ezzayn}, depois 2 @UUID[Compendium.giriarpg-coracao-de-rubi.ameacas.Actor.IOW66LxdEoOX8xDk]{esmagadores coletivos}, depois o @UUID[Compendium.giriarpg-coracao-de-rubi.ameacas.Actor.WpsuFowoB7BZCN3M]{zirradak}. Recompensas: @UUID[Compendium.giriarpg-coracao-de-rubi.itens.Item.ukgLhhA6AbVKiuJi]{armaduras rubras}, @UUID[Compendium.giriarpg-coracao-de-rubi.itens.Item.KV87wswsqV77eSwG]{Mapa de Reynard} e @UUID[Compendium.giriarpg-coracao-de-rubi.poderes.Item.g6EaNPTIikL9xQQR]{Reynard como parceiro}.</li><li><b>Cena 5 — A Ferramenta Certa:</b> Ezequias separou os melhores lingotes de aço-rubi e manda o grupo a Rhond com a @UUID[Compendium.giriarpg-coracao-de-rubi.itens.Item.cPfZCl5bFgkSdU8h]{Carta dos clérigos de Rhond} e o Parvathar.</li><li><b>Cena 6 — A Ferro e Fogo:</b> @UUID[Compendium.giriarpg-coracao-de-rubi.ameacas.Actor.5IiPztbc9uz99R6c]{Rhond, o Deus das Armas}: @UUID[Compendium.giriarpg-coracao-de-rubi.ameacas.Actor.OUDRMSIERrQmEPLN]{Duelo com Rhond}. Cada um recebe uma @UUID[Compendium.giriarpg-coracao-de-rubi.itens.Item.pirhe6YHkwnUdT5y]{Arma de Rhond} conforme as rodadas que aguentou. Depois, despedidas em Yuvalin.</li></ul>",
+        "content": "<ul><li><b>Introdução:</b> Ezequias manda o grupo à Academia Arcana com a @UUID[Compendium.giriarpg-coracao-de-rubi.itens.Item.05Bo79vCYTZWBGEt]{Chave de Wynna}: procurar Venturella Hoffart, assistente do Arquimago Reynard.</li><li><b>Cena 1 — A Academia Arcana:</b> Venturella, sulfure de pele rubra e terno cinza, leva o grupo ao Centro de Testes. Reynard, líder da lendária Companhia Rubra, quer ter certeza de que não os manda para a morte e propõe uma prova em três etapas.</li><li><b>Cenas 2 a 4 — A Prova:</b> @UUID[Compendium.giriarpg-coracao-de-rubi.ameacas.Actor.iBVXOc0DiBoFlmGe]{Prova da Câmara Planar}: @UUID[Compendium.giria-t20.ameacas.Actor.iyw5BEMbEtquOLqT]{ezzayn} (sozinho contra 6 personagens: PV ×1,4 e +2 em testes, dano e CDs), depois 3 @UUID[Compendium.giriarpg-coracao-de-rubi.ameacas.Actor.IOW66LxdEoOX8xDk]{esmagadores coletivos} (livro: 2), depois o @UUID[Compendium.giriarpg-coracao-de-rubi.ameacas.Actor.WpsuFowoB7BZCN3M]{zirradak}. Recompensas: @UUID[Compendium.giriarpg-coracao-de-rubi.itens.Item.ukgLhhA6AbVKiuJi]{armaduras rubras}, @UUID[Compendium.giriarpg-coracao-de-rubi.itens.Item.KV87wswsqV77eSwG]{Mapa de Reynard} e @UUID[Compendium.giriarpg-coracao-de-rubi.poderes.Item.g6EaNPTIikL9xQQR]{Reynard como parceiro}.</li><li><b>Cena 5 — A Ferramenta Certa:</b> Ezequias separou os melhores lingotes de aço-rubi e manda o grupo a Rhond com a @UUID[Compendium.giriarpg-coracao-de-rubi.itens.Item.cPfZCl5bFgkSdU8h]{Carta dos clérigos de Rhond} e o Parvathar.</li><li><b>Cena 6 — A Ferro e Fogo:</b> @UUID[Compendium.giriarpg-coracao-de-rubi.ameacas.Actor.5IiPztbc9uz99R6c]{Rhond, o Deus das Armas}: @UUID[Compendium.giriarpg-coracao-de-rubi.ameacas.Actor.OUDRMSIERrQmEPLN]{Duelo com Rhond}. Cada um recebe uma @UUID[Compendium.giriarpg-coracao-de-rubi.itens.Item.pirhe6YHkwnUdT5y]{Arma de Rhond} conforme as rodadas que aguentou. Depois, despedidas em Yuvalin.</li></ul>",
         "format": 1,
         "markdown": ""
       },

@@ -93,10 +93,10 @@
     },
     "attributes": {
       "nd": "16",
-      "cd": 42,
+      "cd": 44,
       "pv": {
-        "value": 800,
-        "max": 800,
+        "value": 1120,
+        "max": 1120,
         "temp": 0,
         "min": 0
       },
@@ -171,12 +171,12 @@
       "tipo": "mor",
       "raca": "Osteon",
       "resistencias": "imunidade a fogo e frio, redução de corte e perfuração 10",
-      "ataquescac": "Espada longa x2 +46 (1d8+35, 17, mais 2d6 fogo e 2d6 trevas).",
+      "ataquescac": "Espada longa x2 +48 (1d8+37, 17, mais 2d6 fogo e 2d6 trevas).",
       "ataquesad": "",
       "equipamento": "Armadura completa defensora, escudo pesado defensor, espada longa formidável ameaçadora.",
       "tesouro": "Nenhum.",
       "biography": {
-        "value": "<p style=\"text-align:justify\">Lorde General dos batalhões puristas em Yuvalin: príncipe osteon de um reino varrido pelo Exército Com Uma Nação que, em vez de vingança, abraçou a cultura dos opressores. Campeão do torneio do Deus do Duelo; traidor da bênção de Tenebra, segundo Lislah. Armadura branca impecável, chamas vermelhas nas órbitas, espada flamejante; some e reaparece ao atacar (teletransporte 18 m). Parte 2, Cena 13, na Fornalha Central. Recupera PV com o dano de fogo do calor (2d6 por rodada em todos) até a fornalha ser desativada.</p>",
+        "value": "<p><b>Ficha para 6 personagens:</b> PV 1120 (livro: 800), +2 em testes e dano e CD 44 (livro: 42).</p><p style=\"text-align:justify\">Lorde General dos batalhões puristas em Yuvalin: príncipe osteon de um reino varrido pelo Exército Com Uma Nação que, em vez de vingança, abraçou a cultura dos opressores. Campeão do torneio do Deus do Duelo; traidor da bênção de Tenebra, segundo Lislah. Armadura branca impecável, chamas vermelhas nas órbitas, espada flamejante; some e reaparece ao atacar (teletransporte 18 m). Parte 2, Cena 13, na Fornalha Central. Recupera PV com o dano de fogo do calor (2d6 por rodada em todos) até a fornalha ser desativada.</p>",
         "public": ""
       },
       "origem": "",
@@ -396,7 +396,7 @@
       },
       "atle": {
         "treinado": false,
-        "outros": 6,
+        "outros": 8,
         "custom": false,
         "label": "",
         "atributo": "for",
@@ -466,7 +466,7 @@
       },
       "fort": {
         "treinado": false,
-        "outros": 16,
+        "outros": 18,
         "custom": false,
         "label": "",
         "atributo": "con",
@@ -486,7 +486,7 @@
       },
       "guer": {
         "treinado": false,
-        "outros": 6,
+        "outros": 8,
         "custom": false,
         "label": "",
         "atributo": "int",
@@ -496,7 +496,7 @@
       },
       "inic": {
         "treinado": false,
-        "outros": 6,
+        "outros": 8,
         "custom": false,
         "label": "",
         "atributo": "des",
@@ -506,7 +506,7 @@
       },
       "inti": {
         "treinado": false,
-        "outros": 6,
+        "outros": 8,
         "custom": false,
         "label": "",
         "atributo": "car",
@@ -556,7 +556,7 @@
       },
       "luta": {
         "treinado": false,
-        "outros": 32,
+        "outros": 34,
         "custom": false,
         "label": "",
         "atributo": "for",
@@ -586,7 +586,7 @@
       },
       "perc": {
         "treinado": false,
-        "outros": 6,
+        "outros": 8,
         "custom": false,
         "label": "",
         "atributo": "sab",
@@ -606,7 +606,7 @@
       },
       "pont": {
         "treinado": false,
-        "outros": 0,
+        "outros": 2,
         "custom": false,
         "label": "",
         "atributo": "des",
@@ -616,7 +616,7 @@
       },
       "refl": {
         "treinado": false,
-        "outros": 10,
+        "outros": 12,
         "custom": false,
         "label": "",
         "atributo": "des",
@@ -646,7 +646,7 @@
       },
       "vont": {
         "treinado": false,
-        "outros": 8,
+        "outros": 10,
         "custom": false,
         "label": "",
         "atributo": "sab",
@@ -758,11 +758,12 @@
     "giriarpg-coracao-de-rubi": {
       "ato": "patamar3",
       "antigo": "patamar3-ameacas",
-      "assinatura": "e8cb0189",
+      "assinatura": "82db93a6",
       "assinaturas": [
         "1511b04c",
         "1a7281a7",
-        "e8cb0189"
+        "e8cb0189",
+        "82db93a6"
       ]
     }
   },
@@ -923,7 +924,7 @@
             "type": "dano",
             "parts": [
               [
-                "1d8+35",
+                "1d8+37",
                 "corte",
                 ""
               ],
@@ -1018,7 +1019,7 @@
       "img": "icons/magic/fire/flame-burning-embers-yellow.webp",
       "system": {
         "description": {
-          "value": "<p style=\"text-align:justify\">No início de cada turno dele, todas as criaturas em alcance curto sofrem 4d6 de dano (metade fogo, metade trevas).</p>",
+          "value": "<p style=\"text-align:justify\">No início de cada turno dele, todas as criaturas em alcance curto sofrem 4d6+2 de dano (metade fogo, metade trevas).</p>",
           "unidentified": ""
         },
         "source": "Coração de Rubi — Mentes Malignas que Planejam Destruição",
@@ -1050,7 +1051,7 @@
             "type": "dano",
             "parts": [
               [
-                "2d6",
+                "2d6+2",
                 "fogo",
                 ""
               ]
@@ -1113,7 +1114,7 @@
       "img": "icons/svg/skull.svg",
       "system": {
         "description": {
-          "value": "<p style=\"text-align:justify\">Labaredas envolvem uma criatura em alcance médio: 12d6 (metade fogo, metade trevas) e agarrada (Ref CD 42 reduz à metade e evita). Agarrada, sofre 4d6 (metade fogo, metade trevas) no início de cada turno; escapa com ação completa e Acrobacia ou Atletismo CD 42, ou causando 20 de dano de frio ou luz nas labaredas.</p>",
+          "value": "<p style=\"text-align:justify\">Labaredas envolvem uma criatura em alcance médio: 12d6+2 (metade fogo, metade trevas) e agarrada (Ref CD 44 reduz à metade e evita). Agarrada, sofre 4d6 (metade fogo, metade trevas) no início de cada turno; escapa com ação completa e Acrobacia ou Atletismo CD 44, ou causando 20 de dano de frio ou luz nas labaredas.</p>",
           "unidentified": ""
         },
         "source": "Coração de Rubi — Mentes Malignas que Planejam Destruição",
@@ -1145,7 +1146,7 @@
             "type": "dano",
             "parts": [
               [
-                "6d6",
+                "6d6+2",
                 "fogo",
                 ""
               ]

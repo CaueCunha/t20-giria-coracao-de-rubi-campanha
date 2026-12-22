@@ -174,7 +174,7 @@
       "equipamento": "Varinha arcana.",
       "tesouro": "Nenhum.",
       "biography": {
-        "value": "<p style=\"text-align:justify\">Lança magias como um mago de 5º nível (CD 19). Andar 2: área 6 (com 3 matadores) e área 8 (com Jaren).</p>",
+        "value": "<p style=\"text-align:justify\">Lança magias como um mago de 5º nível (CD 19). Andar 2: área 6 (com 5 matadores) e área 8 (com Jaren).</p>",
         "public": ""
       },
       "origem": "",
@@ -756,11 +756,12 @@
     "giriarpg-coracao-de-rubi": {
       "ato": "patamar1",
       "antigo": "patamar1-ameacas",
-      "assinatura": "c376ab3d",
+      "assinatura": "08cee4ef",
       "assinaturas": [
         "6a974234",
         "35f2c354",
-        "c376ab3d"
+        "c376ab3d",
+        "08cee4ef"
       ]
     }
   },

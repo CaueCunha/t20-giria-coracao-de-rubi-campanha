@@ -10,9 +10,10 @@
     "giriarpg-coracao-de-rubi": {
       "ato": "patamar4",
       "antigo": "patamar4-tabelas",
-      "assinatura": "8136a27e",
+      "assinatura": "e6703a52",
       "assinaturas": [
-        "8136a27e"
+        "8136a27e",
+        "e6703a52"
       ]
     }
   },
@@ -45,7 +46,7 @@
       ],
       "weight": 1,
       "name": "Fábrica de Esmagadores",
-      "description": "Cultistas entoam cânticos em volta de uma fornalha de carne esponjosa. 2d4 @UUID[Compendium.giria-t20.ameacas.Actor.1WalURwykNVk3Ahu]{sacerdotes de Aharadak}; na 1ª rodada, um gasta uma ação padrão para ativar a fornalha e gera um @UUID[Compendium.giriarpg-coracao-de-rubi.ameacas.Actor.IOW66LxdEoOX8xDk]{esmagador coletivo} no fim da rodada. Um sacerdote adjacente pode reativá-la depois de 1d4 rodadas.",
+      "description": "Cultistas entoam cânticos em volta de uma fornalha de carne esponjosa. 3d4 @UUID[Compendium.giria-t20.ameacas.Actor.1WalURwykNVk3Ahu]{sacerdotes de Aharadak} (livro: 2d4); na 1ª rodada, um gasta uma ação padrão para ativar a fornalha e gera um @UUID[Compendium.giriarpg-coracao-de-rubi.ameacas.Actor.IOW66LxdEoOX8xDk]{esmagador coletivo} no fim da rodada. Um sacerdote adjacente pode reativá-la depois de 1d4 rodadas.",
       "_id": "YJoUOlWMKMs6kD8v",
       "img": null,
       "documentUuid": null,
@@ -288,7 +289,7 @@
       ],
       "weight": 1,
       "name": "Colosso Corrompido",
-      "description": "Um besouro do tamanho de um pequeno castelo: um @UUID[Compendium.giria-t20.ameacas.Actor.FF9PpLugg4L34Jh1]{thuwarokk}.",
+      "description": "Um besouro do tamanho de um pequeno castelo: um @UUID[Compendium.giria-t20.ameacas.Actor.FF9PpLugg4L34Jh1]{thuwarokk} (sozinho contra 6 personagens: PV ×1,4 e +2 em testes, dano e CDs).",
       "_id": "Dd4tvoyLTDUTjFjQ",
       "img": null,
       "documentUuid": null,

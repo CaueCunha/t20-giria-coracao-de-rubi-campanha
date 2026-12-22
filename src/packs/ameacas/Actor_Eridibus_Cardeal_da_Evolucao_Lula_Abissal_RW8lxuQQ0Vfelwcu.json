@@ -93,10 +93,10 @@
     },
     "attributes": {
       "nd": "20",
-      "cd": 49,
+      "cd": 51,
       "pv": {
-        "value": 400,
-        "max": 400,
+        "value": 560,
+        "max": 560,
         "temp": 0,
         "min": 0
       },
@@ -171,12 +171,12 @@
       "tipo": "mon",
       "raca": "Lefeu",
       "resistencias": "redução de dano 10",
-      "ataquescac": "Oito tentáculos +54 (1d10+15 mais veneno carmesim).",
+      "ataquescac": "Oito tentáculos +56 (1d10+17 mais veneno carmesim).",
       "ataquesad": "",
       "equipamento": "",
       "tesouro": "Nenhum.",
       "biography": {
-        "value": "<p style=\"text-align:justify\">Forma da 7ª rodada: lula gigante com um olho no abdômen; a sala se enche de líquido ácido (6d6 de ácido por turno a partir do fim da 7ª rodada). Eridibus é a forma lefeu em mudança constante. No início da 1ª, 4ª e 7ª rodadas (e quando a forma atual chega a 0 PV), ele e a câmara mudam e a nova forma surge com PV máximos: troque o token pela próxima forma. Veja o perigo A Câmara de Eridibus.</p>",
+        "value": "<p><b>Ficha para 6 personagens:</b> PV 560 (livro: 400), +2 em testes e dano e CD 51 (livro: 49).</p><p style=\"text-align:justify\">Forma da 7ª rodada: lula gigante com um olho no abdômen; a sala se enche de líquido ácido (6d6 de ácido por turno a partir do fim da 7ª rodada). Eridibus é a forma lefeu em mudança constante. No início da 1ª, 4ª e 7ª rodadas (e quando a forma atual chega a 0 PV), ele e a câmara mudam e a nova forma surge com PV máximos: troque o token pela próxima forma. Veja o perigo A Câmara de Eridibus.</p>",
         "public": ""
       },
       "origem": "",
@@ -466,7 +466,7 @@
       },
       "fort": {
         "treinado": false,
-        "outros": 0,
+        "outros": 2,
         "custom": false,
         "label": "",
         "atributo": "con",
@@ -496,7 +496,7 @@
       },
       "inic": {
         "treinado": false,
-        "outros": 6,
+        "outros": 8,
         "custom": false,
         "label": "",
         "atributo": "des",
@@ -556,7 +556,7 @@
       },
       "luta": {
         "treinado": false,
-        "outros": 29,
+        "outros": 31,
         "custom": false,
         "label": "",
         "atributo": "for",
@@ -586,7 +586,7 @@
       },
       "perc": {
         "treinado": false,
-        "outros": 11,
+        "outros": 13,
         "custom": false,
         "label": "",
         "atributo": "sab",
@@ -606,7 +606,7 @@
       },
       "pont": {
         "treinado": false,
-        "outros": 0,
+        "outros": 2,
         "custom": false,
         "label": "",
         "atributo": "des",
@@ -616,7 +616,7 @@
       },
       "refl": {
         "treinado": false,
-        "outros": 4,
+        "outros": 6,
         "custom": false,
         "label": "",
         "atributo": "des",
@@ -646,7 +646,7 @@
       },
       "vont": {
         "treinado": false,
-        "outros": 17,
+        "outros": 19,
         "custom": false,
         "label": "",
         "atributo": "sab",
@@ -758,10 +758,11 @@
     "giriarpg-coracao-de-rubi": {
       "ato": "patamar4",
       "antigo": "patamar4-ameacas",
-      "assinatura": "9ac9c5fe",
+      "assinatura": "f189130b",
       "assinaturas": [
         "a157c151",
-        "9ac9c5fe"
+        "9ac9c5fe",
+        "f189130b"
       ]
     }
   },
@@ -788,7 +789,7 @@
       "img": "icons/creatures/abilities/fang-tooth-blood-red.webp",
       "system": {
         "description": {
-          "value": "<p style=\"text-align:justify\">Oito ataques por ação agredir. Veneno carmesim: paralisado por 1 rodada (Fort CD 49 evita).</p>",
+          "value": "<p style=\"text-align:justify\">Oito ataques por ação agredir. Veneno carmesim: paralisado por 1 rodada (Fort CD 51 evita).</p>",
           "unidentified": ""
         },
         "source": "Coração de Rubi — Horizonte de Sangue",
@@ -823,7 +824,7 @@
             "type": "dano",
             "parts": [
               [
-                "1d10+15",
+                "1d10+17",
                 "impacto",
                 ""
               ],
@@ -996,7 +997,7 @@
       "img": "systems/tormenta20/icons/poderes/ameacas/agarrar.webp",
       "system": {
         "description": {
-          "value": "<p style=\"text-align:justify\">Quando acerta um ataque de tentáculo, pode fazer a manobra agarrar como ação livre (teste +59).</p><p class=\"cdr-ref\"><i>No sistema:</i> @UUID[Compendium.tormenta20.habilidades-de-criaturas.Item.uor3YTotDJ33vJYN]{Agarrar Aprimorado}</p>",
+          "value": "<p style=\"text-align:justify\">Quando acerta um ataque de tentáculo, pode fazer a manobra agarrar como ação livre (teste +61).</p><p class=\"cdr-ref\"><i>No sistema:</i> @UUID[Compendium.tormenta20.habilidades-de-criaturas.Item.uor3YTotDJ33vJYN]{Agarrar Aprimorado}</p>",
           "unidentified": ""
         },
         "source": "Coração de Rubi — Horizonte de Sangue",
@@ -1028,7 +1029,7 @@
             "type": "formula",
             "parts": [
               [
-                "1d20+59",
+                "1d20+61",
                 "",
                 ""
               ]
@@ -1077,7 +1078,7 @@
       "img": "systems/tormenta20/icons/poderes/ameacas/agarrar.webp",
       "system": {
         "description": {
-          "value": "<p style=\"text-align:justify\">No início de cada turno, causa 2d10+15 de impacto em cada criatura que estiver agarrando.</p><p class=\"cdr-ref\"><i>No sistema:</i> @UUID[Compendium.tormenta20.ameacas.Actor.GjWh5AwsMRMx8yN2.Item.0K87us63QFoUg1NO]{Constrição (Sucuri)}</p>",
+          "value": "<p style=\"text-align:justify\">No início de cada turno, causa 2d10+17 de impacto em cada criatura que estiver agarrando.</p><p class=\"cdr-ref\"><i>No sistema:</i> @UUID[Compendium.tormenta20.ameacas.Actor.GjWh5AwsMRMx8yN2.Item.0K87us63QFoUg1NO]{Constrição (Sucuri)}</p>",
           "unidentified": ""
         },
         "source": "Coração de Rubi — Horizonte de Sangue",
@@ -1109,7 +1110,7 @@
             "type": "dano",
             "parts": [
               [
-                "2d10+15",
+                "2d10+17",
                 "impacto",
                 ""
               ]
@@ -1158,7 +1159,7 @@
       "img": "icons/svg/book.svg",
       "system": {
         "description": {
-          "value": "<p style=\"text-align:justify\">Criaturas que comecem o turno em alcance curto ou que vejam a criatura pela primeira vez na cena perdem 3d12 PM (Vontade CD 49 evita).</p><p class=\"cdr-ref\"><i>No sistema:</i> @UUID[Compendium.tormenta20.habilidades-de-criaturas.Item.8nFwKzbB32HSlNC5]{Insanidade da Tormenta}</p>",
+          "value": "<p style=\"text-align:justify\">Criaturas que comecem o turno em alcance curto ou que vejam a criatura pela primeira vez na cena perdem 3d12 PM (Vontade CD 51 evita).</p><p class=\"cdr-ref\"><i>No sistema:</i> @UUID[Compendium.tormenta20.habilidades-de-criaturas.Item.8nFwKzbB32HSlNC5]{Insanidade da Tormenta}</p>",
           "unidentified": ""
         },
         "source": "Coração de Rubi — Horizonte de Sangue",

@@ -176,7 +176,7 @@
       "equipamento": "Couro batido ajustado e reforçado, gazua, manto camuflado (urbano).",
       "tesouro": "Metade.",
       "biography": {
-        "value": "<p style=\"text-align:justify\">Agentes de elite da coroa de Aslothia: ladrões e bandoleiros executados e reanimados por necromancia, leais ao regente Ferren Asloth. Corpo e rosto cobertos por bandana, chapéu e luvas; por baixo, carne semidecomposta e tatuagens arcanas de brilho roxo. Vrat e Porac, os \"colegas\" de Prinkster, são dois deles. Parte 3, Cena 3: quatro bloqueiam o caminho atrás de Rà.</p>",
+        "value": "<p style=\"text-align:justify\">Agentes de elite da coroa de Aslothia: ladrões e bandoleiros executados e reanimados por necromancia, leais ao regente Ferren Asloth. Corpo e rosto cobertos por bandana, chapéu e luvas; por baixo, carne semidecomposta e tatuagens arcanas de brilho roxo. Vrat e Porac, os \"colegas\" de Prinkster, são dois deles. Parte 3, Cena 3: seis (livro: quatro) bloqueiam o caminho atrás de Rà.</p>",
         "public": ""
       },
       "origem": "",
@@ -758,10 +758,11 @@
     "giriarpg-coracao-de-rubi": {
       "ato": "patamar2",
       "antigo": "patamar2-ameacas",
-      "assinatura": "26afdafc",
+      "assinatura": "ad0d2ad3",
       "assinaturas": [
         "66706246",
-        "26afdafc"
+        "26afdafc",
+        "ad0d2ad3"
       ]
     }
   },

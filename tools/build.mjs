@@ -14,6 +14,7 @@ import crypto from "node:crypto";
 import { criarMundo } from "./sim/mundo.mjs";
 import { ATOS, PACKS, MODULO } from "./conteudo.mjs";
 import { assinatura, TOKEN_PADRAO } from "../scripts/assinatura.mjs";
+import { ajustarParaMesa, JOGADORES } from "./ajuste-mesa.mjs";
 import { ligarAoSistema, indiceSistema, indiceGiria, resolverGiria } from "./ligar-sistema.mjs";
 import { RAIZ, GERADORES, FONTE_PACKS, HISTORICO, CENAS } from "./caminhos.mjs";
 import { deepClone } from "./sim/utils.mjs";
@@ -322,6 +323,7 @@ async function main() {
 		const semMarca = Object.entries(docs).flatMap(([t, l]) => l.filter((d) => !d.flags?.world?.cdr).map((d) => `${t} "${d.name}"`));
 		if (semMarca.length) throw new Error(`Documentos sem a marca flags.world.cdr: ${semMarca.join(", ")}`);
 		for (const a of docs.Actor ?? []) if (a.type === "npc") a.prototypeToken = { ...(a.prototypeToken ?? {}), ...structuredClone(TOKEN_PADRAO) };
+		const ajustes = ajustarParaMesa(docs, ato.geradores.map((g) => g.split("-")[0]));
 		resolverGiria(docs, listaGiria);
 		const ligacoes = ligarAoSistema(docs, indice, ato.id, giria, giriaDocs);
 		const estaveis = estabilizarIds(docs);
@@ -333,6 +335,10 @@ async function main() {
 			if (n) linhas.push(`- ${p.rotulo}: ${n} documento(s)`);
 		}
 		if (cenas) console.log(`  ${cenas} cena(s) de src/cenas`);
+		if (ajustes.length) {
+			linhas.push("", `### Fichas ajustadas para ${JOGADORES} personagens (${ajustes.length})`, "", "| Ameaça | PV do livro | PV |", "|---|---|---|");
+			for (const x of ajustes) linhas.push(`| ${x.dono} | ${x.pvLivro} | ${x.pv} |`);
+		}
 		linhas.push("", `### Ligações com o sistema e o Giria T20 (${ligacoes.length})`, "", "| Dono | Item | Tipo | O que foi feito |", "|---|---|---|---|");
 		for (const l of ligacoes) linhas.push(`| ${l.dono} | ${l.item} | ${l.tipo} | ${l.acao} |`);
 		const avisos = relatorio.filter((r) => r.tipo !== "descartado");

@@ -93,10 +93,10 @@
     },
     "attributes": {
       "nd": "18",
-      "cd": 46,
+      "cd": 48,
       "pv": {
-        "value": 1050,
-        "max": 1050,
+        "value": 1470,
+        "max": 1470,
         "temp": 0,
         "min": 0
       },
@@ -169,12 +169,12 @@
       "tipo": "mon",
       "raca": "Lefeu",
       "resistencias": "redução de dano 15",
-      "ataquescac": "Dois ataques entre lâmina +46 (2d10+25, 17, corte), marreta +46 (2d12+25, x3, impacto) e lança +46 (2d8+25, perfuração, alongada).",
+      "ataquescac": "Dois ataques entre lâmina +48 (2d10+27, 17, corte), marreta +48 (2d12+27, x3, impacto) e lança +48 (2d8+27, perfuração, alongada).",
       "ataquesad": "",
       "equipamento": "",
       "tesouro": "Nenhum.",
       "biography": {
-        "value": "<p style=\"text-align:justify\">O mais furtivo e dissimulado dos lefeu: muda a forma livremente e fala, imitando maneirismos sem entendê-los. Revelado, entra em frenesi assassino. Este é o mais poderoso lefeu já capturado, derrotado ao tentar se infiltrar na Academia Arcana (com a ajuda de Talude). Parte 1, Cena 4 (Conhecimento CD 36 identifica).</p>",
+        "value": "<p><b>Ficha para 6 personagens:</b> PV 1470 (livro: 1050), +2 em testes e dano e CD 48 (livro: 46).</p><p style=\"text-align:justify\">O mais furtivo e dissimulado dos lefeu: muda a forma livremente e fala, imitando maneirismos sem entendê-los. Revelado, entra em frenesi assassino. Este é o mais poderoso lefeu já capturado, derrotado ao tentar se infiltrar na Academia Arcana (com a ajuda de Talude). Parte 1, Cena 4 (Conhecimento CD 36 identifica).</p>",
         "public": ""
       },
       "origem": "",
@@ -454,7 +454,7 @@
       },
       "enga": {
         "treinado": false,
-        "outros": 11,
+        "outros": 13,
         "custom": false,
         "label": "",
         "atributo": "car",
@@ -464,7 +464,7 @@
       },
       "fort": {
         "treinado": false,
-        "outros": 4,
+        "outros": 6,
         "custom": false,
         "label": "",
         "atributo": "con",
@@ -474,7 +474,7 @@
       },
       "furt": {
         "treinado": false,
-        "outros": 8,
+        "outros": 10,
         "custom": false,
         "label": "",
         "atributo": "des",
@@ -494,7 +494,7 @@
       },
       "inic": {
         "treinado": false,
-        "outros": 8,
+        "outros": 10,
         "custom": false,
         "label": "",
         "atributo": "des",
@@ -514,7 +514,7 @@
       },
       "intu": {
         "treinado": false,
-        "outros": 8,
+        "outros": 10,
         "custom": false,
         "label": "",
         "atributo": "sab",
@@ -554,7 +554,7 @@
       },
       "luta": {
         "treinado": false,
-        "outros": 30,
+        "outros": 32,
         "custom": false,
         "label": "",
         "atributo": "for",
@@ -584,7 +584,7 @@
       },
       "perc": {
         "treinado": false,
-        "outros": 11,
+        "outros": 13,
         "custom": false,
         "label": "",
         "atributo": "sab",
@@ -604,7 +604,7 @@
       },
       "pont": {
         "treinado": false,
-        "outros": 0,
+        "outros": 2,
         "custom": false,
         "label": "",
         "atributo": "des",
@@ -614,7 +614,7 @@
       },
       "refl": {
         "treinado": false,
-        "outros": 19,
+        "outros": 21,
         "custom": false,
         "label": "",
         "atributo": "des",
@@ -644,7 +644,7 @@
       },
       "vont": {
         "treinado": false,
-        "outros": 15,
+        "outros": 17,
         "custom": false,
         "label": "",
         "atributo": "sab",
@@ -756,11 +756,12 @@
     "giriarpg-coracao-de-rubi": {
       "ato": "patamar4",
       "antigo": "patamar4-ameacas",
-      "assinatura": "10d7989d",
+      "assinatura": "a72aa5dd",
       "assinaturas": [
         "d46575d3",
         "98bb430b",
-        "10d7989d"
+        "10d7989d",
+        "a72aa5dd"
       ]
     }
   },
@@ -822,7 +823,7 @@
             "type": "dano",
             "parts": [
               [
-                "2d10+25",
+                "2d10+27",
                 "corte",
                 ""
               ],
@@ -960,7 +961,7 @@
             "type": "dano",
             "parts": [
               [
-                "2d12+25",
+                "2d12+27",
                 "impacto",
                 ""
               ],
@@ -1134,7 +1135,7 @@
             "type": "dano",
             "parts": [
               [
-                "2d8+25",
+                "2d8+27",
                 "perfuracao",
                 ""
               ],
@@ -1431,7 +1432,7 @@
       "img": "icons/svg/book.svg",
       "system": {
         "description": {
-          "value": "<p style=\"text-align:justify\">Criaturas que comecem o turno em alcance curto ou que vejam a criatura pela primeira vez na cena perdem 3d10 PM (Vontade CD 46 evita).</p><p class=\"cdr-ref\"><i>No sistema:</i> @UUID[Compendium.tormenta20.habilidades-de-criaturas.Item.8nFwKzbB32HSlNC5]{Insanidade da Tormenta}</p>",
+          "value": "<p style=\"text-align:justify\">Criaturas que comecem o turno em alcance curto ou que vejam a criatura pela primeira vez na cena perdem 3d10 PM (Vontade CD 48 evita).</p><p class=\"cdr-ref\"><i>No sistema:</i> @UUID[Compendium.tormenta20.habilidades-de-criaturas.Item.8nFwKzbB32HSlNC5]{Insanidade da Tormenta}</p>",
           "unidentified": ""
         },
         "source": "Coração de Rubi — Horizonte de Sangue",

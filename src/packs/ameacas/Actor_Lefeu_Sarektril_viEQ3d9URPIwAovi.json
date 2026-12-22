@@ -93,10 +93,10 @@
     },
     "attributes": {
       "nd": "14",
-      "cd": 38,
+      "cd": 40,
       "pv": {
-        "value": 700,
-        "max": 700,
+        "value": 980,
+        "max": 980,
         "temp": 0,
         "min": 0
       },
@@ -171,12 +171,12 @@
       "tipo": "mon",
       "raca": "Lefeu",
       "resistencias": "redução de dano 10",
-      "ataquescac": "Espada da Tormenta +43 (3d6+20, 17, mais 1d6 matéria vermelha), duas lâminas +41 (2d10+16, 19) e duas pinças +41 (4d6+16), corte.",
+      "ataquescac": "Espada da Tormenta +45 (3d6+22, 17, mais 1d6 matéria vermelha), duas lâminas +43 (2d10+18, 19) e duas pinças +43 (4d6+18), corte.",
       "ataquesad": "",
       "equipamento": "",
       "tesouro": "Espada da Tormenta.",
       "biography": {
-        "value": "<p style=\"text-align:justify\">Versão aperfeiçoada dos uktril e geraktril: mais de 3 m, pernas serrilhadas e três pares de braços (mãos, pinças e lâminas), olhos multifacetados e carapaça espinhosa. Oficial e estrategista lefeu. Encontro 3 da tabela e reforços no Ritual da Essência.</p>",
+        "value": "<p><b>Ficha para 6 personagens:</b> PV 980 (livro: 700), +2 em testes e dano e CD 40 (livro: 38).</p><p style=\"text-align:justify\">Versão aperfeiçoada dos uktril e geraktril: mais de 3 m, pernas serrilhadas e três pares de braços (mãos, pinças e lâminas), olhos multifacetados e carapaça espinhosa. Oficial e estrategista lefeu. Encontro 3 da tabela e reforços no Ritual da Essência.</p>",
         "public": ""
       },
       "origem": "",
@@ -466,7 +466,7 @@
       },
       "fort": {
         "treinado": false,
-        "outros": 16,
+        "outros": 18,
         "custom": false,
         "label": "",
         "atributo": "con",
@@ -486,7 +486,7 @@
       },
       "guer": {
         "treinado": false,
-        "outros": 11,
+        "outros": 13,
         "custom": false,
         "label": "",
         "atributo": "int",
@@ -496,7 +496,7 @@
       },
       "inic": {
         "treinado": false,
-        "outros": 6,
+        "outros": 8,
         "custom": false,
         "label": "",
         "atributo": "des",
@@ -516,7 +516,7 @@
       },
       "intu": {
         "treinado": false,
-        "outros": 8,
+        "outros": 10,
         "custom": false,
         "label": "",
         "atributo": "sab",
@@ -556,7 +556,7 @@
       },
       "luta": {
         "treinado": false,
-        "outros": 26,
+        "outros": 28,
         "custom": false,
         "label": "",
         "atributo": "for",
@@ -586,7 +586,7 @@
       },
       "perc": {
         "treinado": false,
-        "outros": 11,
+        "outros": 13,
         "custom": false,
         "label": "",
         "atributo": "sab",
@@ -606,7 +606,7 @@
       },
       "pont": {
         "treinado": false,
-        "outros": 0,
+        "outros": 2,
         "custom": false,
         "label": "",
         "atributo": "des",
@@ -616,7 +616,7 @@
       },
       "refl": {
         "treinado": false,
-        "outros": 12,
+        "outros": 14,
         "custom": false,
         "label": "",
         "atributo": "des",
@@ -646,7 +646,7 @@
       },
       "vont": {
         "treinado": false,
-        "outros": 3,
+        "outros": 5,
         "custom": false,
         "label": "",
         "atributo": "sab",
@@ -758,10 +758,11 @@
     "giriarpg-coracao-de-rubi": {
       "ato": "patamar4",
       "antigo": "patamar4-ameacas",
-      "assinatura": "ef24a5b8",
+      "assinatura": "460fa634",
       "assinaturas": [
         "f4c34e3f",
-        "ef24a5b8"
+        "ef24a5b8",
+        "460fa634"
       ]
     }
   },
@@ -823,7 +824,7 @@
             "type": "dano",
             "parts": [
               [
-                "3d6+20",
+                "3d6+22",
                 "corte",
                 ""
               ],
@@ -1031,7 +1032,7 @@
             "type": "dano",
             "parts": [
               [
-                "2d10+16",
+                "2d10+18",
                 "corte",
                 ""
               ],
@@ -1169,7 +1170,7 @@
             "type": "dano",
             "parts": [
               [
-                "4d6+16",
+                "4d6+18",
                 "corte",
                 ""
               ],
@@ -1338,7 +1339,7 @@
       "img": "icons/svg/upgrade.svg",
       "system": {
         "description": {
-          "value": "<p style=\"text-align:justify\">Quem o atinge corpo a corpo sofre 2d10 de perfuração (armas alongadas não).</p><p class=\"cdr-ref\"><i>No sistema:</i> @UUID[Compendium.tormenta20.habilidades-de-criaturas.Item.eFLZeNkSYcTwoLcn]{Espinhos}</p>",
+          "value": "<p style=\"text-align:justify\">Quem o atinge corpo a corpo sofre 2d10+2 de perfuração (armas alongadas não).</p><p class=\"cdr-ref\"><i>No sistema:</i> @UUID[Compendium.tormenta20.habilidades-de-criaturas.Item.eFLZeNkSYcTwoLcn]{Espinhos}</p>",
           "unidentified": ""
         },
         "source": "Coração de Rubi — Horizonte de Sangue",
@@ -1370,7 +1371,7 @@
             "type": "dano",
             "parts": [
               [
-                "2d10",
+                "2d10+2",
                 "perfuracao",
                 ""
               ]
@@ -1419,7 +1420,7 @@
       "img": "icons/svg/book.svg",
       "system": {
         "description": {
-          "value": "<p style=\"text-align:justify\">Criaturas que comecem o turno em alcance curto ou que vejam a criatura pela primeira vez na cena perdem 2d10 PM (Vontade CD 38 evita).</p><p class=\"cdr-ref\"><i>No sistema:</i> @UUID[Compendium.tormenta20.habilidades-de-criaturas.Item.8nFwKzbB32HSlNC5]{Insanidade da Tormenta}</p>",
+          "value": "<p style=\"text-align:justify\">Criaturas que comecem o turno em alcance curto ou que vejam a criatura pela primeira vez na cena perdem 2d10 PM (Vontade CD 40 evita).</p><p class=\"cdr-ref\"><i>No sistema:</i> @UUID[Compendium.tormenta20.habilidades-de-criaturas.Item.8nFwKzbB32HSlNC5]{Insanidade da Tormenta}</p>",
           "unidentified": ""
         },
         "source": "Coração de Rubi — Horizonte de Sangue",

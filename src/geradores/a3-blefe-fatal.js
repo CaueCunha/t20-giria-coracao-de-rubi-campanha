@@ -19,6 +19,8 @@
  * Rodar de novo apaga (depois de confirmar) o que tem a marca flags.world.cdr = "a3" e recria tudo.
  *
  * Os links @GIRIA[nome|livro] viram links para o compêndio do Giria T20 no build do módulo.
+ * As fichas daqui têm os números do livro; o build aplica o ajuste para 6 personagens (tools/ajuste-mesa.mjs).
+ * As quantidades de criaturas e as CDs dos perigos complexos já estão escritas para 6.
  * Fichas conferidas com o livro Coração de Rubi, pp. 47–61.
  * ===================================================================== */
 if (!game.user.isGM) return ui.notifications.error("Só o Mestre pode rodar este gerador.");
@@ -402,7 +404,7 @@ const AMEACAS = [
 		ataquescac: "Espada púrpura +25 (1d8+16, 19, mais 4d8 trevas e sangramento). Ataque Furtivo +7d6.",
 		equipamento: "Couro batido ajustado e reforçado, gazua, manto camuflado (urbano).",
 		tesouro: "Metade.",
-		bio: "Agentes de elite da coroa de Aslothia: ladrões e bandoleiros executados e reanimados por necromancia, leais ao regente Ferren Asloth. Corpo e rosto cobertos por bandana, chapéu e luvas; por baixo, carne semidecomposta e tatuagens arcanas de brilho roxo. Vrat e Porac, os \"colegas\" de Prinkster, são dois deles. Parte 3, Cena 3: quatro bloqueiam o caminho atrás de Rà.",
+		bio: "Agentes de elite da coroa de Aslothia: ladrões e bandoleiros executados e reanimados por necromancia, leais ao regente Ferren Asloth. Corpo e rosto cobertos por bandana, chapéu e luvas; por baixo, carne semidecomposta e tatuagens arcanas de brilho roxo. Vrat e Porac, os \"colegas\" de Prinkster, são dois deles. Parte 3, Cena 3: seis (livro: quatro) bloqueiam o caminho atrás de Rà.",
 		itens: () => [
 			arma("Espada púrpura", {
 				img: IMG.espada, dano: "1d8+16", tipo: "corte", critM: 19, proficiencia: "marcial",
@@ -499,7 +501,7 @@ const VARIANTES = [
 	},
 	{
 		base: "Esqueleto de Elite", nome: "Guarda de Aslavi (besteiro)",
-		bio: "<b>Variante do Coração de Rubi (p. 60):</b> os dois esqueletos de elite no topo da torre do portão usam bestas pesadas (ataque +17, dano 1d12+5, crítico 19), mas também atacam com espadas. Os outros dois guardas e os reforços são @GIRIA[Esqueleto de Elite|T20]{esqueletos de elite} comuns; o oficial é uma @GIRIA[Aparição|T20]{aparição}.",
+		bio: "<b>Variante do Coração de Rubi (p. 60):</b> os três esqueletos de elite (livro: dois) no topo da torre do portão usam bestas pesadas (ataque +17, dano 1d12+5, crítico 19), mas também atacam com espadas. Os outros dois guardas e os reforços são @GIRIA[Esqueleto de Elite|T20]{esqueletos de elite} comuns; o oficial é uma @GIRIA[Aparição|T20]{aparição}.",
 		extras: (actor) => [arma("Besta pesada", { img: IMG.besta, pericia: "pont", extra: 17 - (actor.system.pericias?.pont?.value ?? 0), dano: "1d12+5", tipo: "perfuracao", critM: 19, alcance: "medium", proposito: "disparo", proficiencia: "simples" })]
 	}
 ];
@@ -526,17 +528,17 @@ const PERIGOS = [
 		nome: "Fuga dos Papa-Dim", nd: "14", local: "Parte 2, Cena 2 (Floresta dos Papa-Dim)",
 		goal: P("Cruzar a floresta sem ser devorado: <b>5 sucessos</b> na ação Conduzir (a pé: 7, e Atletismo no lugar de Reflexos). Defina quem leva os convites: se chegar a 0 PV por mordida dos papa-dim, o enxame devora as moedas (derrotar o enxame para recuperar)."),
 		effects: P(
-			`Carruagem: RD 5, 70 PV. No início de cada rodada, cada personagem na carruagem faz Reflexos CD 20: falha ${R("2d6", "impacto")}; falha por 10+ ${R("4d6", "impacto")} e cai. Quem voa não testa, mas não conduz.`,
+			`Carruagem: RD 5, 70 PV. No início de cada rodada, cada personagem na carruagem faz Reflexos CD 22: falha ${R("2d6", "impacto")}; falha por 10+ ${R("4d6", "impacto")} e cai. Quem voa não testa, mas não conduz.`,
 			`Papa-dim que alcançam a carruagem causam ${R("6d6+5", "perfuracao")} a ela; 20 de dano quebra uma roda.`
 		),
 		actions: P(
-			"<b>Conduzir</b> (Destreza, Adestramento ou Pilotagem CD 25): passa, avança; falha, avança e é alcançada; falha por 5+, não avança e é alcançada.",
+			"<b>Conduzir</b> (Destreza, Adestramento ou Pilotagem CD 27): passa, avança; falha, avança e é alcançada; falha por 5+, não avança e é alcançada.",
 			"<b>Ajudar o Condutor</b>: Atletismo nos arreios, Percepção para achar a rota etc.",
 			"<b>Atacar as Criaturas</b>: 50 de dano no enxame na rodada impede o ataque à carruagem.",
 			"<b>Quem Quer Dinheiro</b>: jogar T$ 100 em moedas ou objetos como isca impede o ataque na rodada.",
 			"<b>Lançar uma magia</b>: Vontade CD 15 + custo em PM (condição ruim).",
-			"<b>Embarcar</b> (Atletismo CD 20, ação completa): para quem caiu; falha, é atacado pelo enxame.",
-			"<b>Consertar Roda</b>: carroça parada, dois testes de Ladinagem ou Ofício CD 20; enquanto isso um enxame ataca (o grupo ou a carroça).",
+			"<b>Embarcar</b> (Atletismo CD 22, ação completa): para quem caiu; falha, é atacado pelo enxame.",
+			"<b>Consertar Roda</b>: carroça parada, dois testes de Ladinagem ou Ofício CD 22; enquanto isso um enxame ataca (o grupo ou a carroça).",
 			"Use a macro <b>CdR · Teste estendido</b> para o placar (5 sucessos)."
 		)
 	},
@@ -902,7 +904,7 @@ const roteiro = [
 		"Forasteiros são tolerados porque a cidade enche os cofres reais. Devotos de deuses do Bem, cavaleiros da Luz e arcanistas não recebem essa hospitalidade."
 	) },
 	{ name: "Parte 1 — Mão de Kobold", html: ul([
-		linha("Cena 1 — Portões da Morte", `A aparição cobra pedágio de T$ 200 por pessoa. Se não pagarem, ou se virem devoto de Azgher, Khalmyr, Lena ou Thyatis, cavaleiro da Luz ou arcanista, os guardas atacam: ${G("Aparição", "aparição")}, ${G("Esqueleto de Elite", "2 esqueletos de elite")} no portão e ${L("Guarda de Aslavi (besteiro)", "2 besteiros")} na torre. Mesmo de dia a aparição não fica debilitada (o céu é sempre encoberto). Se o combate passar de 5 rodadas, no início da 6ª surgem ${R("1d4+1")} ${G("Esqueleto", "esqueletos")}.`),
+		linha("Cena 1 — Portões da Morte", `A aparição cobra pedágio de T$ 200 por pessoa. Se não pagarem, ou se virem devoto de Azgher, Khalmyr, Lena ou Thyatis, cavaleiro da Luz ou arcanista, os guardas atacam: ${G("Aparição", "aparição")}, ${G("Esqueleto de Elite", "3 esqueletos de elite")} (livro: 2) no portão e ${L("Guarda de Aslavi (besteiro)", "3 besteiros")} (livro: 2) na torre. Mesmo de dia a aparição não fica debilitada (o céu é sempre encoberto). Se o combate passar de 5 rodadas, no início da 6ª surgem ${R("1d4+1")} ${G("Esqueleto", "esqueletos")}.`),
 		linha("Cena 2 — Em Aslavi", "Praça central de comerciantes que sussurram ofertas. Passeios, compras, e logo a Lixo Trancado."),
 		linha("Cena 3 — Lixo Trancado", `Maior taverna de Aslavi: bar no térreo, hospedaria em cima e casa de apostas no porão (o dobro do tamanho). Agatha, a taverneira da colher de pau; Opritnik, hynne recepcionista, garçom e batedor de carteiras; as raparigas Tayla e Aiana; três ${G("Ogro", "ogros")} seguranças com maças. Opritnik deixa escapar que o osteon da mesa do fundo vai conduzir o leilão amanhã (e reclamou do omelete de naja). Prinkster, de casaca e cartola, com os "colegas" Vrat e Porac (${L("Assassino Putrefato", "assassinos putrefatos")} disfarçados), convida para o jogo: "Se quiserem conversar, precisam jogar."`),
 		linha("Cena 4 — Partida de Wyrt", `${L("Partida de Wyrt")}. Macro <b>A3 · Partida de Wyrt</b> (página "Comentários de Prinkster"). No fim, duas ${I("Moeda-convite de Bac Arat", "moedas-convite de Bac Arat")} ficam na mesa.`),
@@ -913,13 +915,13 @@ const roteiro = [
 		linha("Cena 1 — Sangue & Ouro", `As moedas-convite sumiram. Investigação CD 15: pedaço de capa preta ensanguentado na janela. A rua dos fundos está sob <i>Escuridão</i>; Sobrevivência CD 15 (–5 sem dissipar) segue o sangue até um casebre. ${L("Dazan, o Vampiro Falido")} dorme no divã com uma taça vazia; o próximo movimento o acorda. Com menos da metade dos PV foge como morcego. Os convites estão no casebre.`),
 		linha("Cena 2 — Floresta dos Papa-Dim", `Agatha empresta uma carruagem. Placa: "Você está adentrando a Floresta dos Papa-Dim. Cuidado". Conhecimento, Misticismo ou Sobrevivência CD 20 para saber o que são. Percepção CD 15: a carruagem da frente joga moedas e os papa-dim param para recolher. ${L("Enxame de Papa-dim")}; matar não resolve: ${L("Fuga dos Papa-Dim")}.`),
 		linha("Cena 3 — Chegando em Bac Arat", `Mansão de pedra de três andares, salão circular sob abóbada de vitral, luzes vermelhas e roxas. Banquete e aposentos; de manhã, o pergaminho do leilão (veja "Documentos para os jogadores") e a exposição no 2º andar: ilusões dos cinco itens numa sala pentagonal (os verdadeiros estão nos "cofres malditos"). Itens: ${I("Pingente da Sereia Adormecida")}, ${I("Cálices Encantados de Mulk")}, ${I("Adaga do Último Suspiro")}, ${I("Manoplas do Mestre Moldador")} e ${I("Pulmão da Montanha")}.`),
-		linha("Cena 4 — Medusas Barraqueiras", `Três medusas brigam por uma bolsa; a terceira organiza apostas. A bolsa voa no grupo: todos fazem Reflexos e o menor resultado leva ${R("1d4+2", "impacto")} e cai. Irmãs Medusas: 3 ${G("Cultista de Sszzaas", "cultistas de Sszzaas")} (raça medusa). A segurança chega em ${R("1d4+1")} rodadas e expulsa todos, mas Prinkster intervém: "Esses não. São meus convidados." À noite, festa.`),
+		linha("Cena 4 — Medusas Barraqueiras", `Três medusas brigam por uma bolsa; a terceira organiza apostas. A bolsa voa no grupo: todos fazem Reflexos e o menor resultado leva ${R("1d4+2", "impacto")} e cai. Irmãs Medusas: 5 ${G("Cultista de Sszzaas", "cultistas de Sszzaas")} (livro: 3; raça medusa; as duas a mais saem da roda de apostas). A segurança chega em ${R("1d4+1")} rodadas e expulsa todos, mas Prinkster intervém: "Esses não. São meus convidados." À noite, festa.`),
 		linha("Cena 5 — O Dia do Leilão", `Na entrada, um esqueleto garçom serve ${"@UUID[" + tabela.uuid + "]{Licor de Tinta de Kraken}"} (Misticismo ou Ofício (alquimia) CD 20: é mágico). Prinkster abre o leilão com o Pingente... que não chega. O palco explode: Prinkster morto, "desta vez, em definitivo". Dazan acusa o grupo e a multidão avança. Termine a cena aqui.`)
 	]) },
 	{ name: "Parte 3 — Valha-me Nimb", html: ul([
 		linha("Cena 1 — Fim de Festa", L("Fim de Festa")),
-		linha("Cena 2 — Detrás das Cortinas", `Porta trancada com trava de madeira. Salão com urna num pedestal no meio de uma piscina sem fundo; porta de pedra trancada por magia; teletransporte não funciona. A urna guarda uma chave de ferro; ao pegá-la, um elfo anuncia a recompensa de T$ 100.000 pelo grupo e surge a Guardiã do Cofre: uma ${G("Hidra", "hidra")} (cinco cabeças). Lembre que podem fugir pela porta de pedra com a chave.`),
-		linha("Cena 3 — Desvendando o Mistério", `O cofre pentagonal com os itens verdadeiros. "Prinkster" guarda o Pulmão da Montanha numa caixa e se revela: é ${L("Rà")}. Bola de Fogo na parede e fuga; 4 ${L("Assassino Putrefato", "assassinos putrefatos")} bloqueiam o caminho. Depois, perseguição de carroça (Rà joga prata aos papa-dim) até a Lixo Trancado.`),
+		linha("Cena 2 — Detrás das Cortinas", `Porta trancada com trava de madeira. Salão com urna num pedestal no meio de uma piscina sem fundo; porta de pedra trancada por magia; teletransporte não funciona. A urna guarda uma chave de ferro; ao pegá-la, um elfo anuncia a recompensa de T$ 100.000 pelo grupo e surge a Guardiã do Cofre: uma ${G("Hidra", "hidra")} de cinco cabeças (sozinha contra 6 personagens: PV ×1,4 e +2 em testes, dano e CDs). Lembre que podem fugir pela porta de pedra com a chave.`),
+		linha("Cena 3 — Desvendando o Mistério", `O cofre pentagonal com os itens verdadeiros. "Prinkster" guarda o Pulmão da Montanha numa caixa e se revela: é ${L("Rà")}. Bola de Fogo na parede e fuga; 6 ${L("Assassino Putrefato", "assassinos putrefatos")} (livro: 4) bloqueiam o caminho. Depois, perseguição de carroça (Rà joga prata aos papa-dim) até a Lixo Trancado.`),
 		linha("Cena 4 — De volta à Taverna", `Rastro de sangue até o porão. Rà segura Agatha com uma adaga; Opritnik e as raparigas desmaiados; os ogros enfeitiçados. Rà quer a recompensa e propõe um Wyrt: "Se me atacarem agora... todos aqui morrem." Teletransporte para o ${L("Cassino Dimensional")} (macro <b>A3 · Cassino Dimensional</b>).`),
 		linha("Epílogo", `De volta à mesa, Rà desacordada. Agatha está com o Pulmão da Montanha e o ${I("Bastão de teletransporte de Rà")}: "Ele serve para ir até Vectora. Agora vão, antes que os guardas cheguem!" O grupo surge no Mercado das Nuvens. Perguntas: como o artefato funciona? Para quem Rà ia entregá-lo em Vectora? Personagens no 11º nível.`)
 	]) },
@@ -948,12 +950,12 @@ await JournalEntry.implementation.createDocuments([
 			"Tudo desta aventura fica nas pastas <b>A3 · Blefe Fatal</b> (Atores, Itens, Tabelas, Macros e Diários). As ameaças novas e as variantes estão em <i>Ameaças</i>; os perigos e testes em <i>Perigos e Testes</i>. Cenas e mapas ficam por sua conta.",
 			"As criaturas do livro básico (esqueleto, esqueleto de elite, aparição, hidra, cultista de Sszzaas, ogro) vêm do compêndio de ameaças do <b>Giria T20</b>: os links do roteiro abrem as fichas de lá.",
 			"Dazan e o Guarda de Aslavi (besteiro) são cópias das fichas do sistema (vampiro e esqueleto de elite) com as mudanças do livro.",
-			"Fichas conferidas com o livro (pp. 59–61)."
+			"Fichas conferidas com o livro (pp. 59–61) e ajustadas para 6 personagens (veja \"Mesa de 6 personagens\")."
 		) },
 		{ name: "Automações", html: ul([
 			linha("Assassino Putrefato", "Espada púrpura com +4d8 de trevas automático e botão \"Sangrando\"; Ataque Furtivo (+7d6) como opção; Emanação de Trevas com rolagem e botão \"Fatigado\"; Vulto Mortal (+10 Furtividade) como botão."),
-			linha("Enxame de Papa-dim", "Rolagem do enxame (8d8+20) e botões \"Atordoado (1 rodada)\" e \"Sangrando\" na Mordida Trituradora."),
-			linha("Rà", "Florete com margem 16, magias de barda (CD 30) na ficha; Distração e Espetáculo Mortal descritos."),
+			linha("Enxame de Papa-dim", "Rolagem do enxame (8d8+22) e botões \"Atordoado (1 rodada)\" e \"Sangrando\" na Mordida Trituradora."),
+			linha("Rà", "Florete com margem 16, magias de barda (CD 32) na ficha; Distração e Espetáculo Mortal descritos."),
 			linha("Sihnion e Sillion", "Rolagem do aparar (+27) na reação."),
 			linha("Partida de Wyrt", "Macro A3 · Partida de Wyrt: aposta, mão inicial, blefe, ajuda, Hora da Verdade contra Prinkster (+14), pote, Bebida Amarga (CD crescente, aplica frustrado/esmorecido/inconsciente) e os 8 comentários em ordem."),
 			linha("Fuga dos Papa-Dim", "Macro CdR · Teste estendido (5 sucessos de Conduzir)."),

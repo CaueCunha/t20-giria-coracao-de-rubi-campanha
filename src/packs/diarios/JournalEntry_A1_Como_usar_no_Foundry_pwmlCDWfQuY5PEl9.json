@@ -9,9 +9,10 @@
     "giriarpg-coracao-de-rubi": {
       "ato": "patamar1",
       "antigo": "patamar1-diarios",
-      "assinatura": "4eb7c5ec",
+      "assinatura": "002960f1",
       "assinaturas": [
-        "4eb7c5ec"
+        "4eb7c5ec",
+        "002960f1"
       ]
     }
   },
@@ -42,7 +43,7 @@
         "level": 1
       },
       "text": {
-        "content": "<p style=\"text-align:justify\">Tudo desta aventura fica nas pastas <b>A1 · Forja de Heróis</b> (Atores, Itens, Tabelas, Macros e Diários). As ameaças novas estão em <i>Ameaças</i> e os perigos e testes estendidos em <i>Perigos e Testes</i>. Cenas e mapas ficam por sua conta.</p><p style=\"text-align:justify\">As criaturas do livro básico (glop, bandido, chefe bandido, gorlogg, aranha gigante, turba zumbi) vêm do compêndio de ameaças do <b>Giria T20</b>: os links do roteiro abrem as fichas de lá, e você arrasta para a cena.</p><p style=\"text-align:justify\">Fichas conferidas com o livro (pp. 26–27): Defesa, PV, CD, iniciativa, percepção, resistências e ataques.</p>",
+        "content": "<p style=\"text-align:justify\">Tudo desta aventura fica nas pastas <b>A1 · Forja de Heróis</b> (Atores, Itens, Tabelas, Macros e Diários). As ameaças novas estão em <i>Ameaças</i> e os perigos e testes estendidos em <i>Perigos e Testes</i>. Cenas e mapas ficam por sua conta.</p><p style=\"text-align:justify\">As criaturas do livro básico (glop, bandido, chefe bandido, gorlogg, aranha gigante, turba zumbi) vêm do compêndio de ameaças do <b>Giria T20</b>: os links do roteiro abrem as fichas de lá, e você arrasta para a cena.</p><p style=\"text-align:justify\">Fichas conferidas com o livro (pp. 26–27) e ajustadas para 6 personagens (veja \"Mesa de 6 personagens\"): Defesa, PV, CD, iniciativa, percepção, resistências e ataques.</p>",
         "format": 1,
         "markdown": ""
       },
@@ -108,6 +109,44 @@
         "exportSource": null
       },
       "_key": "!journal.pages!pwmlCDWfQuY5PEl9.hProGUO3FjGx71RZ"
+    },
+    {
+      "name": "Mesa de 6 personagens",
+      "type": "text",
+      "sort": 300,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>O livro é escrito para 4 personagens. O ajuste usa o dobro da regra dele para 5 (<i>Coração de Rubi</i>, p. 5).</p><ul><li><b>Quem luta sozinho ou lidera:</b> +2 em testes, dano e CD das habilidades e +40% de PV. Já está na ficha. Defesa, cura acelerada e RD ficam como no livro.</li><li><b>Grupos:</b> cerca de 50% mais criaturas, com a ficha do livro. O roteiro traz o número novo e o do livro entre parênteses.</li><li><b>Perigos complexos do livro:</b> +2 nas CDs. Armadilhas, enigmas e outros testes estendidos não mudam.</li><li><b>Criaturas do Giria T20:</b> a ficha é a de lá. Onde uma delas luta sozinha, o roteiro avisa o que somar na mesa.</li></ul><table><thead><tr><th>Ficha ajustada</th><th>PV do livro</th><th>PV</th><th>CD</th></tr></thead><tbody><tr><td>@UUID[Compendium.giriarpg-coracao-de-rubi.ameacas.Actor.uAKt4CtLfuCZ8hF2]{Mamãe Glop}</td><td>70</td><td>98</td><td>—</td></tr><tr><td>@UUID[Compendium.giriarpg-coracao-de-rubi.ameacas.Actor.ALtmK6GLb82AXqeO]{Stagh}</td><td>35</td><td>49</td><td>—</td></tr><tr><td>@UUID[Compendium.giriarpg-coracao-de-rubi.ameacas.Actor.ADcf9KsGmPLEolyZ]{Zelin Alexevich}</td><td>70</td><td>98</td><td>—</td></tr><tr><td>@UUID[Compendium.giriarpg-coracao-de-rubi.ameacas.Actor.tSQtwNUE2Xerjzhz]{Milla Hofforva}</td><td>30</td><td>42</td><td>16 → 18</td></tr><tr><td>@UUID[Compendium.giriarpg-coracao-de-rubi.ameacas.Actor.8FrroASBDFyOmNU7]{Ruschel Vodorov}</td><td>35</td><td>49</td><td>—</td></tr><tr><td>@UUID[Compendium.giriarpg-coracao-de-rubi.ameacas.Actor.xwZSO3vZDmPQYQr7]{Igor Raitter}</td><td>40</td><td>56</td><td>18 → 20</td></tr></tbody></table>",
+        "format": 1,
+        "markdown": ""
+      },
+      "_id": "ipDyOwx3y3kdJDiW",
+      "system": {},
+      "image": {
+        "caption": ""
+      },
+      "video": {},
+      "src": null,
+      "category": null,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.366",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.4",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!pwmlCDWfQuY5PEl9.ipDyOwx3y3kdJDiW"
     }
   ],
   "_key": "!journal!pwmlCDWfQuY5PEl9"

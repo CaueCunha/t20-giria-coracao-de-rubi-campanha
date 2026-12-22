@@ -95,8 +95,8 @@
       "nd": "11",
       "cd": 10,
       "pv": {
-        "value": 295,
-        "max": 295,
+        "value": 413,
+        "max": 413,
         "temp": 0,
         "min": 0
       },
@@ -169,12 +169,12 @@
       "tipo": "hum",
       "raca": "Humano",
       "resistencias": "evasão, imunidade a adivinhação",
-      "ataquescac": "Florete x2 +32 (3d6+20, 16/x3, mais sangramento).",
-      "ataquesad": "Pistola +32 (3d6+25, 18/x3). Ataque Furtivo +8d6.",
+      "ataquescac": "Florete x2 +34 (3d6+22, 16/x3, mais sangramento).",
+      "ataquesad": "Pistola +34 (3d6+27, 18/x3). Ataque Furtivo +8d6.",
       "equipamento": "Anel do escudo mental, armadura de couro ajustada, florete maciço pungente sanguinário, estojo de disfarces, granada de Dissipar Magia, granada de Sopro das Uivantes (8d8 de dano), pistola de adamante precisa de mira telescópica, poção de campo de força (50 PV temporários), poção de Concentração de Combate (duração cena).",
       "tesouro": "Padrão.",
       "biography": {
-        "value": "<p style=\"text-align:justify\">Espião purista, comandante da rede de inteligência da Supremacia em Vectora; quer chegar à Cúpula Purista e vê no Parvathar o caminho. Alto, loiro, queixo quadrado, olhos verdes cheios de maldade. Disfarçado de mercador de Valkaria (\"Sauer\"), fala calmo e pausado, mas não resiste às vestes de um branco imaculado mantido com magia. Raptou Raijin (para chantagear Kaminari) e Sieja, a filha de Alurra. Aparece na Parte 1 (Assistência Arcana), na Parte 4, Cena 2, e lidera o ataque final (Ases nas Alturas).</p>",
+        "value": "<p><b>Ficha para 6 personagens:</b> PV 413 (livro: 295), +2 em testes e dano.</p><p style=\"text-align:justify\">Espião purista, comandante da rede de inteligência da Supremacia em Vectora; quer chegar à Cúpula Purista e vê no Parvathar o caminho. Alto, loiro, queixo quadrado, olhos verdes cheios de maldade. Disfarçado de mercador de Valkaria (\"Sauer\"), fala calmo e pausado, mas não resiste às vestes de um branco imaculado mantido com magia. Raptou Raijin (para chantagear Kaminari) e Sieja, a filha de Alurra. Aparece na Parte 1 (Assistência Arcana), na Parte 4, Cena 2, e lidera o ataque final (Ases nas Alturas).</p>",
         "public": ""
       },
       "origem": "",
@@ -414,7 +414,7 @@
       },
       "cava": {
         "treinado": false,
-        "outros": 4,
+        "outros": 6,
         "custom": false,
         "label": "",
         "atributo": "des",
@@ -444,7 +444,7 @@
       },
       "dipl": {
         "treinado": false,
-        "outros": 6,
+        "outros": 8,
         "custom": false,
         "label": "",
         "atributo": "car",
@@ -454,7 +454,7 @@
       },
       "enga": {
         "treinado": false,
-        "outros": 6,
+        "outros": 8,
         "custom": false,
         "label": "",
         "atributo": "car",
@@ -464,7 +464,7 @@
       },
       "fort": {
         "treinado": false,
-        "outros": 4,
+        "outros": 6,
         "custom": false,
         "label": "",
         "atributo": "con",
@@ -474,7 +474,7 @@
       },
       "furt": {
         "treinado": false,
-        "outros": 6,
+        "outros": 8,
         "custom": false,
         "label": "",
         "atributo": "des",
@@ -494,7 +494,7 @@
       },
       "inic": {
         "treinado": false,
-        "outros": 6,
+        "outros": 8,
         "custom": false,
         "label": "",
         "atributo": "des",
@@ -504,7 +504,7 @@
       },
       "inti": {
         "treinado": false,
-        "outros": 6,
+        "outros": 8,
         "custom": false,
         "label": "",
         "atributo": "car",
@@ -514,7 +514,7 @@
       },
       "intu": {
         "treinado": false,
-        "outros": 4,
+        "outros": 6,
         "custom": false,
         "label": "",
         "atributo": "sab",
@@ -524,7 +524,7 @@
       },
       "inve": {
         "treinado": false,
-        "outros": 5,
+        "outros": 7,
         "custom": false,
         "label": "",
         "atributo": "int",
@@ -534,7 +534,7 @@
       },
       "joga": {
         "treinado": false,
-        "outros": 6,
+        "outros": 8,
         "custom": false,
         "label": "",
         "atributo": "car",
@@ -544,7 +544,7 @@
       },
       "ladi": {
         "treinado": false,
-        "outros": 6,
+        "outros": 8,
         "custom": false,
         "label": "",
         "atributo": "des",
@@ -554,7 +554,7 @@
       },
       "luta": {
         "treinado": false,
-        "outros": 27,
+        "outros": 29,
         "custom": false,
         "label": "",
         "atributo": "for",
@@ -564,7 +564,7 @@
       },
       "mist": {
         "treinado": false,
-        "outros": 6,
+        "outros": 8,
         "custom": false,
         "label": "",
         "atributo": "int",
@@ -574,7 +574,7 @@
       },
       "nobr": {
         "treinado": false,
-        "outros": 4,
+        "outros": 6,
         "custom": false,
         "label": "",
         "atributo": "int",
@@ -584,7 +584,7 @@
       },
       "perc": {
         "treinado": false,
-        "outros": 6,
+        "outros": 8,
         "custom": false,
         "label": "",
         "atributo": "sab",
@@ -594,7 +594,7 @@
       },
       "pilo": {
         "treinado": false,
-        "outros": 4,
+        "outros": 6,
         "custom": false,
         "label": "",
         "atributo": "des",
@@ -604,7 +604,7 @@
       },
       "pont": {
         "treinado": false,
-        "outros": 21,
+        "outros": 23,
         "custom": false,
         "label": "",
         "atributo": "des",
@@ -614,7 +614,7 @@
       },
       "refl": {
         "treinado": false,
-        "outros": 13,
+        "outros": 15,
         "custom": false,
         "label": "",
         "atributo": "des",
@@ -644,7 +644,7 @@
       },
       "vont": {
         "treinado": false,
-        "outros": 12,
+        "outros": 14,
         "custom": false,
         "label": "",
         "atributo": "sab",
@@ -756,11 +756,12 @@
     "giriarpg-coracao-de-rubi": {
       "ato": "patamar2",
       "antigo": "patamar2-ameacas",
-      "assinatura": "1dc462d1",
+      "assinatura": "5da91a56",
       "assinaturas": [
         "350b8b12",
         "88b23029",
-        "1dc462d1"
+        "1dc462d1",
+        "5da91a56"
       ]
     }
   },
@@ -919,7 +920,7 @@
             "type": "dano",
             "parts": [
               [
-                "3d6+20",
+                "3d6+22",
                 "perfuracao",
                 ""
               ],
@@ -1071,7 +1072,7 @@
             "type": "dano",
             "parts": [
               [
-                "3d6+25",
+                "3d6+27",
                 "perfuracao",
                 ""
               ],

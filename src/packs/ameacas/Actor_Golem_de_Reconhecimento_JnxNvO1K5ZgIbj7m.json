@@ -176,7 +176,7 @@
       "equipamento": "",
       "tesouro": "Nenhum.",
       "biography": {
-        "value": "<p style=\"text-align:justify\">Construto de ferro com jeito de caçador de proporções exageradas e um arco forjado no corpo. Parte 2, Cena 9: três consertam a Sede da Guilda e atacam quem invade o perímetro.</p>",
+        "value": "<p style=\"text-align:justify\">Construto de ferro com jeito de caçador de proporções exageradas e um arco forjado no corpo. Parte 2, Cena 9: cinco (livro: três) consertam a Sede da Guilda e atacam quem invade o perímetro.</p>",
         "public": ""
       },
       "origem": "",
@@ -758,9 +758,10 @@
     "giriarpg-coracao-de-rubi": {
       "ato": "patamar3",
       "antigo": "patamar3-ameacas",
-      "assinatura": "ff60e715",
+      "assinatura": "1ef311fa",
       "assinaturas": [
-        "ff60e715"
+        "ff60e715",
+        "1ef311fa"
       ]
     }
   },

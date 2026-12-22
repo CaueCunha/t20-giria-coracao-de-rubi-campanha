@@ -95,8 +95,8 @@
       "nd": "4",
       "cd": 10,
       "pv": {
-        "value": 145,
-        "max": 145,
+        "value": 203,
+        "max": 203,
         "temp": 0,
         "min": 0
       },
@@ -171,12 +171,12 @@
       "tipo": "hum",
       "raca": "Anã",
       "resistencias": "",
-      "ataquescac": "Machado de guerra +16 (2d6+14, x3).",
+      "ataquescac": "Machado de guerra +18 (2d6+16, x3).",
       "ataquesad": "",
       "equipamento": "Escudo pesado reforçado, machado de guerra cruel, meia armadura.",
       "tesouro": "Nenhum.",
       "biography": {
-        "value": "<p style=\"text-align:justify\">Comandante dos mercenários do andar 1 (área 7, com 3 anões veteranos e 1d6+4 reféns). Convencer a desistir: teste estendido de Diplomacia ou Intimidação CD 25 (CD 20 com Stroka presente), 3 sucessos. Se o grupo matou Stroka e usar isso para intimidá-la, ataca na hora. Tem a chave da área 6.</p>",
+        "value": "<p><b>Ficha para 6 personagens:</b> PV 203 (livro: 145), +2 em testes e dano.</p><p style=\"text-align:justify\">Comandante dos mercenários do andar 1 (área 7, com 4 anões veteranos e 1d6+4 reféns). Convencer a desistir: teste estendido de Diplomacia ou Intimidação CD 25 (CD 20 com Stroka presente), 3 sucessos. Se o grupo matou Stroka e usar isso para intimidá-la, ataca na hora. Tem a chave da área 6.</p>",
         "public": ""
       },
       "origem": "",
@@ -466,7 +466,7 @@
       },
       "fort": {
         "treinado": false,
-        "outros": 10,
+        "outros": 12,
         "custom": false,
         "label": "",
         "atributo": "con",
@@ -496,7 +496,7 @@
       },
       "inic": {
         "treinado": false,
-        "outros": 4,
+        "outros": 6,
         "custom": false,
         "label": "",
         "atributo": "des",
@@ -556,7 +556,7 @@
       },
       "luta": {
         "treinado": false,
-        "outros": 11,
+        "outros": 13,
         "custom": false,
         "label": "",
         "atributo": "for",
@@ -586,7 +586,7 @@
       },
       "perc": {
         "treinado": false,
-        "outros": 4,
+        "outros": 6,
         "custom": false,
         "label": "",
         "atributo": "sab",
@@ -606,7 +606,7 @@
       },
       "pont": {
         "treinado": false,
-        "outros": 0,
+        "outros": 2,
         "custom": false,
         "label": "",
         "atributo": "des",
@@ -616,7 +616,7 @@
       },
       "refl": {
         "treinado": false,
-        "outros": 8,
+        "outros": 10,
         "custom": false,
         "label": "",
         "atributo": "des",
@@ -646,7 +646,7 @@
       },
       "vont": {
         "treinado": false,
-        "outros": 0,
+        "outros": 2,
         "custom": false,
         "label": "",
         "atributo": "sab",
@@ -758,11 +758,12 @@
     "giriarpg-coracao-de-rubi": {
       "ato": "patamar1",
       "antigo": "patamar1-ameacas",
-      "assinatura": "0af973cb",
+      "assinatura": "4269d264",
       "assinaturas": [
         "06d62865",
         "ad460357",
-        "0af973cb"
+        "0af973cb",
+        "4269d264"
       ]
     }
   },
@@ -846,7 +847,7 @@
             "type": "dano",
             "parts": [
               [
-                "2d6+14",
+                "2d6+16",
                 "corte",
                 ""
               ],

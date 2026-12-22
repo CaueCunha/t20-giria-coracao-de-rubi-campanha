@@ -93,10 +93,10 @@
     },
     "attributes": {
       "nd": "14",
-      "cd": 38,
+      "cd": 40,
       "pv": {
-        "value": 700,
-        "max": 700,
+        "value": 980,
+        "max": 980,
         "temp": 0,
         "min": 0
       },
@@ -172,12 +172,12 @@
       "tipo": "mon",
       "raca": "",
       "resistencias": "imunidade a frio, redução de dano 10, resistência a magia +4",
-      "ataquescac": "Mordida +39 (4d6+36, 17) e duas garras +39 (3d6+32, 17).",
+      "ataquescac": "Mordida +41 (4d6+38, 17) e duas garras +41 (3d6+34, 17).",
       "ataquesad": "",
       "equipamento": "",
       "tesouro": "Nenhum.",
       "biography": {
-        "value": "<p style=\"text-align:justify\">O último dos Escolhidos de Beluhga no santuário. Enfurecido com os saqueadores, tomou a joia central da coroa da rainha e se entregou à bestialidade: um enorme urso branco cheio de cicatrizes, com cristais de gelo brotando da pele. Lança magias como um druida de Megalokk de 14º nível (CD 38, limite de PM 21; Conjurar Elemental só de água). Parte 4, Cena 7: a 0 PV volta à forma humana e pode ser ouvido (ajuda o grupo e cura 10d8+10 PV e 2d8 PM de cada um) ou morto (vira cristais, e a joia fica).</p>",
+        "value": "<p><b>Ficha para 6 personagens:</b> PV 980 (livro: 700), +2 em testes e dano e CD 40 (livro: 38).</p><p style=\"text-align:justify\">O último dos Escolhidos de Beluhga no santuário. Enfurecido com os saqueadores, tomou a joia central da coroa da rainha e se entregou à bestialidade: um enorme urso branco cheio de cicatrizes, com cristais de gelo brotando da pele. Lança magias como um druida de Megalokk de 14º nível (CD 40, limite de PM 21; Conjurar Elemental só de água). Parte 4, Cena 7: a 0 PV volta à forma humana e pode ser ouvido (ajuda o grupo e cura 10d8+10 PV e 2d8 PM de cada um) ou morto (vira cristais, e a joia fica).</p>",
         "public": ""
       },
       "origem": "",
@@ -397,7 +397,7 @@
       },
       "atle": {
         "treinado": false,
-        "outros": 4,
+        "outros": 6,
         "custom": false,
         "label": "",
         "atributo": "for",
@@ -467,7 +467,7 @@
       },
       "fort": {
         "treinado": false,
-        "outros": 11,
+        "outros": 13,
         "custom": false,
         "label": "",
         "atributo": "con",
@@ -497,7 +497,7 @@
       },
       "inic": {
         "treinado": false,
-        "outros": 4,
+        "outros": 6,
         "custom": false,
         "label": "",
         "atributo": "des",
@@ -557,7 +557,7 @@
       },
       "luta": {
         "treinado": false,
-        "outros": 22,
+        "outros": 24,
         "custom": false,
         "label": "",
         "atributo": "for",
@@ -587,7 +587,7 @@
       },
       "perc": {
         "treinado": false,
-        "outros": 6,
+        "outros": 8,
         "custom": false,
         "label": "",
         "atributo": "sab",
@@ -607,7 +607,7 @@
       },
       "pont": {
         "treinado": false,
-        "outros": 0,
+        "outros": 2,
         "custom": false,
         "label": "",
         "atributo": "des",
@@ -617,7 +617,7 @@
       },
       "refl": {
         "treinado": false,
-        "outros": 7,
+        "outros": 9,
         "custom": false,
         "label": "",
         "atributo": "des",
@@ -627,7 +627,7 @@
       },
       "reli": {
         "treinado": false,
-        "outros": 4,
+        "outros": 6,
         "custom": false,
         "label": "",
         "atributo": "sab",
@@ -637,7 +637,7 @@
       },
       "sobr": {
         "treinado": false,
-        "outros": 4,
+        "outros": 6,
         "custom": false,
         "label": "",
         "atributo": "sab",
@@ -647,7 +647,7 @@
       },
       "vont": {
         "treinado": false,
-        "outros": 8,
+        "outros": 10,
         "custom": false,
         "label": "",
         "atributo": "sab",
@@ -759,10 +759,11 @@
     "giriarpg-coracao-de-rubi": {
       "ato": "patamar2",
       "antigo": "patamar2-ameacas",
-      "assinatura": "03b27b29",
+      "assinatura": "fd97b395",
       "assinaturas": [
         "a5b319be",
-        "03b27b29"
+        "03b27b29",
+        "fd97b395"
       ]
     }
   },
@@ -824,7 +825,7 @@
             "type": "dano",
             "parts": [
               [
-                "4d6+36",
+                "4d6+38",
                 "perfuracao",
                 ""
               ],
@@ -962,7 +963,7 @@
             "type": "dano",
             "parts": [
               [
-                "3d6+32",
+                "3d6+34",
                 "corte",
                 ""
               ],
@@ -2372,7 +2373,7 @@
             "type": "dano",
             "parts": [
               [
-                "1d8+2",
+                "1d8+4",
                 "impacto",
                 ""
               ]
@@ -3489,7 +3490,7 @@
             "type": "dano",
             "parts": [
               [
-                "4d6",
+                "4d6+2",
                 "corte",
                 ""
               ],
@@ -4908,7 +4909,7 @@
             "type": "dano",
             "parts": [
               [
-                "10d8",
+                "10d8+2",
                 "frio",
                 ""
               ]
