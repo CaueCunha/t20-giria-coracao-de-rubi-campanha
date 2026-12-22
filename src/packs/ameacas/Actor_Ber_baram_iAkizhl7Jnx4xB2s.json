@@ -93,10 +93,10 @@
     },
     "attributes": {
       "nd": "8",
-      "cd": 26,
+      "cd": 28,
       "pv": {
-        "value": 320,
-        "max": 320,
+        "value": 448,
+        "max": 448,
         "temp": 0,
         "min": 0
       },
@@ -171,12 +171,12 @@
       "tipo": "esp",
       "raca": "Elemental",
       "resistencias": "imunidade a acertos críticos e a atordoamento, cansaço, fogo, metabolismo e paralisia; vulnerabilidade a frio",
-      "ataquescac": "Marrada +26 (2d10+12 mais 3d6 fogo).",
+      "ataquescac": "Marrada +28 (2d10+14 mais 3d6 fogo).",
       "ataquesad": "",
       "equipamento": "",
       "tesouro": "Nenhum.",
       "biography": {
-        "value": "<p style=\"text-align:justify\">Elemental do fogo quadrúpede do tamanho de um touro: cascos bipartidos, pelos avermelhados, chifres dourados retorcidos e olhos de rubi. Orgulhosos e impulsivos, desafiam humanoides por brincadeira, soprando fogo e sangrando lava. Cuidavam da estufa do Parque Normandia (Parte 2, Cena 8) e agora estão entediados.</p>",
+        "value": "<p><b>Ficha para 6 personagens:</b> PV 448 (livro: 320), +2 em testes e dano e CD 28 (livro: 26).</p><p style=\"text-align:justify\">Elemental do fogo quadrúpede do tamanho de um touro: cascos bipartidos, pelos avermelhados, chifres dourados retorcidos e olhos de rubi. Orgulhosos e impulsivos, desafiam humanoides por brincadeira, soprando fogo e sangrando lava. Cuidavam da estufa do Parque Normandia (Parte 2, Cena 8) e agora estão entediados.</p>",
         "public": ""
       },
       "origem": "",
@@ -471,7 +471,7 @@
       },
       "fort": {
         "treinado": false,
-        "outros": 11,
+        "outros": 13,
         "custom": false,
         "label": "",
         "atributo": "con",
@@ -501,7 +501,7 @@
       },
       "inic": {
         "treinado": false,
-        "outros": 0,
+        "outros": 2,
         "custom": false,
         "label": "",
         "atributo": "des",
@@ -561,7 +561,7 @@
       },
       "luta": {
         "treinado": false,
-        "outros": 14,
+        "outros": 16,
         "custom": false,
         "label": "",
         "atributo": "for",
@@ -591,7 +591,7 @@
       },
       "perc": {
         "treinado": false,
-        "outros": 4,
+        "outros": 6,
         "custom": false,
         "label": "",
         "atributo": "sab",
@@ -611,7 +611,7 @@
       },
       "pont": {
         "treinado": false,
-        "outros": 0,
+        "outros": 2,
         "custom": false,
         "label": "",
         "atributo": "des",
@@ -621,7 +621,7 @@
       },
       "refl": {
         "treinado": false,
-        "outros": 8,
+        "outros": 10,
         "custom": false,
         "label": "",
         "atributo": "des",
@@ -651,7 +651,7 @@
       },
       "vont": {
         "treinado": false,
-        "outros": 1,
+        "outros": 3,
         "custom": false,
         "label": "",
         "atributo": "sab",
@@ -763,11 +763,12 @@
     "giriarpg-coracao-de-rubi": {
       "ato": "patamar3",
       "antigo": "patamar3-ameacas",
-      "assinatura": "56e0c6cc",
+      "assinatura": "7db3d6d5",
       "assinaturas": [
         "133ab8c8",
         "a7b048a8",
-        "56e0c6cc"
+        "56e0c6cc",
+        "7db3d6d5"
       ]
     }
   },
@@ -829,7 +830,7 @@
             "type": "dano",
             "parts": [
               [
-                "2d10+12",
+                "2d10+14",
                 "impacto",
                 ""
               ],
@@ -1002,7 +1003,7 @@
       "img": "icons/svg/upgrade.svg",
       "system": {
         "description": {
-          "value": "<p style=\"text-align:justify\">Cone de 9 m: 7d6 de fogo (Ref CD 26 reduz à metade). Recarga (movimento).</p>",
+          "value": "<p style=\"text-align:justify\">Cone de 9 m: 7d6+2 de fogo (Ref CD 28 reduz à metade). Recarga (movimento).</p>",
           "unidentified": ""
         },
         "source": "Coração de Rubi — Mentes Malignas que Planejam Destruição",
@@ -1034,7 +1035,7 @@
             "type": "dano",
             "parts": [
               [
-                "7d6",
+                "7d6+2",
                 "fogo",
                 ""
               ]
@@ -1083,7 +1084,7 @@
       "img": "icons/magic/fire/flame-burning-embers-yellow.webp",
       "system": {
         "description": {
-          "value": "<p style=\"text-align:justify\">Quando acerta a marrada em investida, explosão de chamas num raio de 6 m ao redor do alvo: 6d6 de fogo (Ref CD 26 reduz à metade). Recarga (movimento).</p>",
+          "value": "<p style=\"text-align:justify\">Quando acerta a marrada em investida, explosão de chamas num raio de 6 m ao redor do alvo: 6d6+2 de fogo (Ref CD 28 reduz à metade). Recarga (movimento).</p>",
           "unidentified": ""
         },
         "source": "Coração de Rubi — Mentes Malignas que Planejam Destruição",
@@ -1115,7 +1116,7 @@
             "type": "dano",
             "parts": [
               [
-                "6d6",
+                "6d6+2",
                 "fogo",
                 ""
               ]
@@ -1164,7 +1165,7 @@
       "img": "icons/svg/upgrade.svg",
       "system": {
         "description": {
-          "value": "<p style=\"text-align:justify\">Quando sofre dano de corte ou perfuração, criaturas adjacentes sofrem 4d6 de fogo e ficam em chamas (Ref CD 26 reduz à metade e evita as chamas).</p>",
+          "value": "<p style=\"text-align:justify\">Quando sofre dano de corte ou perfuração, criaturas adjacentes sofrem 4d6+2 de fogo e ficam em chamas (Ref CD 28 reduz à metade e evita as chamas).</p>",
           "unidentified": ""
         },
         "source": "Coração de Rubi — Mentes Malignas que Planejam Destruição",
@@ -1196,7 +1197,7 @@
             "type": "dano",
             "parts": [
               [
-                "4d6",
+                "4d6+2",
                 "fogo",
                 ""
               ]

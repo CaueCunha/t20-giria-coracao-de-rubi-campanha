@@ -174,7 +174,7 @@
       "equipamento": "Armadura de couro, escudo pesado, mangual certeiro.",
       "tesouro": "Padrão.",
       "biography": {
-        "value": "<p style=\"text-align:justify\">Bandido de elite de Sckharshantallas, endurecido pela vida ao lado das serpes. Montado numa serpe com armadura (voo 18 m). Parte 3, Cena 2: dois ginetes guiam uma revoada de serpes.</p>",
+        "value": "<p style=\"text-align:justify\">Bandido de elite de Sckharshantallas, endurecido pela vida ao lado das serpes. Montado numa serpe com armadura (voo 18 m). Parte 3, Cena 2: três ginetes (livro: dois) guiam uma revoada de serpes.</p>",
         "public": ""
       },
       "origem": "",
@@ -756,11 +756,12 @@
     "giriarpg-coracao-de-rubi": {
       "ato": "patamar2",
       "antigo": "patamar2-ameacas",
-      "assinatura": "90d0a03a",
+      "assinatura": "f20eb150",
       "assinaturas": [
         "02df7455",
         "dd443721",
-        "90d0a03a"
+        "90d0a03a",
+        "f20eb150"
       ]
     }
   },

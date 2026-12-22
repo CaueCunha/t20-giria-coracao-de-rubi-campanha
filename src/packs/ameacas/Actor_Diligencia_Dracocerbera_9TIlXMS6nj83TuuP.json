@@ -93,10 +93,10 @@
     },
     "attributes": {
       "nd": "14",
-      "cd": 38,
+      "cd": 40,
       "pv": {
-        "value": 600,
-        "max": 600,
+        "value": 840,
+        "max": 840,
         "temp": 0,
         "min": 0
       },
@@ -169,12 +169,12 @@
       "tipo": "con",
       "raca": "",
       "resistencias": "redução de dano 20",
-      "ataquescac": "Três mordidas +39 (4d10+25, 18).",
+      "ataquescac": "Três mordidas +41 (4d10+27, 18).",
       "ataquesad": "",
       "equipamento": "",
       "tesouro": "Padrão, mais 1d6 engrenagens (CD 30 para extrair; cada uma conta como T$ 1.000 em matéria-prima para engenhocas).",
       "biography": {
-        "value": "<p style=\"text-align:justify\">Esfera de metal cheia de canhões puxada por cabos por três dragões negros adultos (Tytonothrax, Echidonontallas e Chernyyluga), submissos por encantamentos e drogas alquímicas; templo interno de Arsenal. Capitão: o ex-gladiador Gio Diovanni, corpulento e excêntrico, que acorrenta não humanos vivos no casco e joga do convés quem falha. Tática favorita: os três sopros de uma vez. Parte 1, Cena 5B.</p>",
+        "value": "<p><b>Ficha para 6 personagens:</b> PV 840 (livro: 600), +2 em testes e dano e CD 40 (livro: 38).</p><p style=\"text-align:justify\">Esfera de metal cheia de canhões puxada por cabos por três dragões negros adultos (Tytonothrax, Echidonontallas e Chernyyluga), submissos por encantamentos e drogas alquímicas; templo interno de Arsenal. Capitão: o ex-gladiador Gio Diovanni, corpulento e excêntrico, que acorrenta não humanos vivos no casco e joga do convés quem falha. Tática favorita: os três sopros de uma vez. Parte 1, Cena 5B.</p>",
         "public": ""
       },
       "origem": "",
@@ -464,7 +464,7 @@
       },
       "fort": {
         "treinado": false,
-        "outros": 11,
+        "outros": 13,
         "custom": false,
         "label": "",
         "atributo": "con",
@@ -474,7 +474,7 @@
       },
       "furt": {
         "treinado": false,
-        "outros": 9,
+        "outros": 11,
         "custom": false,
         "label": "",
         "atributo": "des",
@@ -494,7 +494,7 @@
       },
       "inic": {
         "treinado": false,
-        "outros": 4,
+        "outros": 6,
         "custom": false,
         "label": "",
         "atributo": "des",
@@ -554,7 +554,7 @@
       },
       "luta": {
         "treinado": false,
-        "outros": 22,
+        "outros": 24,
         "custom": false,
         "label": "",
         "atributo": "for",
@@ -584,7 +584,7 @@
       },
       "perc": {
         "treinado": false,
-        "outros": 4,
+        "outros": 6,
         "custom": false,
         "label": "",
         "atributo": "sab",
@@ -604,7 +604,7 @@
       },
       "pont": {
         "treinado": false,
-        "outros": 0,
+        "outros": 2,
         "custom": false,
         "label": "",
         "atributo": "des",
@@ -614,7 +614,7 @@
       },
       "refl": {
         "treinado": false,
-        "outros": 7,
+        "outros": 9,
         "custom": false,
         "label": "",
         "atributo": "des",
@@ -644,7 +644,7 @@
       },
       "vont": {
         "treinado": false,
-        "outros": 15,
+        "outros": 17,
         "custom": false,
         "label": "",
         "atributo": "sab",
@@ -756,10 +756,11 @@
     "giriarpg-coracao-de-rubi": {
       "ato": "patamar3",
       "antigo": "patamar3-ameacas",
-      "assinatura": "03a576fd",
+      "assinatura": "85276757",
       "assinaturas": [
         "476568e9",
-        "03a576fd"
+        "03a576fd",
+        "85276757"
       ]
     }
   },
@@ -821,7 +822,7 @@
             "type": "dano",
             "parts": [
               [
-                "4d10+25",
+                "4d10+27",
                 "perfuracao",
                 ""
               ],
@@ -924,7 +925,7 @@
       "img": "systems/tormenta20/icons/poderes/ameacas/aura-aterradora.webp",
       "system": {
         "description": {
-          "value": "<p style=\"text-align:justify\">Criatura que comece o turno em alcance longo fica abalada até o fim da cena (Von CD 38 evita e fica imune até o fim da cena).</p><p class=\"cdr-ref\"><i>No sistema:</i> @UUID[Compendium.tormenta20.habilidades-de-criaturas.Item.e31Rv6abHQNaulQA]{Aura Aterradora}</p>",
+          "value": "<p style=\"text-align:justify\">Criatura que comece o turno em alcance longo fica abalada até o fim da cena (Von CD 40 evita e fica imune até o fim da cena).</p><p class=\"cdr-ref\"><i>No sistema:</i> @UUID[Compendium.tormenta20.habilidades-de-criaturas.Item.e31Rv6abHQNaulQA]{Aura Aterradora}</p>",
           "unidentified": ""
         },
         "source": "Coração de Rubi — Mentes Malignas que Planejam Destruição",
@@ -1065,7 +1066,7 @@
       "img": "icons/svg/explosion.svg",
       "system": {
         "description": {
-          "value": "<p style=\"text-align:justify\">Uma vez por rodada, dispara numa criatura em alcance longo: 6d6 de impacto (Ref CD 38 reduz à metade); adjacentes sofrem metade (Ref CD 38 evita).</p>",
+          "value": "<p style=\"text-align:justify\">Uma vez por rodada, dispara numa criatura em alcance longo: 6d6+2 de impacto (Ref CD 40 reduz à metade); adjacentes sofrem metade (Ref CD 40 evita).</p>",
           "unidentified": ""
         },
         "source": "Coração de Rubi — Mentes Malignas que Planejam Destruição",
@@ -1097,7 +1098,7 @@
             "type": "dano",
             "parts": [
               [
-                "6d6",
+                "6d6+2",
                 "impacto",
                 ""
               ]
@@ -1307,7 +1308,7 @@
       "img": "icons/svg/skull.svg",
       "system": {
         "description": {
-          "value": "<p style=\"text-align:justify\">Cone de 24 m: 18d12 de trevas e enjoadas por 1d4 rodadas (Ref CD 38 reduz à metade e evita a condição). Recarga (padrão).</p>",
+          "value": "<p style=\"text-align:justify\">Cone de 24 m: 18d12+2 de trevas e enjoadas por 1d4 rodadas (Ref CD 40 reduz à metade e evita a condição). Recarga (padrão).</p>",
           "unidentified": ""
         },
         "source": "Coração de Rubi — Mentes Malignas que Planejam Destruição",
@@ -1339,7 +1340,7 @@
             "type": "dano",
             "parts": [
               [
-                "18d12",
+                "18d12+2",
                 "trevas",
                 ""
               ]

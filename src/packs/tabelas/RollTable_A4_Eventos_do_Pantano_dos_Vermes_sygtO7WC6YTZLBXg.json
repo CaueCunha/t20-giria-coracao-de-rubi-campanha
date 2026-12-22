@@ -10,9 +10,10 @@
     "giriarpg-coracao-de-rubi": {
       "ato": "patamar2",
       "antigo": "patamar2-tabelas",
-      "assinatura": "4372c8df",
+      "assinatura": "108176f7",
       "assinaturas": [
-        "4372c8df"
+        "4372c8df",
+        "108176f7"
       ]
     }
   },
@@ -45,7 +46,7 @@
       ],
       "weight": 1,
       "name": "Pântano dos Mortos",
-      "description": "Corpos humanoides inchados se erguem das águas, com fome. Duas @UUID[Compendium.giriarpg-coracao-de-rubi.ameacas.Actor.OVwTAToZfchCoE8r]{turbas de zumbis do pântano}.",
+      "description": "Corpos humanoides inchados se erguem das águas, com fome. Três @UUID[Compendium.giriarpg-coracao-de-rubi.ameacas.Actor.OVwTAToZfchCoE8r]{turbas de zumbis do pântano} (livro: duas).",
       "_id": "xWkBxRMalqCHCG0F",
       "img": null,
       "documentUuid": null,
@@ -315,7 +316,7 @@
       ],
       "weight": 1,
       "name": "Pântano dos Mortos 2: o Inimigo Agora é Outro!",
-      "description": "Zumbis bloqueiam a passagem, mas dois @UUID[Compendium.giriarpg-coracao-de-rubi.ameacas.Actor.uATOLkTQbVnnhPiT]{vermes do pântano} explodem do lodo, engolem os zumbis e se viram contra o grupo.",
+      "description": "Zumbis bloqueiam a passagem, mas três @UUID[Compendium.giriarpg-coracao-de-rubi.ameacas.Actor.uATOLkTQbVnnhPiT]{vermes do pântano} (livro: dois) explodem do lodo, engolem os zumbis e se viram contra o grupo.",
       "_id": "lCUulFxaN3dbdQ3h",
       "img": null,
       "documentUuid": null,

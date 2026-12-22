@@ -178,7 +178,7 @@
       "equipamento": "",
       "tesouro": "2d4 doses de gelo extremo (CD 25 para extrair).",
       "biography": {
-        "value": "<p style=\"text-align:justify\">Verme branco-azulado de mais de dez metros das Uivantes; com o território encolhendo pela Tormenta, passou a caçar em grupo. Furtividade +20 no gelo. Parte 4, Cena 3: quatro emboscam no platô congelado. Tesouro: @UUID[Compendium.giria-t20.ameacas-de-arton.Item.EgqhCN6Snyt3EesZ]{gelo extremo}.</p>",
+        "value": "<p style=\"text-align:justify\">Verme branco-azulado de mais de dez metros das Uivantes; com o território encolhendo pela Tormenta, passou a caçar em grupo. Furtividade +20 no gelo. Parte 4, Cena 3: seis (livro: quatro) emboscam no platô congelado. Tesouro: @UUID[Compendium.giria-t20.ameacas-de-arton.Item.EgqhCN6Snyt3EesZ]{gelo extremo}.</p>",
         "public": ""
       },
       "origem": "",
@@ -760,10 +760,11 @@
     "giriarpg-coracao-de-rubi": {
       "ato": "patamar2",
       "antigo": "patamar2-ameacas",
-      "assinatura": "93e11f9d",
+      "assinatura": "f87fb87c",
       "assinaturas": [
         "abd7138c",
-        "93e11f9d"
+        "93e11f9d",
+        "f87fb87c"
       ]
     }
   },

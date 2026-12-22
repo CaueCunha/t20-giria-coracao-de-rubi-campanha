@@ -19,6 +19,8 @@
  * Rodar de novo apaga (depois de confirmar) o que tem a marca flags.world.cdr = "a1" e recria tudo.
  *
  * Os links @GIRIA[nome|livro] viram links para o compêndio do Giria T20 no build do módulo.
+ * As fichas daqui têm os números do livro; o build aplica o ajuste para 6 personagens (tools/ajuste-mesa.mjs).
+ * As quantidades de criaturas e as CDs dos perigos complexos já estão escritas para 6.
  * Fichas conferidas com o livro Coração de Rubi, pp. 13–27.
  * ===================================================================== */
 if (!game.user.isGM) return ui.notifications.error("Só o Mestre pode rodar este gerador.");
@@ -374,7 +376,7 @@ const AMEACAS = [
 		pv: 70, defesa: 19, desl: 6, cd: 16, sentidos: ["escuro"],
 		pericias: { inic: 2, perc: 4, fort: 13, refl: 2, vont: 7, luta: 12 },
 		ataquescac: "Pancada +12 (2d6+11).",
-		bio: "Construto sem consciência (Int —), criado para guardar a câmara anã das Minas Heldret. Tarefa \"Investigação nas Minas Heldret\" (x2): atacam quando um personagem chega ao centro da sala de 18 × 18 m, não saem dela e voltam ao lugar se todos saírem. Se metade do grupo cair, Haldor e os ajudantes arrastam os caídos para fora.",
+		bio: "Construto sem consciência (Int —), criado para guardar a câmara anã das Minas Heldret. Tarefa \"Investigação nas Minas Heldret\" (x3; livro: 2): atacam quando um personagem chega ao centro da sala de 18 × 18 m, não saem dela e voltam ao lugar se todos saírem. Se metade do grupo cair, Haldor e os ajudantes arrastam os caídos para fora.",
 		itens: () => [
 			arma("Pancada", {
 				img: IMG.pancada, dano: "2d6+11", tipo: "impacto",
@@ -391,13 +393,13 @@ const AMEACAS = [
 		pericias: { inic: 2, perc: -1, fort: 13, refl: 7, vont: 2, luta: 12 },
 		ataquescac: "Pancada +12 (2d6+2 mais 2d6 ácido).",
 		tesouro: "Padrão.",
-		bio: "Glop do tamanho de uma carroça, prestes a se dividir (Int —). Parte 1, Cena 5: surge com o barulho dos caixotes. Sobrevivência CD 16 revela que é uma \"mamãe glop\". Está sempre com 1d4 glops filhinhos; nem eles nem os da Meiose Glópica rendem XP.",
+		bio: "Glop do tamanho de uma carroça, prestes a se dividir (Int —). Parte 1, Cena 5: surge com o barulho dos caixotes. Sobrevivência CD 16 revela que é uma \"mamãe glop\". Está sempre com 1d4+1 glops filhinhos (livro: 1d4); nem eles nem os da Meiose Glópica rendem XP.",
 		itens: () => [
 			arma("Pancada", {
 				img: IMG.pancada, dano: "2d6+2", tipo: "impacto", desc: P("Mais 2d6 de ácido (entra sozinho no dano)."),
 				efeitos: [efUso("Ácido", [["dano", "2d6[acido]"]], { automatic: true, img: IMG.acido, desc: "+2d6 de ácido." })]
 			}),
-			habilidade("Glops Filhinhos", "A mamãe glop está sempre acompanhada por 1d4 glops, que a protegem instintivamente. Esses glops, assim como os gerados pela Meiose Glópica, não rendem pontos de experiência.", { img: ICONE("glop"), rolls: [rolagemFormula("Glops filhinhos", "1d4")] }),
+			habilidade("Glops Filhinhos", "A mamãe glop está sempre acompanhada por 1d4+1 glops (livro: 1d4), que a protegem instintivamente. Esses glops, assim como os gerados pela Meiose Glópica, não rendem pontos de experiência.", { img: ICONE("glop"), rolls: [rolagemFormula("Glops filhinhos", "1d4+1")] }),
 			habilidade("Meiose Glópica", "Quando ameaçada, a mamãe pode gerar outros glops filhinhos para protegê-la. No início de cada turno da mamãe, role um dado. Em um resultado par, um glop surge num espaço adjacente a ela. Ele age normalmente, no turno da mamãe, a partir da próxima rodada.<br><b>Automação:</b> em combate, o módulo rola o dado no início do turno dela e, no par, põe um glop ao lado e no combate (usa o ator \"Glop\" do mundo ou o do Giria T20).", { img: ICONE("glop"), execucao: "free", rolls: [rolagemFormula("Meiose (par = novo glop)", "1d6")] })
 		]
 	},
@@ -505,7 +507,7 @@ const PERIGOS = [
 	{
 		nome: "Forja da Oficina Kanpeki", nd: "1", local: "Parte 2, tarefa \"Auxílio em Manufatura\" (Goro Okazaki)",
 		goal: P("Ajudar Goro a terminar a espada: operar o fole, segurar a lâmina na têmpera, preparar os óleos. Teste estendido com perícias diferentes (Atletismo, Ofício, Fortitude...), CD 15, 3 sucessos. Falha total estraga a espada."),
-		effects: P(`<b>Arruaceiros:</b> depois da primeira parte, ${G("Bandido", "6 bandidos")} invadem. Dois personagens continuam ajudando Goro (ação completa e um teste por rodada; mais 3 sucessos terminam a espada) enquanto o resto luta. Trocar de função custa uma ação completa. Com metade dos bandidos derrotada, a gangue foge.`),
+		effects: P(`<b>Arruaceiros:</b> depois da primeira parte, ${G("Bandido", "9 bandidos")} (livro: 6) invadem. Dois personagens continuam ajudando Goro (ação completa e um teste por rodada; mais 3 sucessos terminam a espada) enquanto o resto luta. Trocar de função custa uma ação completa. Com metade dos bandidos derrotada, a gangue foge.`),
 		actions: P("Espada pronta e oficina protegida: Goro dobra a recompensa (T$ 60 por pessoa) e fica em dívida de honra. Espada estragada: metade da recompensa. Anote o resultado (testemunha no julgamento).", "<b>Automação:</b> use a macro CdR · Teste estendido (CD 15, 3 sucessos).")
 	},
 	{
@@ -519,7 +521,7 @@ const PERIGOS = [
 		goal: P("Fletcher trouxe o grupo como guarda-costas para cobrar propina de contrabandistas. O grupo escolhe entre ajudar ou prender os bandidos."),
 		effects: P(
 			"<b>Ajudar na negociação:</b> teste estendido de Intimidação CD 16, 3 sucessos (Fletcher pode fazer um dos testes, com Intimidação +6). Sucesso: Fletcher paga T$ 100 a mais por personagem. Falha: os bandidos atacam.",
-			`<b>Prender os bandidos:</b> ${G("Bandido", "6 bandidos")} e ${G("Chefe Bandido", "chefe bandido")}. Fletcher e dois guardas lutam como aliados iniciantes do tipo @UUID[Compendium.tormenta20.parceiros.Item.Un1h4jcM8qtf4F8L]{Guardião}. Derrotados, os bandidos se entregam.`
+			`<b>Prender os bandidos:</b> ${G("Bandido", "9 bandidos")} (livro: 6) e ${G("Chefe Bandido", "chefe bandido")}. Fletcher e dois guardas lutam como aliados iniciantes do tipo @UUID[Compendium.tormenta20.parceiros.Item.Un1h4jcM8qtf4F8L]{Guardião}. Derrotados, os bandidos se entregam.`
 		),
 		actions: P("Anote a escolha (os guardas do Portão Sul testemunham no julgamento se o grupo prendeu os contrabandistas).")
 	},
@@ -697,21 +699,21 @@ const roteiro = [
 	{ name: "Parte 1 — Vida de Aventureiro", html: ul([
 		linha("Cena 1 — Recrutamento", "Sede da Guilda, Distrito da Forja. Os jogadores contam por que querem a licença. A oficial Helena leva o grupo; cada um recebe o pergaminho e a Insígnia da Guilda: Quartzo. Tarefa: infestação na Fundição Central, em dois dias (mostre o mapa da p. 7)."),
 		linha("Cena 2 — O Teste", "Mestre da Forja Himmerzan (careca, seco, não responde perguntas). Cada personagem faz Conhecimento, Diplomacia, Intimidação ou Investigação; sorteie uma informação com CD ≤ resultado: <b>CD 10</b> ratos e criaturas vêm nos carros de transporte; <b>CD 15</b> três operários feridos com queimaduras estranhas; <b>CD 15</b> um sobrevivente sentiu dor de ácido na perna; <b>CD 20</b> Himmerzan substituiu um mestre na Guerra Purista, rumores de que é oficial purista."),
-		linha("Cena 3 — Entranhas da Fundição", `Portas trancadas atrás do grupo. Percepção CD 10 ou surpreendido. ${G("Glop", "4 glops")}. Rastro de gosma verde até o fundo.`),
+		linha("Cena 3 — Entranhas da Fundição", `Portas trancadas atrás do grupo. Percepção CD 10 ou surpreendido. ${G("Glop", "6 glops")} (livro: 4). Rastro de gosma verde até o fundo.`),
 		linha("Cena 4 — Caixotes Perigosos", L("Caixotes Perigosos")),
-		linha("Cena 5 — Mamãe Glop", `${L("Mamãe Glop")} + ${G("Glop", "1d4 glops filhinhos")} (sem XP). Sobrevivência CD 16 explica a mamãe. Vitória: promoção a Topázio.`)
+		linha("Cena 5 — Mamãe Glop", `${L("Mamãe Glop")} + ${G("Glop", "1d4+1 glops filhinhos")} (livro: 1d4; sem XP). Sobrevivência CD 16 explica a mamãe. Vitória: promoção a Topázio.`)
 	]) },
 	{ name: "Parte 2 — Trabalho Duro", html: P(
 		"O grupo escolhe um nome de esquadrão e pega tarefas do mural (o diário \"A1 · Quadro de Serviços\" tem os cartazes para mostrar aos jogadores). Nível de perigo = ND. Ao somar ND 10, o grupo é chamado para virar Coríndon (Parte 3). Descanso entre tarefas à vontade, mas esperar demais pode custar missões."
 	) + ul([
 		linha("Amansar Espírito do Gelo (ND 3, T$ 200)", `Pen-Pen (Penellope Pendragon), anã de barba azul, Oficina Beluhga. ${L("Stagh")}: em até 4 rodadas volta ao cristal; da 5ª em diante, recompensa pela metade; dois caídos e Pen-Pen interrompe (sem recompensa). Tesouro: ${L("Stagh", "éter elemental (frio)")}.`),
 		linha("Auxílio em Manufatura (ND 1, T$ 30/pessoa)", `Goro Okazaki, Oficina Kanpeki. ${L("Forja da Oficina Kanpeki")}. Gangue paga pela Guilda (a oficina não é afiliada).`),
-		linha("Caçada Exótica (ND 2, T$ 120/cauda)", `Chef Rizzelena, Taverna Pombo de Ouro. Margem do Rio Panteão (Porto Vharim): Sobrevivência CD 15 para achar; falha = emboscada (Percepção CD 15 ou surpreendido). ${G("Gorlogg", "2 gorloggs")}; a cada 2 rodadas, 1d4: no 1 surge outro (até 2 vezes). Tirar a cauda: ação completa, Ofício ou Sobrevivência CD 15.`),
-		linha("Coleta de Ingredientes (ND 2, T$ 100+)", `Boticário Rafu, qareen, Poções Promissoras. ${G("Aranha Gigante", "Aranha gigante")} na floresta a leste. Três dias depois, mais 2d4+2 doses de bálsamo restaurador.`),
-		linha("Coleta e Entrega de Encomenda (ND 1, T$ 150 + 150)", `"Sr. P" (Peter Varhim, boina azul, Normandia). Pacote no porto à noite; emboscada de ${G("Bandido", "6 bandidos")} na volta. Se abrirem: a Gema do Sr. P e a carta de amor. Artemis Joias Especiais recusa o presente (recado em \"Documentos\"). Guardar o segredo faz de Peter testemunha; extorqui-lo o deixa inimigo.`),
-		linha("Escolta até Tarrafet (ND 3, T$ 400)", `Adina Astor, hynne cartógrafa. Um dia de viagem pelo Rio Panteão, acampamento. A máquina atrai ${G("Turba Zumbi", "turbas zumbis")}: mais uma a cada 3 rodadas, por ${R("1d3+6")} rodadas. Metade do grupo caído: fogem, metade da recompensa e Adina frustrada.`),
+		linha("Caçada Exótica (ND 2, T$ 120/cauda)", `Chef Rizzelena, Taverna Pombo de Ouro. Margem do Rio Panteão (Porto Vharim): Sobrevivência CD 15 para achar; falha = emboscada (Percepção CD 15 ou surpreendido). ${G("Gorlogg", "3 gorloggs")} (livro: 2); a cada 2 rodadas, 1d4: no 1 surge outro (até 2 vezes). Tirar a cauda: ação completa, Ofício ou Sobrevivência CD 15.`),
+		linha("Coleta de Ingredientes (ND 2, T$ 100+)", `Boticário Rafu, qareen, Poções Promissoras. ${G("Aranha Gigante", "Aranha gigante")} (sozinha contra 6 personagens: PV ×1,4 e +2 em testes, dano e CDs) na floresta a leste. Três dias depois, mais 2d4+2 doses de bálsamo restaurador.`),
+		linha("Coleta e Entrega de Encomenda (ND 1, T$ 150 + 150)", `"Sr. P" (Peter Varhim, boina azul, Normandia). Pacote no porto à noite; emboscada de ${G("Bandido", "9 bandidos")} (livro: 6) na volta. Se abrirem: a Gema do Sr. P e a carta de amor. Artemis Joias Especiais recusa o presente (recado em \"Documentos\"). Guardar o segredo faz de Peter testemunha; extorqui-lo o deixa inimigo.`),
+		linha("Escolta até Tarrafet (ND 3, T$ 400)", `Adina Astor, hynne cartógrafa. Um dia de viagem pelo Rio Panteão, acampamento. A máquina atrai ${G("Turba Zumbi", "turbas zumbis")}: mais uma a cada 2 rodadas (livro: 3), por ${R("1d3+6")} rodadas. Metade do grupo caído: fogem, metade da recompensa e Adina frustrada.`),
 		linha("Investigação de Contrabando (ND 1, T$ 200)", `${L("Investigação na Fim do Mundo")}; tabela @UUID[${tabela.uuid}]{Pistas na Taverna Fim do Mundo}.`),
-		linha("Investigação nas Minas Heldret (ND 3, T$ 500)", `Contramestre Haldor, trilhos aéreos até a câmara anã soterrada (18 × 18 m, runas, porta dupla de metal). ${L("Estátua Animada", "2 estátuas animadas")}.`),
+		linha("Investigação nas Minas Heldret (ND 3, T$ 500)", `Contramestre Haldor, trilhos aéreos até a câmara anã soterrada (18 × 18 m, runas, porta dupla de metal). ${L("Estátua Animada", "3 estátuas animadas")} (livro: 2).`),
 		linha("Reforço nas Muralhas (ND 2, T$ 50/pessoa)", L("Propina no Portão Sul"))
 	]) },
 	{ name: "Parte 3 — Grandes Poderes, Grandes Problemas", html: ul([
@@ -774,7 +776,7 @@ await JournalEntry.implementation.createDocuments([
 		{ name: "Visão geral", html: P(
 			"Tudo desta aventura fica nas pastas <b>A1 · Forja de Heróis</b> (Atores, Itens, Tabelas, Macros e Diários). As ameaças novas estão em <i>Ameaças</i> e os perigos e testes estendidos em <i>Perigos e Testes</i>. Cenas e mapas ficam por sua conta.",
 			"As criaturas do livro básico (glop, bandido, chefe bandido, gorlogg, aranha gigante, turba zumbi) vêm do compêndio de ameaças do <b>Giria T20</b>: os links do roteiro abrem as fichas de lá, e você arrasta para a cena.",
-			"Fichas conferidas com o livro (pp. 26–27): Defesa, PV, CD, iniciativa, percepção, resistências e ataques."
+			"Fichas conferidas com o livro (pp. 26–27) e ajustadas para 6 personagens (veja \"Mesa de 6 personagens\"): Defesa, PV, CD, iniciativa, percepção, resistências e ataques."
 		) },
 		{ name: "Automações", html: ul([
 			linha("Mamãe Glop", "Meiose Glópica automática: no início do turno dela em combate, o módulo rola 1d6 e, no par, põe um glop ao lado e no combate."),

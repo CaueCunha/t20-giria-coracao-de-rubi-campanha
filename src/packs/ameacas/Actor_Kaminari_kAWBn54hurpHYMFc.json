@@ -95,8 +95,8 @@
       "nd": "10",
       "cd": 10,
       "pv": {
-        "value": 80,
-        "max": 80,
+        "value": 112,
+        "max": 112,
         "temp": 0,
         "min": 0
       },
@@ -171,12 +171,12 @@
       "tipo": "esp",
       "raca": "Aggelus",
       "resistencias": "",
-      "ataquescac": "Presa da Tempestade +36 (4d8+26, 19).",
+      "ataquescac": "Presa da Tempestade +38 (4d8+28, 19).",
       "ataquesad": "",
       "equipamento": "Presa da Tempestade (katana pungente de mitral e formidável).",
       "tesouro": "Padrão.",
       "biography": {
-        "value": "<p style=\"text-align:justify\">Gêmeo aggelus, espadachim alado de Nitamu-ra (Valkaria), discípulo de Masaru; feições andróginas, maquiagem pesada, cabelo púrpura em coque samurai. Os gêmeos flanqueiam quem parece mais vulnerável. Parte 1, Cena 3: atacam no treino (Masaru interrompe se metade do grupo cair, ou se um gêmeo cair ou os dois tiverem menos de 10 PV). Cena 7: com Raijin raptado por Aaron, Kaminari ataca um herói sozinho, chorando e pedindo desculpas; foge com metade dos PV. Depois luta ao lado dos piratas.</p>",
+        "value": "<p><b>Ficha para 6 personagens:</b> PV 112 (livro: 80), +2 em testes e dano.</p><p style=\"text-align:justify\">Gêmeo aggelus, espadachim alado de Nitamu-ra (Valkaria), discípulo de Masaru; feições andróginas, maquiagem pesada, cabelo púrpura em coque samurai. Os gêmeos flanqueiam quem parece mais vulnerável. Parte 1, Cena 3: atacam no treino (Masaru interrompe se metade do grupo cair, ou se um gêmeo cair ou os dois tiverem menos de 10 PV). Cena 7: com Raijin raptado por Aaron, Kaminari ataca um herói sozinho, chorando e pedindo desculpas; foge com metade dos PV (como é um contra um, use os números do livro: 80 PV, ataque +36 e dano 4d8+26). Depois luta ao lado dos piratas.</p>",
         "public": ""
       },
       "origem": "",
@@ -376,7 +376,7 @@
     "pericias": {
       "acro": {
         "treinado": false,
-        "outros": 7,
+        "outros": 9,
         "custom": false,
         "label": "",
         "atributo": "des",
@@ -466,7 +466,7 @@
       },
       "fort": {
         "treinado": false,
-        "outros": 9,
+        "outros": 11,
         "custom": false,
         "label": "",
         "atributo": "con",
@@ -496,7 +496,7 @@
       },
       "inic": {
         "treinado": false,
-        "outros": 4,
+        "outros": 6,
         "custom": false,
         "label": "",
         "atributo": "des",
@@ -556,7 +556,7 @@
       },
       "luta": {
         "treinado": false,
-        "outros": 30,
+        "outros": 32,
         "custom": false,
         "label": "",
         "atributo": "for",
@@ -586,7 +586,7 @@
       },
       "perc": {
         "treinado": false,
-        "outros": 0,
+        "outros": 2,
         "custom": false,
         "label": "",
         "atributo": "sab",
@@ -606,7 +606,7 @@
       },
       "pont": {
         "treinado": false,
-        "outros": 0,
+        "outros": 2,
         "custom": false,
         "label": "",
         "atributo": "des",
@@ -616,7 +616,7 @@
       },
       "refl": {
         "treinado": false,
-        "outros": 10,
+        "outros": 12,
         "custom": false,
         "label": "",
         "atributo": "des",
@@ -646,7 +646,7 @@
       },
       "vont": {
         "treinado": false,
-        "outros": 4,
+        "outros": 6,
         "custom": false,
         "label": "",
         "atributo": "sab",
@@ -758,9 +758,10 @@
     "giriarpg-coracao-de-rubi": {
       "ato": "patamar2",
       "antigo": "patamar2-ameacas",
-      "assinatura": "cff045ae",
+      "assinatura": "d426a830",
       "assinaturas": [
-        "cff045ae"
+        "cff045ae",
+        "d426a830"
       ]
     }
   },
@@ -822,7 +823,7 @@
             "type": "dano",
             "parts": [
               [
-                "4d8+26",
+                "4d8+28",
                 "corte",
                 ""
               ],

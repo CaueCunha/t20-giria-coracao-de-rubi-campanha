@@ -93,10 +93,10 @@
     },
     "attributes": {
       "nd": "11",
-      "cd": 30,
+      "cd": 32,
       "pv": {
-        "value": 280,
-        "max": 280,
+        "value": 392,
+        "max": 392,
         "temp": 0,
         "min": 0
       },
@@ -169,12 +169,12 @@
       "tipo": "hum",
       "raca": "Humana",
       "resistencias": "evasão aprimorada, imunidade a atordoamento e encantamento",
-      "ataquescac": "Florete magnífico x2 +27 (1d6+18, 16).",
+      "ataquescac": "Florete magnífico x2 +29 (1d6+20, 16).",
       "ataquesad": "",
       "equipamento": "Armadura de couro ajustada, reforçada e defensora, cosmético x2, estojo de disfarces aprimorado, florete magnífico.",
       "tesouro": "Nenhum.",
       "biography": {
-        "value": "<p style=\"text-align:justify\">Assassina famosa no submundo, alta e esguia, roupas exóticas e chamativas; voz estridente e autoconfiança infantil, péssima perdedora. Mimetiza qualquer criatura que já viu: passou a aventura disfarçada de Prinkster (as duas piscadelas com o olho esquerdo são dela). Contratada pelo Conde Ferren Asloth para tirar o Pulmão da Montanha de \"mãos erradas\". Lança magias como uma barda de 12º nível (CD 30). Em combate: Velocidade primeiro; depois duas ações agredir, ou agredir e magia; Imagem Espelhada para se defender, Bola de Fogo para atacar, Toque Vampírico ao sofrer dano. Parte 3, Cena 4 (Cassino Dimensional).</p>",
+        "value": "<p><b>Ficha para 6 personagens:</b> PV 392 (livro: 280), +2 em testes e dano e CD 32 (livro: 30).</p><p style=\"text-align:justify\">Assassina famosa no submundo, alta e esguia, roupas exóticas e chamativas; voz estridente e autoconfiança infantil, péssima perdedora. Mimetiza qualquer criatura que já viu: passou a aventura disfarçada de Prinkster (as duas piscadelas com o olho esquerdo são dela). Contratada pelo Conde Ferren Asloth para tirar o Pulmão da Montanha de \"mãos erradas\". Lança magias como uma barda de 12º nível (CD 32). Em combate: Velocidade primeiro; depois duas ações agredir, ou agredir e magia; Imagem Espelhada para se defender, Bola de Fogo para atacar, Toque Vampírico ao sofrer dano. Parte 3, Cena 4 (Cassino Dimensional).</p>",
         "public": ""
       },
       "origem": "",
@@ -377,7 +377,7 @@
     "pericias": {
       "acro": {
         "treinado": false,
-        "outros": 8,
+        "outros": 10,
         "custom": false,
         "label": "",
         "atributo": "des",
@@ -407,7 +407,7 @@
       },
       "atua": {
         "treinado": false,
-        "outros": 10,
+        "outros": 12,
         "custom": false,
         "label": "",
         "atributo": "car",
@@ -457,7 +457,7 @@
       },
       "enga": {
         "treinado": false,
-        "outros": 10,
+        "outros": 12,
         "custom": false,
         "label": "",
         "atributo": "car",
@@ -467,7 +467,7 @@
       },
       "fort": {
         "treinado": false,
-        "outros": 2,
+        "outros": 4,
         "custom": false,
         "label": "",
         "atributo": "con",
@@ -497,7 +497,7 @@
       },
       "inic": {
         "treinado": false,
-        "outros": 8,
+        "outros": 10,
         "custom": false,
         "label": "",
         "atributo": "des",
@@ -537,7 +537,7 @@
       },
       "joga": {
         "treinado": false,
-        "outros": 10,
+        "outros": 12,
         "custom": false,
         "label": "",
         "atributo": "car",
@@ -557,7 +557,7 @@
       },
       "luta": {
         "treinado": false,
-        "outros": 21,
+        "outros": 23,
         "custom": false,
         "label": "",
         "atributo": "for",
@@ -587,7 +587,7 @@
       },
       "perc": {
         "treinado": false,
-        "outros": 7,
+        "outros": 9,
         "custom": false,
         "label": "",
         "atributo": "sab",
@@ -607,7 +607,7 @@
       },
       "pont": {
         "treinado": false,
-        "outros": 0,
+        "outros": 2,
         "custom": false,
         "label": "",
         "atributo": "des",
@@ -617,7 +617,7 @@
       },
       "refl": {
         "treinado": false,
-        "outros": 11,
+        "outros": 13,
         "custom": false,
         "label": "",
         "atributo": "des",
@@ -647,7 +647,7 @@
       },
       "vont": {
         "treinado": false,
-        "outros": 10,
+        "outros": 12,
         "custom": false,
         "label": "",
         "atributo": "sab",
@@ -759,10 +759,11 @@
     "giriarpg-coracao-de-rubi": {
       "ato": "patamar2",
       "antigo": "patamar2-ameacas",
-      "assinatura": "38e2a591",
+      "assinatura": "6f49ac27",
       "assinaturas": [
         "e222591d",
-        "38e2a591"
+        "38e2a591",
+        "6f49ac27"
       ]
     }
   },
@@ -824,7 +825,7 @@
             "type": "dano",
             "parts": [
               [
-                "1d6+18",
+                "1d6+20",
                 "perfuracao",
                 ""
               ],
@@ -3594,7 +3595,7 @@
             "type": "dano",
             "parts": [
               [
-                "6d6",
+                "6d6+2",
                 "fogo",
                 ""
               ]
@@ -3991,7 +3992,7 @@
             "type": "dano",
             "parts": [
               [
-                "6d6",
+                "6d6+2",
                 "trevas",
                 ""
               ]

@@ -176,7 +176,7 @@
       "equipamento": "",
       "tesouro": "Nenhum.",
       "biography": {
-        "value": "<p style=\"text-align:justify\">Autômato de grande poder de fogo e pouca mobilidade, usado em quantidade para defender fortificações. Parte 2: quatro nos Jardins-Estufa (Cena 3) e duas nos Portões da Fundição (Cena 11).</p>",
+        "value": "<p style=\"text-align:justify\">Autômato de grande poder de fogo e pouca mobilidade, usado em quantidade para defender fortificações. Parte 2: seis nos Jardins-Estufa (Cena 3; livro: quatro) e três nos Portões da Fundição (Cena 11; livro: duas).</p>",
         "public": ""
       },
       "origem": "",
@@ -758,10 +758,11 @@
     "giriarpg-coracao-de-rubi": {
       "ato": "patamar3",
       "antigo": "patamar3-ameacas",
-      "assinatura": "93eeaa54",
+      "assinatura": "46ffb04b",
       "assinaturas": [
         "abef7214",
-        "93eeaa54"
+        "93eeaa54",
+        "46ffb04b"
       ]
     }
   },

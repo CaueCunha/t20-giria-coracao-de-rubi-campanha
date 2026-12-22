@@ -174,7 +174,7 @@
       "equipamento": "Arco longo, couro batido reforçado, espada longa, flechas x10.",
       "tesouro": "Nenhum.",
       "biography": {
-        "value": "<p style=\"text-align:justify\">Capanga de Jaren. Andar 2: área 6 (x3, com um mago; se o grupo levou mais de 3 rodadas contra os gorloggs, estão com ações preparadas) e área 8 (x2, com Jaren).</p>",
+        "value": "<p style=\"text-align:justify\">Capanga de Jaren. Andar 2: área 6 (x5; livro: 3; com um mago; se o grupo levou mais de 3 rodadas contra os gorloggs, estão com ações preparadas) e área 8 (x3; livro: 2; com Jaren).</p>",
         "public": ""
       },
       "origem": "",
@@ -756,11 +756,12 @@
     "giriarpg-coracao-de-rubi": {
       "ato": "patamar1",
       "antigo": "patamar1-ameacas",
-      "assinatura": "b5b2aa28",
+      "assinatura": "49eb40ca",
       "assinaturas": [
         "906c9ecd",
         "b6251dcf",
-        "b5b2aa28"
+        "b5b2aa28",
+        "49eb40ca"
       ]
     }
   },

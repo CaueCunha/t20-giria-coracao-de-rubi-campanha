@@ -93,10 +93,10 @@
     },
     "attributes": {
       "nd": "1",
-      "cd": 18,
+      "cd": 20,
       "pv": {
-        "value": 40,
-        "max": 40,
+        "value": 56,
+        "max": 56,
         "temp": 0,
         "min": 0
       },
@@ -169,12 +169,12 @@
       "tipo": "hum",
       "raca": "Humano",
       "resistencias": "",
-      "ataquescac": "Martelo de guerra +10 (1d8+6, x3).",
+      "ataquescac": "Martelo de guerra +12 (1d8+8, x3).",
       "ataquesad": "",
       "equipamento": "Escudo leve reforçado, martelo de guerra, meia armadura reforçada, símbolo sagrado.",
       "tesouro": "Dobro.",
       "biography": {
-        "value": "<p style=\"text-align:justify\">Capelão do bando de Zelin, devoto do Templo da Pureza Divina (emblema no escudo). Alto, queixo quadrado, cabelo negro penteado para trás; fanático mesmo depois de desertar. Lança magias como um clérigo de 5º nível (CD 18). Parte 3, Cena 3.</p>",
+        "value": "<p><b>Ficha para 6 personagens:</b> PV 56 (livro: 40), +2 em testes e dano e CD 20 (livro: 18).</p><p style=\"text-align:justify\">Capelão do bando de Zelin, devoto do Templo da Pureza Divina (emblema no escudo). Alto, queixo quadrado, cabelo negro penteado para trás; fanático mesmo depois de desertar. Lança magias como um clérigo de 5º nível (CD 20). Parte 3, Cena 3.</p>",
         "public": ""
       },
       "origem": "",
@@ -464,7 +464,7 @@
       },
       "fort": {
         "treinado": false,
-        "outros": 4,
+        "outros": 6,
         "custom": false,
         "label": "",
         "atributo": "con",
@@ -494,7 +494,7 @@
       },
       "inic": {
         "treinado": false,
-        "outros": 3,
+        "outros": 5,
         "custom": false,
         "label": "",
         "atributo": "des",
@@ -554,7 +554,7 @@
       },
       "luta": {
         "treinado": false,
-        "outros": 8,
+        "outros": 10,
         "custom": false,
         "label": "",
         "atributo": "for",
@@ -584,7 +584,7 @@
       },
       "perc": {
         "treinado": false,
-        "outros": 3,
+        "outros": 5,
         "custom": false,
         "label": "",
         "atributo": "sab",
@@ -604,7 +604,7 @@
       },
       "pont": {
         "treinado": false,
-        "outros": 0,
+        "outros": 2,
         "custom": false,
         "label": "",
         "atributo": "des",
@@ -614,7 +614,7 @@
       },
       "refl": {
         "treinado": false,
-        "outros": 2,
+        "outros": 4,
         "custom": false,
         "label": "",
         "atributo": "des",
@@ -644,7 +644,7 @@
       },
       "vont": {
         "treinado": false,
-        "outros": 9,
+        "outros": 11,
         "custom": false,
         "label": "",
         "atributo": "sab",
@@ -756,12 +756,13 @@
     "giriarpg-coracao-de-rubi": {
       "ato": "patamar1",
       "antigo": "patamar1-ameacas",
-      "assinatura": "15bfbae9",
+      "assinatura": "1b523956",
       "assinaturas": [
         "3092e697",
         "d8315397",
         "2b188ade",
-        "15bfbae9"
+        "15bfbae9",
+        "1b523956"
       ]
     }
   },
@@ -845,7 +846,7 @@
             "type": "dano",
             "parts": [
               [
-                "1d8+6",
+                "1d8+8",
                 "impacto",
                 ""
               ],

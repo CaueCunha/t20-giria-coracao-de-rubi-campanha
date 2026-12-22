@@ -176,7 +176,7 @@
       "equipamento": "",
       "tesouro": "Nenhum.",
       "biography": {
-        "value": "<p style=\"text-align:justify\">Construto de Tallaka (Int —). Andar 3: área 6 (x4). Andar 4: área 2 (x2, com um guardião de rubi) e área 6 (x2).</p>",
+        "value": "<p style=\"text-align:justify\">Construto de Tallaka (Int —). Andar 3: área 6 (x6; livro: 4). Andar 4: área 2 (x3; livro: 2; com um guardião de rubi) e área 6 (x3; livro: 2).</p>",
         "public": ""
       },
       "origem": "",
@@ -758,10 +758,11 @@
     "giriarpg-coracao-de-rubi": {
       "ato": "patamar1",
       "antigo": "patamar1-ameacas",
-      "assinatura": "1207a0cb",
+      "assinatura": "c61d23c7",
       "assinaturas": [
         "edd88685",
-        "1207a0cb"
+        "1207a0cb",
+        "c61d23c7"
       ]
     }
   },

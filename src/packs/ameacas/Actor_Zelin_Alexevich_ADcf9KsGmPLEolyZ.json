@@ -95,8 +95,8 @@
       "nd": "2",
       "cd": 10,
       "pv": {
-        "value": 70,
-        "max": 70,
+        "value": 98,
+        "max": 98,
         "temp": 0,
         "min": 0
       },
@@ -169,12 +169,12 @@
       "tipo": "hum",
       "raca": "Humano",
       "resistencias": "",
-      "ataquescac": "Espada bastarda +13 (1d10+6, 19) e espada curta +12 (1d6+4, 19).",
+      "ataquescac": "Espada bastarda +15 (1d10+8, 19) e espada curta +14 (1d6+6, 19).",
       "ataquesad": "",
       "equipamento": "Couro batido reforçado, espada bastarda certeira, espada curta.",
       "tesouro": "Dobro.",
       "biography": {
-        "value": "<p style=\"text-align:justify\">O \"Lobo de Ferro\", braço direito de Rodford. Humano alto e musculoso, cabelo curto militar, cicatriz em X no queixo; fala baixo e nunca sorri. Desertor purista. Parte 3, Cena 3 (Emboscada Reversa), com Milla, Ruschel e Igor. Leal a Rodford e difícil de intimidar. Se ele ou mais da metade do bando cair, o resto se rende.</p>",
+        "value": "<p><b>Ficha para 6 personagens:</b> PV 98 (livro: 70), +2 em testes e dano.</p><p style=\"text-align:justify\">O \"Lobo de Ferro\", braço direito de Rodford. Humano alto e musculoso, cabelo curto militar, cicatriz em X no queixo; fala baixo e nunca sorri. Desertor purista. Parte 3, Cena 3 (Emboscada Reversa), com Milla, Ruschel e Igor. Leal a Rodford e difícil de intimidar. Se ele ou mais da metade do bando cair, o resto se rende.</p>",
         "public": ""
       },
       "origem": "",
@@ -394,7 +394,7 @@
       },
       "atle": {
         "treinado": false,
-        "outros": 2,
+        "outros": 4,
         "custom": false,
         "label": "",
         "atributo": "for",
@@ -464,7 +464,7 @@
       },
       "fort": {
         "treinado": false,
-        "outros": 7,
+        "outros": 9,
         "custom": false,
         "label": "",
         "atributo": "con",
@@ -494,7 +494,7 @@
       },
       "inic": {
         "treinado": false,
-        "outros": 6,
+        "outros": 8,
         "custom": false,
         "label": "",
         "atributo": "des",
@@ -554,7 +554,7 @@
       },
       "luta": {
         "treinado": false,
-        "outros": 8,
+        "outros": 10,
         "custom": false,
         "label": "",
         "atributo": "for",
@@ -584,7 +584,7 @@
       },
       "perc": {
         "treinado": false,
-        "outros": 5,
+        "outros": 7,
         "custom": false,
         "label": "",
         "atributo": "sab",
@@ -604,7 +604,7 @@
       },
       "pont": {
         "treinado": false,
-        "outros": 0,
+        "outros": 2,
         "custom": false,
         "label": "",
         "atributo": "des",
@@ -614,7 +614,7 @@
       },
       "refl": {
         "treinado": false,
-        "outros": 4,
+        "outros": 6,
         "custom": false,
         "label": "",
         "atributo": "des",
@@ -644,7 +644,7 @@
       },
       "vont": {
         "treinado": false,
-        "outros": 2,
+        "outros": 4,
         "custom": false,
         "label": "",
         "atributo": "sab",
@@ -756,11 +756,12 @@
     "giriarpg-coracao-de-rubi": {
       "ato": "patamar1",
       "antigo": "patamar1-ameacas",
-      "assinatura": "75deadb6",
+      "assinatura": "b0b96ba6",
       "assinaturas": [
         "854633c1",
         "a05255da",
-        "75deadb6"
+        "75deadb6",
+        "b0b96ba6"
       ]
     }
   },
@@ -844,7 +845,7 @@
             "type": "dano",
             "parts": [
               [
-                "1d10+6",
+                "1d10+8",
                 "corte",
                 ""
               ],
@@ -996,7 +997,7 @@
             "type": "dano",
             "parts": [
               [
-                "1d6+4",
+                "1d6+6",
                 "perfuracao",
                 ""
               ],

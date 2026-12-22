@@ -19,12 +19,13 @@
     "giriarpg-coracao-de-rubi": {
       "ato": "patamar2",
       "antigo": "patamar2-ameacas",
-      "assinatura": "d88f7e14",
+      "assinatura": "35e4827c",
       "assinaturas": [
         "0a298cc0",
         "8a3cae06",
         "b911a7e5",
-        "d88f7e14"
+        "d88f7e14",
+        "35e4827c"
       ]
     }
   },
@@ -68,11 +69,11 @@
       }
     },
     "attributes": {
-      "cd": 29,
+      "cd": 31,
       "pv": {
-        "value": 550,
+        "value": 770,
         "min": -500,
-        "max": 550,
+        "max": 770,
         "temp": 0
       },
       "pm": {
@@ -145,7 +146,7 @@
     },
     "detalhes": {
       "biography": {
-        "value": "<p style=\"text-align:justify\"><b>Variante do Coração de Rubi (p. 59):</b> vampiro que já viu dias melhores. Faminto, está fatigado (a Defesa 36 já conta a penalidade), faz só um ataque com espada por rodada e não usa Presença Majestosa. Rouba as moedas-convite do grupo e deixa um rastro de sangue (Parte 2, Cena 1). Com menos da metade dos PV grita \"Vocês me pagam!\" e foge em forma de morcego. Volta no leilão para acusar o grupo pela \"morte\" de Prinkster.</p>",
+        "value": "<p><b>Ficha para 6 personagens:</b> PV 770 (livro: 550), +2 em testes e dano e CD 31 (livro: 29).</p><p style=\"text-align:justify\"><b>Variante do Coração de Rubi (p. 59):</b> vampiro que já viu dias melhores. Faminto, está fatigado (a Defesa 36 já conta a penalidade), faz só um ataque com espada por rodada e não usa Presença Majestosa. Rouba as moedas-convite do grupo e deixa um rastro de sangue (Parte 2, Cena 1). Com menos da metade dos PV grita \"Vocês me pagam!\" e foge em forma de morcego. Volta no leilão para acusar o grupo pela \"morte\" de Prinkster.</p>",
         "public": ""
       },
       "raca": "Morto-vivo",
@@ -156,7 +157,7 @@
       "tesouro": "Dobro.",
       "role": "solo",
       "origem": "",
-      "ataquescac": "Espada longa x2 +25 (2d8+25 mais 2d10 de trevas, 17) e garra +36 (2d6+25 mais 2d10 de trevas).",
+      "ataquescac": "Espada longa x2 +27 (2d8+27 mais 2d10 de trevas, 17) e garra +38 (2d6+27 mais 2d10 de trevas).",
       "movimento": "",
       "ataquesad": ""
     },
@@ -431,7 +432,7 @@
       },
       "fort": {
         "atributo": "con",
-        "outros": 1,
+        "outros": 3,
         "treinado": false,
         "st": false,
         "pda": false,
@@ -441,7 +442,7 @@
       },
       "furt": {
         "atributo": "des",
-        "outros": 10,
+        "outros": 12,
         "treinado": true,
         "st": false,
         "pda": false,
@@ -461,7 +462,7 @@
       },
       "inic": {
         "atributo": "des",
-        "outros": 0,
+        "outros": 2,
         "treinado": true,
         "st": false,
         "pda": false,
@@ -521,7 +522,7 @@
       },
       "luta": {
         "atributo": "for",
-        "outros": 9,
+        "outros": 11,
         "treinado": true,
         "st": false,
         "pda": false,
@@ -561,7 +562,7 @@
       },
       "perc": {
         "atributo": "sab",
-        "outros": 0,
+        "outros": 2,
         "treinado": true,
         "st": false,
         "pda": false,
@@ -581,7 +582,7 @@
       },
       "pont": {
         "atributo": "des",
-        "outros": 0,
+        "outros": 2,
         "treinado": false,
         "st": false,
         "pda": false,
@@ -591,7 +592,7 @@
       },
       "refl": {
         "atributo": "des",
-        "outros": 15,
+        "outros": 17,
         "treinado": false,
         "st": false,
         "pda": false,
@@ -621,7 +622,7 @@
       },
       "vont": {
         "atributo": "sab",
-        "outros": 11,
+        "outros": 13,
         "treinado": false,
         "st": false,
         "pda": false,
@@ -869,7 +870,7 @@
       "img": "modules/giria-t20/icons/poderes/racial.webp",
       "system": {
         "description": {
-          "value": "<div class=\"cdr-nota\"><p><b>Nesta ficha (Coração de Rubi):</b></p>O vampiro sussurra palavras de controle para um humanoide em alcance curto. A vítima fica confusa, enfeitiçada ou fascinada até o final da cena ou perde suas memórias da última hora, a escolha do vampiro (Von CD 29 evita). Uma criatura só pode ser alvo desta habilidade uma vez por cena</div><hr><p><em>Dominação Vampírica.</em> Você pode gastar uma ação completa e 3 PM para sussurrar palavras de controle para um humanoide em alcance curto. O alvo fica confuso, enfeitiçado ou fascinado até o final da cena ou perde suas memórias da última hora, à sua escolha (Vontade CD Car evita). Uma criatura só pode ser alvo desta habilidade uma vez por cena. <em>Pré-requisito:</em> Presença Majestosa.</p><p class=\"cdr-ref\"><i>No Giria T20:</i> @UUID[Compendium.giria-t20.bestiario-de-arton.Item.3wPDoybN67XrAbcN]{Dominação Vampírica}</p>",
+          "value": "<div class=\"cdr-nota\"><p><b>Nesta ficha (Coração de Rubi):</b></p>O vampiro sussurra palavras de controle para um humanoide em alcance curto. A vítima fica confusa, enfeitiçada ou fascinada até o final da cena ou perde suas memórias da última hora, a escolha do vampiro (Von CD 31 evita). Uma criatura só pode ser alvo desta habilidade uma vez por cena</div><hr><p><em>Dominação Vampírica.</em> Você pode gastar uma ação completa e 3 PM para sussurrar palavras de controle para um humanoide em alcance curto. O alvo fica confuso, enfeitiçado ou fascinado até o final da cena ou perde suas memórias da última hora, à sua escolha (Vontade CD Car evita). Uma criatura só pode ser alvo desta habilidade uma vez por cena. <em>Pré-requisito:</em> Presença Majestosa.</p><p class=\"cdr-ref\"><i>No Giria T20:</i> @UUID[Compendium.giria-t20.bestiario-de-arton.Item.3wPDoybN67XrAbcN]{Dominação Vampírica}</p>",
           "unidentified": ""
         },
         "source": "Bestiário de Arton, p. 162",
@@ -945,7 +946,7 @@
       "img": "modules/giria-t20/icons/poderes/racial.webp",
       "system": {
         "description": {
-          "value": "<div class=\"cdr-nota\"><p><b>Nesta ficha (Coração de Rubi):</b></p>O vampiro drena sangue de uma criatura viva que esteja agarrando; ele causa 6d6 pontos de dano de perfuração e recupera a mesma quantidade de PV. Uma criatura morta pelo vampiro desta forma se erguerá como um vampiro na próxima noite e deverá vencer um teste de Vontade oposto contra o vampiro ou ficará sob o controle dele até que ele a liberte ou seja destruído</div><hr><p><em>Drenar Sangue.</em> Você pode gastar uma ação padrão para drenar sangue de uma criatura viva que esteja agarrando. Você causa 2d6 pontos de dano de perfuração por patamar e recupera a mesma quantidade de PV. Drenar sangue dessa forma não conta como se alimentar.</p><p class=\"cdr-ref\"><i>No Giria T20:</i> @UUID[Compendium.giria-t20.bestiario-de-arton.Item.xbFON0rFJVsZYwyW]{Drenar Sangue}</p>",
+          "value": "<div class=\"cdr-nota\"><p><b>Nesta ficha (Coração de Rubi):</b></p>O vampiro drena sangue de uma criatura viva que esteja agarrando; ele causa 6d6+2 pontos de dano de perfuração e recupera a mesma quantidade de PV. Uma criatura morta pelo vampiro desta forma se erguerá como um vampiro na próxima noite e deverá vencer um teste de Vontade oposto contra o vampiro ou ficará sob o controle dele até que ele a liberte ou seja destruído</div><hr><p><em>Drenar Sangue.</em> Você pode gastar uma ação padrão para drenar sangue de uma criatura viva que esteja agarrando. Você causa 2d6 pontos de dano de perfuração por patamar e recupera a mesma quantidade de PV. Drenar sangue dessa forma não conta como se alimentar.</p><p class=\"cdr-ref\"><i>No Giria T20:</i> @UUID[Compendium.giria-t20.bestiario-de-arton.Item.xbFON0rFJVsZYwyW]{Drenar Sangue}</p>",
           "unidentified": ""
         },
         "source": "Bestiário de Arton, p. 162",
@@ -981,7 +982,7 @@
             "type": "dano",
             "parts": [
               [
-                "6d6",
+                "6d6+2",
                 "perfuracao",
                 ""
               ]
@@ -1321,7 +1322,7 @@
             "type": "dano",
             "parts": [
               [
-                "2d8+25",
+                "2d8+27",
                 "corte",
                 ""
               ],
@@ -1479,7 +1480,7 @@
             "type": "dano",
             "parts": [
               [
-                "2d6+25",
+                "2d6+27",
                 "corte",
                 ""
               ],

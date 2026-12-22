@@ -177,7 +177,7 @@
       "equipamento": "",
       "tesouro": "8d4 doses de peçonha concentrada (CD 24 para extrair).",
       "biography": {
-        "value": "<p style=\"text-align:justify\">Serpes criadas em cativeiro e usadas como armas por bandidos, couro marcado por chicotes e queimaduras. Parte 3, Cena 2, com dois ginetes de serpe.</p>",
+        "value": "<p style=\"text-align:justify\">Serpes criadas em cativeiro e usadas como armas por bandidos, couro marcado por chicotes e queimaduras. Parte 3, Cena 2, com três ginetes de serpe.</p>",
         "public": ""
       },
       "origem": "",
@@ -761,10 +761,11 @@
     "giriarpg-coracao-de-rubi": {
       "ato": "patamar2",
       "antigo": "patamar2-ameacas",
-      "assinatura": "4c588f0f",
+      "assinatura": "4748e45f",
       "assinaturas": [
         "febf975b",
-        "4c588f0f"
+        "4c588f0f",
+        "4748e45f"
       ]
     }
   },

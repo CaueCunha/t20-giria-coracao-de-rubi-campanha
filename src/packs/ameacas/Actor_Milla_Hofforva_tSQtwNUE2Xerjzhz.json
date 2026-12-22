@@ -93,10 +93,10 @@
     },
     "attributes": {
       "nd": "1",
-      "cd": 16,
+      "cd": 18,
       "pv": {
-        "value": 30,
-        "max": 30,
+        "value": 42,
+        "max": 42,
         "temp": 0,
         "min": 0
       },
@@ -174,7 +174,7 @@
       "equipamento": "",
       "tesouro": "Dobro.",
       "biography": {
-        "value": "<p style=\"text-align:justify\">Maga militar do bando de Zelin, ex-aluna da Academia Magibélica: coque impecável, olhar frio, casaco militar com o broche da academia. Lança magias como uma maga de 5º nível (CD 16). Parte 3, Cena 3.</p>",
+        "value": "<p><b>Ficha para 6 personagens:</b> PV 42 (livro: 30), +2 em testes e dano e CD 18 (livro: 16).</p><p style=\"text-align:justify\">Maga militar do bando de Zelin, ex-aluna da Academia Magibélica: coque impecável, olhar frio, casaco militar com o broche da academia. Lança magias como uma maga de 5º nível (CD 18). Parte 3, Cena 3.</p>",
         "public": ""
       },
       "origem": "",
@@ -424,7 +424,7 @@
       },
       "conh": {
         "treinado": false,
-        "outros": 2,
+        "outros": 4,
         "custom": false,
         "label": "",
         "atributo": "int",
@@ -464,7 +464,7 @@
       },
       "fort": {
         "treinado": false,
-        "outros": -2,
+        "outros": 0,
         "custom": false,
         "label": "",
         "atributo": "con",
@@ -494,7 +494,7 @@
       },
       "inic": {
         "treinado": false,
-        "outros": 2,
+        "outros": 4,
         "custom": false,
         "label": "",
         "atributo": "des",
@@ -554,7 +554,7 @@
       },
       "luta": {
         "treinado": false,
-        "outros": 0,
+        "outros": 2,
         "custom": false,
         "label": "",
         "atributo": "for",
@@ -564,7 +564,7 @@
       },
       "mist": {
         "treinado": false,
-        "outros": 4,
+        "outros": 6,
         "custom": false,
         "label": "",
         "atributo": "int",
@@ -584,7 +584,7 @@
       },
       "perc": {
         "treinado": false,
-        "outros": 2,
+        "outros": 4,
         "custom": false,
         "label": "",
         "atributo": "sab",
@@ -604,7 +604,7 @@
       },
       "pont": {
         "treinado": false,
-        "outros": 0,
+        "outros": 2,
         "custom": false,
         "label": "",
         "atributo": "des",
@@ -614,7 +614,7 @@
       },
       "refl": {
         "treinado": false,
-        "outros": 3,
+        "outros": 5,
         "custom": false,
         "label": "",
         "atributo": "des",
@@ -644,7 +644,7 @@
       },
       "vont": {
         "treinado": false,
-        "outros": 11,
+        "outros": 13,
         "custom": false,
         "label": "",
         "atributo": "sab",
@@ -756,10 +756,11 @@
     "giriarpg-coracao-de-rubi": {
       "ato": "patamar1",
       "antigo": "patamar1-ameacas",
-      "assinatura": "19f1febb",
+      "assinatura": "3ffcac2d",
       "assinaturas": [
         "33e49d8d",
-        "19f1febb"
+        "19f1febb",
+        "3ffcac2d"
       ]
     }
   },
@@ -1020,7 +1021,7 @@
       },
       "system": {
         "description": {
-          "value": "<div class=\"cdr-nota\"><p><b>Nesta ficha (Coração de Rubi):</b></p><p style=\"text-align:justify\">Uma criatura em alcance curto sofre 2d6+4 pontos de dano de essência (Ref CD 16 reduz à metade).</p></div><hr><p style=\"text-align:justify\">Você pode gastar uma ação padrão para causar 1d8 pontos de dano de essência num alvo em alcance curto. Esse dano aumenta em +1d8 para cada círculo de magia acima do 1º que você puder lançar. O alvo pode fazer um teste de Reflexos (CD atributo-chave) para reduzir o dano à metade. O raio arcano conta como uma magia para efeitos de habilidades e itens que beneficiem suas magias. e</p><p><em>Tormenta20 — Edição Jogo do Ano, p. 39.</em></p><p class=\"cdr-ref\"><i>No Giria T20:</i> @UUID[Compendium.giria-t20.livro-basico.Item.mlzUTxfA4loIefuG]{Raio Arcano}</p>",
+          "value": "<div class=\"cdr-nota\"><p><b>Nesta ficha (Coração de Rubi):</b></p><p style=\"text-align:justify\">Uma criatura em alcance curto sofre 2d6+6 pontos de dano de essência (Ref CD 18 reduz à metade).</p></div><hr><p style=\"text-align:justify\">Você pode gastar uma ação padrão para causar 1d8 pontos de dano de essência num alvo em alcance curto. Esse dano aumenta em +1d8 para cada círculo de magia acima do 1º que você puder lançar. O alvo pode fazer um teste de Reflexos (CD atributo-chave) para reduzir o dano à metade. O raio arcano conta como uma magia para efeitos de habilidades e itens que beneficiem suas magias. e</p><p><em>Tormenta20 — Edição Jogo do Ano, p. 39.</em></p><p class=\"cdr-ref\"><i>No Giria T20:</i> @UUID[Compendium.giria-t20.livro-basico.Item.mlzUTxfA4loIefuG]{Raio Arcano}</p>",
           "unidentified": ""
         },
         "source": "Tormenta20 — Edição Jogo do Ano, p. 39",
@@ -1052,7 +1053,7 @@
             "type": "dano",
             "parts": [
               [
-                "2d6+4",
+                "2d6+6",
                 "essencia",
                 ""
               ]
@@ -1835,7 +1836,7 @@
             "type": "dano",
             "parts": [
               [
-                "2d4+2",
+                "2d4+4",
                 "essencia",
                 ""
               ]
@@ -2171,7 +2172,7 @@
             "type": "dano",
             "parts": [
               [
-                "6d6",
+                "6d6+2",
                 "fogo",
                 ""
               ]

@@ -176,7 +176,7 @@
       "equipamento": "Cota de malha, escudo leve, machado de batalha.",
       "tesouro": "Nenhum.",
       "biography": {
-        "value": "<p style=\"text-align:justify\">Mercenário de Stroka. Emboscada na estrada (Cena 3, x4). Se Stroka ficar com menos de 15 PV, ela pede clemência.</p>",
+        "value": "<p style=\"text-align:justify\">Mercenário de Stroka. Emboscada na estrada (Cena 3, x6; livro: 4). Se Stroka ficar com menos de 15 PV, ela pede clemência.</p>",
         "public": ""
       },
       "origem": "",
@@ -758,11 +758,12 @@
     "giriarpg-coracao-de-rubi": {
       "ato": "patamar1",
       "antigo": "patamar1-ameacas",
-      "assinatura": "552a0e16",
+      "assinatura": "64a8e417",
       "assinaturas": [
         "61c09b03",
         "6d8cf629",
-        "552a0e16"
+        "552a0e16",
+        "64a8e417"
       ]
     }
   },

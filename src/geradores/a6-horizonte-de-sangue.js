@@ -19,6 +19,8 @@
  * Rodar de novo apaga (depois de confirmar) o que tem a marca flags.world.cdr = "a6" e recria tudo.
  *
  * Os links @GIRIA[nome|livro] viram links para o compêndio do Giria T20 no build do módulo.
+ * As fichas daqui têm os números do livro; o build aplica o ajuste para 6 personagens (tools/ajuste-mesa.mjs).
+ * As quantidades de criaturas e as CDs dos perigos complexos já estão escritas para 6.
  * Fichas conferidas com o livro Coração de Rubi, pp. 105–127.
  * ===================================================================== */
 
@@ -511,7 +513,7 @@ const AMEACAS = [
 		resistencias: "imunidade a acertos críticos, metabolismo, metamorfose e paralisia; redução de dano 15; não pode ser flanqueado",
 		pericias: { inic: 12, perc: 13, fort: 32, refl: 12, vont: 18, luta: 39 },
 		ataquescac: "Três pancadas +39 (4d10+28).",
-		bio: "Gigante de matéria vermelha feito de humanoides vivos fundidos, com dezenas de cabeças, braços e pernas e um coro de gemidos. Agarra a vítima e a absorve. Parte 1, Cena 3 (dois, na câmara de Reynard) e encontro 2 da tabela.",
+		bio: "Gigante de matéria vermelha feito de humanoides vivos fundidos, com dezenas de cabeças, braços e pernas e um coro de gemidos. Agarra a vítima e a absorve. Parte 1, Cena 3 (três, na câmara de Reynard; livro: dois) e encontro 2 da tabela.",
 		itens: () => [
 			arma("Pancada", { img: IMG.pancada, dano: "4d10+28", tipo: "impacto", desc: P("Três pancadas por ação agredir. Pancada Estonteante: atordoado por 1 rodada (Fort CD 40 evita; uma vez por cena por criatura)."), efeitos: [efCondicao("atordoado", { rodadas: 1 })] }),
 			habilidade("Absorver", "Absorve uma criatura Média ou menor que esteja agarrando há três turnos seguidos: ela morre e o esmagador recebe 20 PV temporários por nível dela.", { img: IMG.mordida, execucao: "full" }),
@@ -656,7 +658,7 @@ const PERIGOS = [
 		goal: P("A prova de três etapas de Reynard numa câmara planar de 30 m de lado que simula a Tormenta. Depois de cada vitória, Reynard pergunta se o grupo quer continuar."),
 		effects: P(
 			`<b>Etapa 1 — Amostra Grátis:</b> ${GL("Lefeu, Ezzayn", "AdA", "ezzayn")}. Derrota (mais da metade inconsciente): Reynard manda o grupo embora, sem prêmio. Vitória e parada: uma armadura rubra por herói.`,
-			"<b>Etapa 2 — Fauna Lefeu:</b> 2 esmagadores coletivos (absorvidos reaparecem inconscientes). Derrota: armaduras, com desapontamento. Vitória e parada: armaduras e o mapa de Reynard.",
+			"<b>Etapa 2 — Fauna Lefeu:</b> 3 esmagadores coletivos (livro: 2; absorvidos reaparecem inconscientes). Derrota: armaduras, com desapontamento. Vitória e parada: armaduras e o mapa de Reynard.",
 			"<b>Etapa 3 — Das Profundezas Carmesim:</b> o zirradak (Conhecimento CD 36). Derrota (alguém em risco de morte): mesmas recompensas da etapa 2. Vitória: noite na Academia, as histórias da Companhia Rubra e Reynard como parceiro a partir da Parte 2."
 		),
 		actions: P("Reynard assiste por uma janela de campo de força (com quem não quiser participar). Ao fim, vá para a Cena 5.")
@@ -819,7 +821,7 @@ const I = (n, rotulo) => (itensCriados[n] ? `@UUID[${itensCriados[n].uuid}]{${ro
 // Tabela de encontros (2d6)
 const EZ = GL("Lefeu, Ezzayn", "AdA", "ezzayn");
 const ENCONTROS = [
-	[2, "Fábrica de Esmagadores", `Cultistas entoam cânticos em volta de uma fornalha de carne esponjosa. 2d4 ${G("Sacerdote de Aharadak", "sacerdotes de Aharadak")}; na 1ª rodada, um gasta uma ação padrão para ativar a fornalha e gera um ${L("Esmagador Coletivo", "esmagador coletivo")} no fim da rodada. Um sacerdote adjacente pode reativá-la depois de 1d4 rodadas.`],
+	[2, "Fábrica de Esmagadores", `Cultistas entoam cânticos em volta de uma fornalha de carne esponjosa. 3d4 ${G("Sacerdote de Aharadak", "sacerdotes de Aharadak")} (livro: 2d4); na 1ª rodada, um gasta uma ação padrão para ativar a fornalha e gera um ${L("Esmagador Coletivo", "esmagador coletivo")} no fim da rodada. Um sacerdote adjacente pode reativá-la depois de 1d4 rodadas.`],
 	[3, "Manada Mortal", `Centauros insetoides e um demônio altivo de lâmina brilhante: um ${L("Lefeu, Sarektril", "sarektril")} e um ${L("Ezzayn com Cavalaria Hurobakk", "ezzayn com hurobakks")}.`],
 	[4, "Definhamento", "A Tormenta se alimenta do grupo: todos perdem [[/r 10d8]] PV e ficam @STATUS[debilitado] até o fim do próximo dia (Fort CD 35 evita ambos)."],
 	[5, "Tempestade Elétrica", "Dura [[/r 2d4]] rodadas numa área de 90 m. No início de cada rodada, um personagem aleatório na área sofre [[/r 10d8[eletricidade]]] de eletricidade e [[/r 10d8[trevas]]] de trevas."],
@@ -828,7 +830,7 @@ const ENCONTROS = [
 	[8, "Patrulha Subterrânea", `O chão treme e demônios emergem: ${L("Ezzayn com Batalhão Burodron", "ezzayn com burodrons")}.`],
 	[9, "Labaredas Infernais", "Cada jogador rola 1d20; ímpar, uma coluna de chamas causa [[/r 5d6[fogo]]] de fogo e [[/r 5d6[trevas]]] de trevas (Ref CD 35 reduz à metade). Repete por mais [[/r 1d4]] rodadas; não há como fugir, só melhorar o teste ou ganhar resistência."],
 	[10, "Pesadelos Reais", "Vontade CD 35: quem falha vê seu maior medo, fica @STATUS[apavorado] e faz Vontade CD 35 por rodada; cada falha causa [[/r 6d8[psiquico]]] psíquico e [[/r 1d8]] PM perdidos. Acaba com dois sucessos seguidos. Quem não está apavorado pode prestar ajuda."],
-	[11, "Colosso Corrompido", `Um besouro do tamanho de um pequeno castelo: um ${G("Thuwarokk", "thuwarokk")}.`],
+	[11, "Colosso Corrompido", `Um besouro do tamanho de um pequeno castelo: um ${G("Thuwarokk", "thuwarokk")} (sozinho contra 6 personagens: PV ×1,4 e +2 em testes, dano e CDs).`],
 	[12, "Nenhum", "Um dia de paz relativa (na medida do possível dentro da Tormenta)."]
 ];
 const tabela = await RollTable.implementation.create({
@@ -914,7 +916,7 @@ const roteiro = [
 	{ name: "Parte 1 — Mais Perto do Sonho", html: ul([
 		linha("Introdução", `Ezequias manda o grupo à Academia Arcana com a ${I("Chave de Wynna")}: procurar Venturella Hoffart, assistente do Arquimago Reynard.`),
 		linha("Cena 1 — A Academia Arcana", "Venturella, sulfure de pele rubra e terno cinza, leva o grupo ao Centro de Testes. Reynard, líder da lendária Companhia Rubra, quer ter certeza de que não os manda para a morte e propõe uma prova em três etapas."),
-		linha("Cenas 2 a 4 — A Prova", `${L("Prova da Câmara Planar")}: ${EZ}, depois 2 ${L("Esmagador Coletivo", "esmagadores coletivos")}, depois o ${L("Lefeu, Zirradak", "zirradak")}. Recompensas: ${I("Armadura rubra", "armaduras rubras")}, ${I("Mapa de Reynard")} e ${I("Parceiro: Reynard, o Arquimago", "Reynard como parceiro")}.`),
+		linha("Cenas 2 a 4 — A Prova", `${L("Prova da Câmara Planar")}: ${EZ} (sozinho contra 6 personagens: PV ×1,4 e +2 em testes, dano e CDs), depois 3 ${L("Esmagador Coletivo", "esmagadores coletivos")} (livro: 2), depois o ${L("Lefeu, Zirradak", "zirradak")}. Recompensas: ${I("Armadura rubra", "armaduras rubras")}, ${I("Mapa de Reynard")} e ${I("Parceiro: Reynard, o Arquimago", "Reynard como parceiro")}.`),
 		linha("Cena 5 — A Ferramenta Certa", `Ezequias separou os melhores lingotes de aço-rubi e manda o grupo a Rhond com a ${I("Carta dos clérigos de Rhond")} e o Parvathar.`),
 		linha("Cena 6 — A Ferro e Fogo", `${L("Rhond, o Deus das Armas")}: ${L("Duelo com Rhond")}. Cada um recebe uma ${I("Arma de Rhond")} conforme as rodadas que aguentou. Depois, despedidas em Yuvalin.`)
 	]) },
@@ -972,7 +974,7 @@ await JournalEntry.implementation.createDocuments([
 		{ name: "Visão geral", html: P(
 			"Tudo desta aventura fica nas pastas <b>A6 · Horizonte de Sangue</b> (Atores, Itens, Tabelas, Macros e Diários). Ameaças em <i>Ameaças</i>; perigos e testes em <i>Perigos e Testes</i>. Cenas e mapas ficam por sua conta.",
 			"O ezzayn comum, o sacerdote de Aharadak, o thuwarokk e as magias de Reynard vêm do <b>Giria T20</b> pelos links. Os três ezzayn com burodrons, hurobakks e veridaks são fichas próprias, com os ajustes do livro já aplicados.",
-			"Eridibus tem uma ficha por forma: troque o token quando ele mudar. Fichas conferidas com o livro (pp. 122–127)."
+			"Eridibus tem uma ficha por forma: troque o token quando ele mudar. Fichas conferidas com o livro (pp. 122–127) e ajustadas para 6 personagens (veja \"Mesa de 6 personagens\")."
 		) },
 		{ name: "Automações", html: ul([
 			linha("Elemental Corrompido", "Cura acelerada 50 automática (no rio); apague a habilidade Reabastecer se ele sair da água. Ácido extra automático nos ataques."),

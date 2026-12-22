@@ -93,10 +93,10 @@
     },
     "attributes": {
       "nd": "5",
-      "cd": 23,
+      "cd": 25,
       "pv": {
-        "value": 140,
-        "max": 140,
+        "value": 196,
+        "max": 196,
         "temp": 0,
         "min": 0
       },
@@ -169,12 +169,12 @@
       "tipo": "hum",
       "raca": "Humano",
       "resistencias": "",
-      "ataquescac": "Espada longa +14 (1d8+10, 19, mais 2d4 ácido) e espada curta +14 (1d6+10, 19).",
+      "ataquescac": "Espada longa +16 (1d8+12, 19, mais 2d4 ácido) e espada curta +16 (1d6+12, 19).",
       "ataquesad": "",
       "equipamento": "Couraça reforçada, espada curta, espada longa de injeção alquímica, frascos de ácido x10.",
       "tesouro": "Nenhum.",
       "biography": {
-        "value": "<p style=\"text-align:justify\">Andar 2, área 8 (com 1 mago matador e 2 humanos matadores). Não pode ser convencido nem intimidado. <b>Se o grupo mencionar Lonien, fica pasmo por uma rodada.</b> <b>Com menos de 10 PV, implora pela vida</b> e oferece T$ 2.000, a espada modificada e o 2º terço da chave.</p>",
+        "value": "<p><b>Ficha para 6 personagens:</b> PV 196 (livro: 140), +2 em testes e dano e CD 25 (livro: 23).</p><p style=\"text-align:justify\">Andar 2, área 8 (com 1 mago matador e 3 humanos matadores). Não pode ser convencido nem intimidado. <b>Se o grupo mencionar Lonien, fica pasmo por uma rodada.</b> <b>Com menos de 10 PV, implora pela vida</b> e oferece T$ 2.000, a espada modificada e o 2º terço da chave.</p>",
         "public": ""
       },
       "origem": "",
@@ -464,7 +464,7 @@
       },
       "fort": {
         "treinado": false,
-        "outros": 12,
+        "outros": 14,
         "custom": false,
         "label": "",
         "atributo": "con",
@@ -494,7 +494,7 @@
       },
       "inic": {
         "treinado": false,
-        "outros": 5,
+        "outros": 7,
         "custom": false,
         "label": "",
         "atributo": "des",
@@ -554,7 +554,7 @@
       },
       "luta": {
         "treinado": false,
-        "outros": 11,
+        "outros": 13,
         "custom": false,
         "label": "",
         "atributo": "for",
@@ -584,7 +584,7 @@
       },
       "perc": {
         "treinado": false,
-        "outros": 5,
+        "outros": 7,
         "custom": false,
         "label": "",
         "atributo": "sab",
@@ -604,7 +604,7 @@
       },
       "pont": {
         "treinado": false,
-        "outros": 0,
+        "outros": 2,
         "custom": false,
         "label": "",
         "atributo": "des",
@@ -614,7 +614,7 @@
       },
       "refl": {
         "treinado": false,
-        "outros": 4,
+        "outros": 6,
         "custom": false,
         "label": "",
         "atributo": "des",
@@ -644,7 +644,7 @@
       },
       "vont": {
         "treinado": false,
-        "outros": 4,
+        "outros": 6,
         "custom": false,
         "label": "",
         "atributo": "sab",
@@ -756,11 +756,12 @@
     "giriarpg-coracao-de-rubi": {
       "ato": "patamar1",
       "antigo": "patamar1-ameacas",
-      "assinatura": "3c8d4ee8",
+      "assinatura": "2d4d2931",
       "assinaturas": [
         "a03c9e07",
         "a958e7f2",
-        "3c8d4ee8"
+        "3c8d4ee8",
+        "2d4d2931"
       ]
     }
   },
@@ -822,7 +823,7 @@
             "type": "dano",
             "parts": [
               [
-                "1d8+10",
+                "1d8+12",
                 "corte",
                 ""
               ],
@@ -1052,7 +1053,7 @@
             "type": "dano",
             "parts": [
               [
-                "1d6+10",
+                "1d6+12",
                 "perfuracao",
                 ""
               ],
@@ -1147,7 +1148,7 @@
       "img": "systems/tormenta20/icons/itens/gerais/acido.webp",
       "system": {
         "description": {
-          "value": "<p style=\"text-align:justify\">Jaren dispara um frasco de ácido em um ponto em alcance curto. Criaturas num raio de 3m sofrem 6d4+6 pontos de dano de ácido e ficam vulneráveis (Ref CD 23 reduz o dano à metade e evita a condição). <i>Recarga (movimento).</i><br><b>Automação:</b> role o dano, aplique metade em quem passar e o efeito Vulnerável em quem falhar.</p>",
+          "value": "<p style=\"text-align:justify\">Jaren dispara um frasco de ácido em um ponto em alcance curto. Criaturas num raio de 3m sofrem 6d4+8 pontos de dano de ácido e ficam vulneráveis (Ref CD 25 reduz o dano à metade e evita a condição). <i>Recarga (movimento).</i><br><b>Automação:</b> role o dano, aplique metade em quem passar e o efeito Vulnerável em quem falhar.</p>",
           "unidentified": ""
         },
         "source": "Coração de Rubi — O Segredo das Minas",
@@ -1179,7 +1180,7 @@
             "type": "dano",
             "parts": [
               [
-                "6d4+6",
+                "6d4+8",
                 "acido",
                 ""
               ]

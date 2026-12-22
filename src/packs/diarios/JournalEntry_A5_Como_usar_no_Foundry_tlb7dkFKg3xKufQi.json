@@ -9,9 +9,10 @@
     "giriarpg-coracao-de-rubi": {
       "ato": "patamar3",
       "antigo": "patamar3-diarios",
-      "assinatura": "446a912c",
+      "assinatura": "2db47b84",
       "assinaturas": [
-        "446a912c"
+        "446a912c",
+        "2db47b84"
       ]
     }
   },
@@ -42,7 +43,7 @@
         "level": 1
       },
       "text": {
-        "content": "<p style=\"text-align:justify\">Tudo desta aventura fica nas pastas <b>A5 · Mentes Malignas</b> (Atores, Itens, Macros e Diários). Ameaças em <i>Ameaças</i>; perigos e testes em <i>Perigos e Testes</i>. Cenas e mapas ficam por sua conta.</p><p style=\"text-align:justify\">Golem de ferro, capitão-baluarte, capelão de guerra, cavaleiro do Leopardo Negro e o lefeu ezzayn vêm do <b>Giria T20</b> pelos links do roteiro.</p><p style=\"text-align:justify\">Os Espectros e o ARQUEMIS-B são construtos colossais: o combate com eles é abstrato (o dano representa abordagens, tripulantes derrotados e pontos estruturais). Fichas conferidas com o livro (pp. 100–103).</p>",
+        "content": "<p style=\"text-align:justify\">Tudo desta aventura fica nas pastas <b>A5 · Mentes Malignas</b> (Atores, Itens, Macros e Diários). Ameaças em <i>Ameaças</i>; perigos e testes em <i>Perigos e Testes</i>. Cenas e mapas ficam por sua conta.</p><p style=\"text-align:justify\">Golem de ferro, capitão-baluarte, capelão de guerra, cavaleiro do Leopardo Negro e o lefeu ezzayn vêm do <b>Giria T20</b> pelos links do roteiro.</p><p style=\"text-align:justify\">Os Espectros e o ARQUEMIS-B são construtos colossais: o combate com eles é abstrato (o dano representa abordagens, tripulantes derrotados e pontos estruturais). Fichas conferidas com o livro (pp. 100–103) e ajustadas para 6 personagens (veja \"Mesa de 6 personagens\").</p>",
         "format": 1,
         "markdown": ""
       },
@@ -108,6 +109,44 @@
         "exportSource": null
       },
       "_key": "!journal.pages!tlb7dkFKg3xKufQi.Y0FvIYabKB0fDFyD"
+    },
+    {
+      "name": "Mesa de 6 personagens",
+      "type": "text",
+      "sort": 300,
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "content": "<p>O livro é escrito para 4 personagens. O ajuste usa o dobro da regra dele para 5 (<i>Coração de Rubi</i>, p. 5).</p><ul><li><b>Quem luta sozinho ou lidera:</b> +2 em testes, dano e CD das habilidades e +40% de PV. Já está na ficha. Defesa, cura acelerada e RD ficam como no livro.</li><li><b>Grupos:</b> cerca de 50% mais criaturas, com a ficha do livro. O roteiro traz o número novo e o do livro entre parênteses.</li><li><b>Perigos complexos do livro:</b> +2 nas CDs. Armadilhas, enigmas e outros testes estendidos não mudam.</li><li><b>Criaturas do Giria T20:</b> a ficha é a de lá. Onde uma delas luta sozinha, o roteiro avisa o que somar na mesa.</li></ul><table><thead><tr><th>Ficha ajustada</th><th>PV do livro</th><th>PV</th><th>CD</th></tr></thead><tbody><tr><td>@UUID[Compendium.giriarpg-coracao-de-rubi.ameacas.Actor.ertixddjx1aHav4B]{Hidra Helicoide}</td><td>600</td><td>840</td><td>38 → 40</td></tr><tr><td>@UUID[Compendium.giriarpg-coracao-de-rubi.ameacas.Actor.9TIlXMS6nj83TuuP]{Diligência Dracocérbera}</td><td>600</td><td>840</td><td>38 → 40</td></tr><tr><td>@UUID[Compendium.giriarpg-coracao-de-rubi.ameacas.Actor.hPjRMISaXqc2o1mk]{Corvo de Krauser}</td><td>700</td><td>980</td><td>40 → 42</td></tr><tr><td>@UUID[Compendium.giriarpg-coracao-de-rubi.ameacas.Actor.s18OldIgO6E9Nqtq]{Grupo de Assalto de Elite}</td><td>525</td><td>735</td><td>—</td></tr><tr><td>@UUID[Compendium.giriarpg-coracao-de-rubi.ameacas.Actor.iAkizhl7Jnx4xB2s]{Ber'baram}</td><td>320</td><td>448</td><td>26 → 28</td></tr><tr><td>@UUID[Compendium.giriarpg-coracao-de-rubi.ameacas.Actor.Uv8IooKBoYVEkA8y]{Manada de Ber'baram}</td><td>1600</td><td>2240</td><td>28 → 30</td></tr><tr><td>@UUID[Compendium.giriarpg-coracao-de-rubi.ameacas.Actor.qH3uugKCZteT4l7E]{Príncipe Conrad Kor Kovith}</td><td>800</td><td>1120</td><td>42 → 44</td></tr><tr><td>@UUID[Compendium.giriarpg-coracao-de-rubi.ameacas.Actor.BItINPhtRAPNuhNT]{ARQUEMIS-B}</td><td>1020</td><td>1428</td><td>44 → 46</td></tr><tr><td>@UUID[Compendium.giriarpg-coracao-de-rubi.ameacas.Actor.CtPekIrtD4SwByBG]{Reator de Tormenta}</td><td>714</td><td>1000</td><td>44 → 46</td></tr></tbody></table>",
+        "format": 1,
+        "markdown": ""
+      },
+      "_id": "fZ4kwe5rZi9dvUb8",
+      "system": {},
+      "image": {
+        "caption": ""
+      },
+      "video": {},
+      "src": null,
+      "category": null,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.366",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.4",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!journal.pages!tlb7dkFKg3xKufQi.fZ4kwe5rZi9dvUb8"
     }
   ],
   "_key": "!journal!tlb7dkFKg3xKufQi"

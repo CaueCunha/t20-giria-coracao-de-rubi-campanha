@@ -93,10 +93,10 @@
     },
     "attributes": {
       "nd": "17",
-      "cd": 44,
+      "cd": 46,
       "pv": {
-        "value": 714,
-        "max": 714,
+        "value": 1000,
+        "max": 1000,
         "temp": 0,
         "min": 0
       },
@@ -171,12 +171,12 @@
       "tipo": "mon",
       "raca": "Lefeu",
       "resistencias": "redução de dano 20, resistência a magia +10",
-      "ataquescac": "Mordida +50 (4d8+45, 19).",
+      "ataquescac": "Mordida +52 (4d8+47, 19).",
       "ataquesad": "",
       "equipamento": "",
       "tesouro": "Nenhum.",
       "biography": {
-        "value": "<p style=\"text-align:justify\">O motor vivo do ARQUEMIS-B: esfera de carne e adamante retorcido com bocarra de dentes de aço-rubi, língua de tubos e cabos, tentáculos com olhos e um \"olho\" central que é um portal para uma área de Tormenta, jorrando sangue. Parte 3, Cena 5. Na 1ª rodada, Vontade CD 25 (falha: abalado pela cena; por 5+: apavorado 1d4 rodadas e abalado). Na 3ª rodada chega Ezequias, que baixa a CD do Campo de Distorção para 25 e entrega as bombas. Com <i>Fonte de Mana</i>: +5 em Fortitude contra o Campo de Distorção; com <i>Referências Religiosas</i>: +5 em Misticismo e Vontade contra o Campo de Anulação.</p>",
+        "value": "<p><b>Ficha para 6 personagens:</b> PV 1000 (livro: 714), +2 em testes e dano e CD 46 (livro: 44).</p><p style=\"text-align:justify\">O motor vivo do ARQUEMIS-B: esfera de carne e adamante retorcido com bocarra de dentes de aço-rubi, língua de tubos e cabos, tentáculos com olhos e um \"olho\" central que é um portal para uma área de Tormenta, jorrando sangue. Parte 3, Cena 5. Na 1ª rodada, Vontade CD 27 (falha: abalado pela cena; por 5+: apavorado 1d4 rodadas e abalado). Na 3ª rodada chega Ezequias, que baixa a CD do Campo de Distorção para 25 e entrega as bombas. Com <i>Fonte de Mana</i>: +5 em Fortitude contra o Campo de Distorção; com <i>Referências Religiosas</i>: +5 em Misticismo e Vontade contra o Campo de Anulação.</p>",
         "public": ""
       },
       "origem": "",
@@ -466,7 +466,7 @@
       },
       "fort": {
         "treinado": false,
-        "outros": 12,
+        "outros": 14,
         "custom": false,
         "label": "",
         "atributo": "con",
@@ -496,7 +496,7 @@
       },
       "inic": {
         "treinado": false,
-        "outros": 6,
+        "outros": 8,
         "custom": false,
         "label": "",
         "atributo": "des",
@@ -556,7 +556,7 @@
       },
       "luta": {
         "treinado": false,
-        "outros": 32,
+        "outros": 34,
         "custom": false,
         "label": "",
         "atributo": "for",
@@ -566,7 +566,7 @@
       },
       "mist": {
         "treinado": false,
-        "outros": 18,
+        "outros": 20,
         "custom": false,
         "label": "",
         "atributo": "int",
@@ -586,7 +586,7 @@
       },
       "perc": {
         "treinado": false,
-        "outros": 11,
+        "outros": 13,
         "custom": false,
         "label": "",
         "atributo": "sab",
@@ -606,7 +606,7 @@
       },
       "pont": {
         "treinado": false,
-        "outros": 0,
+        "outros": 2,
         "custom": false,
         "label": "",
         "atributo": "des",
@@ -616,7 +616,7 @@
       },
       "refl": {
         "treinado": false,
-        "outros": 9,
+        "outros": 11,
         "custom": false,
         "label": "",
         "atributo": "des",
@@ -646,7 +646,7 @@
       },
       "vont": {
         "treinado": false,
-        "outros": 11,
+        "outros": 13,
         "custom": false,
         "label": "",
         "atributo": "sab",
@@ -758,10 +758,11 @@
     "giriarpg-coracao-de-rubi": {
       "ato": "patamar3",
       "antigo": "patamar3-ameacas",
-      "assinatura": "d9dde104",
+      "assinatura": "f8053d5a",
       "assinaturas": [
         "e9410891",
-        "d9dde104"
+        "d9dde104",
+        "f8053d5a"
       ]
     }
   },
@@ -823,7 +824,7 @@
             "type": "dano",
             "parts": [
               [
-                "4d8+45",
+                "4d8+47",
                 "perfuracao",
                 ""
               ],
@@ -1058,7 +1059,7 @@
       "img": "icons/svg/eye.svg",
       "system": {
         "description": {
-          "value": "<p style=\"text-align:justify\">Criaturas que terminem o turno em alcance médio ficam esmorecidas e debilitadas por uma rodada e perdem 1d6 PM (Fort CD 44 evita). Tormenta.</p>",
+          "value": "<p style=\"text-align:justify\">Criaturas que terminem o turno em alcance médio ficam esmorecidas e debilitadas por uma rodada e perdem 1d6 PM (Fort CD 46 evita). Tormenta.</p>",
           "unidentified": ""
         },
         "source": "Coração de Rubi — Mentes Malignas que Planejam Destruição",
@@ -1641,7 +1642,7 @@
             "type": "dano",
             "parts": [
               [
-                "10d12",
+                "10d12+2",
                 "essencia",
                 ""
               ]
@@ -2150,7 +2151,7 @@
             "type": "dano",
             "parts": [
               [
-                "4d12",
+                "4d12+2",
                 "acido",
                 ""
               ]
@@ -2975,7 +2976,7 @@
               "itemType": []
             }
           },
-          "description": "<p>muda o alcance para médio e a área para alvo: criaturas escolhidas. Em vez do normal, você dispara vários relâmpagos, um para cada alvo escolhido, causando 6d6 pontos de dano de eletricidade. Requer 3º círculo.</p>",
+          "description": "<p>muda o alcance para médio e a área para alvo: criaturas escolhidas. Em vez do normal, você dispara vários relâmpagos, um para cada alvo escolhido, causando 6d6+2 pontos de dano de eletricidade. Requer 3º círculo.</p>",
           "statuses": [],
           "sort": 0,
           "start": null,
@@ -3049,7 +3050,7 @@
             "type": "dano",
             "parts": [
               [
-                "6d6",
+                "6d6+2",
                 "eletricidade",
                 ""
               ]

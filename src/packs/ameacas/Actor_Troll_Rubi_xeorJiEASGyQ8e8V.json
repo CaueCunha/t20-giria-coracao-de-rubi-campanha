@@ -95,8 +95,8 @@
       "nd": "5",
       "cd": 10,
       "pv": {
-        "value": 200,
-        "max": 200,
+        "value": 280,
+        "max": 280,
         "temp": 0,
         "min": 0
       },
@@ -171,12 +171,12 @@
       "tipo": "mon",
       "raca": "",
       "resistencias": "cura acelerada 15/ácido, fortificação 50%, imunidade a fogo",
-      "ataquescac": "Duas garras +17 (1d6+10).",
+      "ataquescac": "Duas garras +19 (1d6+12).",
       "ataquesad": "",
       "equipamento": "",
       "tesouro": "Nenhum.",
       "biography": {
-        "value": "<p style=\"text-align:justify\">Experimento de Tallaka. Andar 3: área 5 (x2; um deles carrega a peça triangular da porta do laboratório) e área 7 (com o guardião de rubi). Os documentos sobre trolls do andar 1 dão +1d6 em um ataque contra eles.</p>",
+        "value": "<p><b>Ficha para 6 personagens:</b> PV 280 (livro: 200), +2 em testes e dano.</p><p style=\"text-align:justify\">Experimento de Tallaka. Andar 3: área 5 (x2; um deles carrega a peça triangular da porta do laboratório) e área 7 (com o guardião de rubi). Os documentos sobre trolls do andar 1 dão +1d6 em um ataque contra eles.</p>",
         "public": ""
       },
       "origem": "",
@@ -466,7 +466,7 @@
       },
       "fort": {
         "treinado": false,
-        "outros": 11,
+        "outros": 13,
         "custom": false,
         "label": "",
         "atributo": "con",
@@ -496,7 +496,7 @@
       },
       "inic": {
         "treinado": false,
-        "outros": 1,
+        "outros": 3,
         "custom": false,
         "label": "",
         "atributo": "des",
@@ -556,7 +556,7 @@
       },
       "luta": {
         "treinado": false,
-        "outros": 8,
+        "outros": 10,
         "custom": false,
         "label": "",
         "atributo": "for",
@@ -586,7 +586,7 @@
       },
       "perc": {
         "treinado": false,
-        "outros": 14,
+        "outros": 16,
         "custom": false,
         "label": "",
         "atributo": "sab",
@@ -606,7 +606,7 @@
       },
       "pont": {
         "treinado": false,
-        "outros": 0,
+        "outros": 2,
         "custom": false,
         "label": "",
         "atributo": "des",
@@ -616,7 +616,7 @@
       },
       "refl": {
         "treinado": false,
-        "outros": 1,
+        "outros": 3,
         "custom": false,
         "label": "",
         "atributo": "des",
@@ -646,7 +646,7 @@
       },
       "vont": {
         "treinado": false,
-        "outros": 11,
+        "outros": 13,
         "custom": false,
         "label": "",
         "atributo": "sab",
@@ -764,9 +764,10 @@
     "giriarpg-coracao-de-rubi": {
       "ato": "patamar1",
       "antigo": "patamar1-ameacas",
-      "assinatura": "91324eb1",
+      "assinatura": "968c98eb",
       "assinaturas": [
-        "91324eb1"
+        "91324eb1",
+        "968c98eb"
       ]
     }
   },
@@ -828,7 +829,7 @@
             "type": "dano",
             "parts": [
               [
-                "1d6+10",
+                "1d6+12",
                 "corte",
                 ""
               ],
@@ -1001,7 +1002,7 @@
       "img": "systems/tormenta20/icons/poderes/ameacas/dilacerar.webp",
       "system": {
         "description": {
-          "value": "<p style=\"text-align:justify\">Se o troll rubi acerta os dois ataques de garra em uma mesma criatura na mesma rodada, causa mais 2d6+10 pontos de dano.<br><b>Automação:</b> clique quando as duas garras acertarem o mesmo alvo.</p><p class=\"cdr-ref\"><i>No sistema:</i> @UUID[Compendium.tormenta20.habilidades-de-criaturas.Item.UfiSxW66wQpnTlis]{Dilacerar}</p>",
+          "value": "<p style=\"text-align:justify\">Se o troll rubi acerta os dois ataques de garra em uma mesma criatura na mesma rodada, causa mais 2d6+12 pontos de dano.<br><b>Automação:</b> clique quando as duas garras acertarem o mesmo alvo.</p><p class=\"cdr-ref\"><i>No sistema:</i> @UUID[Compendium.tormenta20.habilidades-de-criaturas.Item.UfiSxW66wQpnTlis]{Dilacerar}</p>",
           "unidentified": ""
         },
         "source": "Coração de Rubi — O Segredo das Minas",
@@ -1033,7 +1034,7 @@
             "type": "dano",
             "parts": [
               [
-                "2d6+10",
+                "2d6+12",
                 "corte",
                 ""
               ]

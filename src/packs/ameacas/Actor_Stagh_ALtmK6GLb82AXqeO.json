@@ -95,8 +95,8 @@
       "nd": "3",
       "cd": 10,
       "pv": {
-        "value": 35,
-        "max": 35,
+        "value": 49,
+        "max": 49,
         "temp": 0,
         "min": 0
       },
@@ -171,12 +171,12 @@
       "tipo": "esp",
       "raca": "Elemental",
       "resistencias": "imunidade a acertos críticos e a atordoamento, cansaço, frio, metabolismo e paralisia; vulnerabilidade a fogo",
-      "ataquescac": "Duas garras +16 (1d6+4 mais 1d6 frio).",
+      "ataquescac": "Duas garras +18 (1d6+6 mais 1d6 frio).",
       "ataquesad": "",
       "equipamento": "",
       "tesouro": "1 dose de éter elemental (frio) (CD 18 para extrair).",
       "biography": {
-        "value": "<p style=\"text-align:justify\">Pequeno elemental de gelo que lembra uma aranha de cristal, comum perto das Uivantes. Tarefa \"Amansar Espírito do Gelo\" (Oficina Beluhga): derrotado em até 4 rodadas, volta ao cristal. A partir da 5ª rodada destrói a oficina (recompensa pela metade). Se dois personagens caírem, Pen-Pen interrompe e o cristal se perde. Como familiar, um stagh concede +1 na CD de magias de frio.</p>",
+        "value": "<p><b>Ficha para 6 personagens:</b> PV 49 (livro: 35), +2 em testes e dano.</p><p style=\"text-align:justify\">Pequeno elemental de gelo que lembra uma aranha de cristal, comum perto das Uivantes. Tarefa \"Amansar Espírito do Gelo\" (Oficina Beluhga): derrotado em até 4 rodadas, volta ao cristal. A partir da 5ª rodada destrói a oficina (recompensa pela metade). Se dois personagens caírem, Pen-Pen interrompe e o cristal se perde. Como familiar, um stagh concede +1 na CD de magias de frio.</p>",
         "public": ""
       },
       "origem": "",
@@ -470,7 +470,7 @@
       },
       "fort": {
         "treinado": false,
-        "outros": 3,
+        "outros": 5,
         "custom": false,
         "label": "",
         "atributo": "con",
@@ -500,7 +500,7 @@
       },
       "inic": {
         "treinado": false,
-        "outros": 2,
+        "outros": 4,
         "custom": false,
         "label": "",
         "atributo": "des",
@@ -560,7 +560,7 @@
       },
       "luta": {
         "treinado": false,
-        "outros": 13,
+        "outros": 15,
         "custom": false,
         "label": "",
         "atributo": "for",
@@ -590,7 +590,7 @@
       },
       "perc": {
         "treinado": false,
-        "outros": 2,
+        "outros": 4,
         "custom": false,
         "label": "",
         "atributo": "sab",
@@ -610,7 +610,7 @@
       },
       "pont": {
         "treinado": false,
-        "outros": 0,
+        "outros": 2,
         "custom": false,
         "label": "",
         "atributo": "des",
@@ -620,7 +620,7 @@
       },
       "refl": {
         "treinado": false,
-        "outros": 8,
+        "outros": 10,
         "custom": false,
         "label": "",
         "atributo": "des",
@@ -650,7 +650,7 @@
       },
       "vont": {
         "treinado": false,
-        "outros": 2,
+        "outros": 4,
         "custom": false,
         "label": "",
         "atributo": "sab",
@@ -762,10 +762,11 @@
     "giriarpg-coracao-de-rubi": {
       "ato": "patamar1",
       "antigo": "patamar1-ameacas",
-      "assinatura": "9233ac02",
+      "assinatura": "f4497d7e",
       "assinaturas": [
         "8c7158b3",
-        "9233ac02"
+        "9233ac02",
+        "f4497d7e"
       ]
     }
   },
@@ -827,7 +828,7 @@
             "type": "dano",
             "parts": [
               [
-                "1d6+4",
+                "1d6+6",
                 "corte",
                 ""
               ],
@@ -1000,7 +1001,7 @@
       "img": "icons/svg/upgrade.svg",
       "system": {
         "description": {
-          "value": "<p style=\"text-align:justify\">No início de cada turno do stagh, todas as criaturas em alcance curto sofrem 1d6+3 pontos de dano de frio (Fort CD 17 reduz à metade).<br><b>Automação:</b> role o dano no início do turno dele e aplique metade em quem passar.</p>",
+          "value": "<p style=\"text-align:justify\">No início de cada turno do stagh, todas as criaturas em alcance curto sofrem 1d6+5 pontos de dano de frio (Fort CD 19 reduz à metade).<br><b>Automação:</b> role o dano no início do turno dele e aplique metade em quem passar.</p>",
           "unidentified": ""
         },
         "source": "Coração de Rubi — Forja de Heróis",
@@ -1032,7 +1033,7 @@
             "type": "dano",
             "parts": [
               [
-                "1d6+3",
+                "1d6+5",
                 "frio",
                 ""
               ]

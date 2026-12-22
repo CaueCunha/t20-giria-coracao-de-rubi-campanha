@@ -93,10 +93,10 @@
     },
     "attributes": {
       "nd": "6",
-      "cd": 25,
+      "cd": 27,
       "pv": {
-        "value": 134,
-        "max": 134,
+        "value": 188,
+        "max": 188,
         "temp": 0,
         "min": 0
       },
@@ -171,12 +171,12 @@
       "tipo": "hum",
       "raca": "Elfa",
       "resistencias": "",
-      "ataquescac": "Adaga +13 (1d4–1, 19).",
-      "ataquesad": "Adaga +16 (1d4+10, 19).",
+      "ataquescac": "Adaga +15 (1d4+1, 19).",
+      "ataquesad": "Adaga +18 (1d4+12, 19).",
       "equipamento": "Adaga de mitral, orbe cristalina.",
       "tesouro": "Padrão.",
       "biography": {
-        "value": "<p style=\"text-align:justify\">Irmã mais velha do Trio de Elfos, bruxa de vestido negro de seda. Fica atrás sussurrando magias enquanto os gêmeos avançam. Lança magias como uma maga de 9º nível (CD 25, limite de PM 10). Parte 1, Cena 5.</p>",
+        "value": "<p><b>Ficha para 6 personagens:</b> PV 188 (livro: 134), +2 em testes e dano e CD 27 (livro: 25).</p><p style=\"text-align:justify\">Irmã mais velha do Trio de Elfos, bruxa de vestido negro de seda. Fica atrás sussurrando magias enquanto os gêmeos avançam. Lança magias como uma maga de 9º nível (CD 27, limite de PM 10). Parte 1, Cena 5.</p>",
         "public": ""
       },
       "origem": "",
@@ -426,7 +426,7 @@
       },
       "conh": {
         "treinado": false,
-        "outros": 8,
+        "outros": 10,
         "custom": false,
         "label": "",
         "atributo": "int",
@@ -466,7 +466,7 @@
       },
       "fort": {
         "treinado": false,
-        "outros": 1,
+        "outros": 3,
         "custom": false,
         "label": "",
         "atributo": "con",
@@ -496,7 +496,7 @@
       },
       "inic": {
         "treinado": false,
-        "outros": 3,
+        "outros": 5,
         "custom": false,
         "label": "",
         "atributo": "des",
@@ -556,7 +556,7 @@
       },
       "luta": {
         "treinado": false,
-        "outros": 11,
+        "outros": 13,
         "custom": false,
         "label": "",
         "atributo": "for",
@@ -566,7 +566,7 @@
       },
       "mist": {
         "treinado": false,
-        "outros": 11,
+        "outros": 13,
         "custom": false,
         "label": "",
         "atributo": "int",
@@ -586,7 +586,7 @@
       },
       "perc": {
         "treinado": false,
-        "outros": 5,
+        "outros": 7,
         "custom": false,
         "label": "",
         "atributo": "sab",
@@ -606,7 +606,7 @@
       },
       "pont": {
         "treinado": false,
-        "outros": 8,
+        "outros": 10,
         "custom": false,
         "label": "",
         "atributo": "des",
@@ -616,7 +616,7 @@
       },
       "refl": {
         "treinado": false,
-        "outros": 4,
+        "outros": 6,
         "custom": false,
         "label": "",
         "atributo": "des",
@@ -646,7 +646,7 @@
       },
       "vont": {
         "treinado": false,
-        "outros": 16,
+        "outros": 18,
         "custom": false,
         "label": "",
         "atributo": "sab",
@@ -758,11 +758,12 @@
     "giriarpg-coracao-de-rubi": {
       "ato": "patamar2",
       "antigo": "patamar2-ameacas",
-      "assinatura": "3081e720",
+      "assinatura": "60c82dc1",
       "assinaturas": [
         "a2a9a509",
         "80bbd70c",
-        "3081e720"
+        "3081e720",
+        "60c82dc1"
       ]
     }
   },
@@ -846,7 +847,7 @@
             "type": "dano",
             "parts": [
               [
-                "1d4-1",
+                "1d4+1",
                 "perfuracao",
                 ""
               ],
@@ -998,7 +999,7 @@
             "type": "dano",
             "parts": [
               [
-                "1d4+10",
+                "1d4+12",
                 "perfuracao",
                 ""
               ],
@@ -1638,7 +1639,7 @@
             "type": "dano",
             "parts": [
               [
-                "4d8+4",
+                "4d8+6",
                 "trevas",
                 ""
               ]
@@ -2139,7 +2140,7 @@
             "type": "dano",
             "parts": [
               [
-                "4d6",
+                "4d6+2",
                 "trevas",
                 ""
               ]

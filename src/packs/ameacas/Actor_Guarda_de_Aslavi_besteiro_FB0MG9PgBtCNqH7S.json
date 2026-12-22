@@ -19,12 +19,13 @@
     "giriarpg-coracao-de-rubi": {
       "ato": "patamar2",
       "antigo": "patamar2-ameacas",
-      "assinatura": "c017e04e",
+      "assinatura": "dd3ba320",
       "assinaturas": [
         "d69acb69",
         "a1471b56",
         "3c54c49f",
-        "c017e04e"
+        "c017e04e",
+        "dd3ba320"
       ]
     }
   },
@@ -145,7 +146,7 @@
     },
     "detalhes": {
       "biography": {
-        "value": "<p style=\"text-align:justify\"><b>Variante do Coração de Rubi (p. 60):</b> os dois esqueletos de elite no topo da torre do portão usam bestas pesadas (ataque +17, dano 1d12+5, crítico 19), mas também atacam com espadas. Os outros dois guardas e os reforços são @UUID[Compendium.giria-t20.ameacas.Actor.0QJaEz9fdHb47RXi]{esqueletos de elite} comuns; o oficial é uma @UUID[Compendium.giria-t20.ameacas.Actor.MKKB4eECVXAjyvRy]{aparição}.</p>",
+        "value": "<p style=\"text-align:justify\"><b>Variante do Coração de Rubi (p. 60):</b> os três esqueletos de elite (livro: dois) no topo da torre do portão usam bestas pesadas (ataque +17, dano 1d12+5, crítico 19), mas também atacam com espadas. Os outros dois guardas e os reforços são @UUID[Compendium.giria-t20.ameacas.Actor.0QJaEz9fdHb47RXi]{esqueletos de elite} comuns; o oficial é uma @UUID[Compendium.giria-t20.ameacas.Actor.MKKB4eECVXAjyvRy]{aparição}.</p>",
         "public": ""
       },
       "raca": "Morto-vivo",

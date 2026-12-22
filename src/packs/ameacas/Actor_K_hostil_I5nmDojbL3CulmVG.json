@@ -93,10 +93,10 @@
     },
     "attributes": {
       "nd": "5",
-      "cd": 20,
+      "cd": 22,
       "pv": {
-        "value": 190,
-        "max": 190,
+        "value": 266,
+        "max": 266,
         "temp": 0,
         "min": 0
       },
@@ -171,12 +171,12 @@
       "tipo": "con",
       "raca": "",
       "resistencias": "fortificação 75%",
-      "ataquescac": "Duas pancadas +17 (2d6+10).",
+      "ataquescac": "Duas pancadas +19 (2d6+12).",
       "ataquesad": "",
       "equipamento": "",
       "tesouro": "Nenhum.",
       "biography": {
-        "value": "<p style=\"text-align:justify\">Golem de Tallaka. Use esta ficha se o grupo atacar K ou desrespeitar a memória de Tallaka (andar 3, área 3) ou se decidir destruir a câmara no epílogo (K luta até a morte). O livro manda usar o guardião de rubi com Inteligência; a ficha usa Int 2.</p>",
+        "value": "<p><b>Ficha para 6 personagens:</b> PV 266 (livro: 190), +2 em testes e dano e CD 22 (livro: 20).</p><p style=\"text-align:justify\">Golem de Tallaka. Use esta ficha se o grupo atacar K ou desrespeitar a memória de Tallaka (andar 3, área 3) ou se decidir destruir a câmara no epílogo (K luta até a morte). O livro manda usar o guardião de rubi com Inteligência; a ficha usa Int 2.</p>",
         "public": ""
       },
       "origem": "",
@@ -466,7 +466,7 @@
       },
       "fort": {
         "treinado": false,
-        "outros": 10,
+        "outros": 12,
         "custom": false,
         "label": "",
         "atributo": "con",
@@ -496,7 +496,7 @@
       },
       "inic": {
         "treinado": false,
-        "outros": 3,
+        "outros": 5,
         "custom": false,
         "label": "",
         "atributo": "des",
@@ -556,7 +556,7 @@
       },
       "luta": {
         "treinado": false,
-        "outros": 8,
+        "outros": 10,
         "custom": false,
         "label": "",
         "atributo": "for",
@@ -586,7 +586,7 @@
       },
       "perc": {
         "treinado": false,
-        "outros": 9,
+        "outros": 11,
         "custom": false,
         "label": "",
         "atributo": "sab",
@@ -606,7 +606,7 @@
       },
       "pont": {
         "treinado": false,
-        "outros": 0,
+        "outros": 2,
         "custom": false,
         "label": "",
         "atributo": "des",
@@ -616,7 +616,7 @@
       },
       "refl": {
         "treinado": false,
-        "outros": 3,
+        "outros": 5,
         "custom": false,
         "label": "",
         "atributo": "des",
@@ -646,7 +646,7 @@
       },
       "vont": {
         "treinado": false,
-        "outros": 6,
+        "outros": 8,
         "custom": false,
         "label": "",
         "atributo": "sab",
@@ -758,9 +758,10 @@
     "giriarpg-coracao-de-rubi": {
       "ato": "patamar1",
       "antigo": "patamar1-ameacas",
-      "assinatura": "015a8f6b",
+      "assinatura": "c2499e8f",
       "assinaturas": [
-        "015a8f6b"
+        "015a8f6b",
+        "c2499e8f"
       ]
     }
   },
@@ -787,7 +788,7 @@
       "img": "systems/tormenta20/icons/poderes/ameacas/pancada.webp",
       "system": {
         "description": {
-          "value": "<p style=\"text-align:justify\">Duas pancadas por ação. Ignora 10 de RD (automático). Quem é atingido fica sangrando (Fort CD 20 evita).</p><p class=\"cdr-ref\"><i>No sistema:</i> @UUID[Compendium.tormenta20.habilidades-de-criaturas.Item.K5G1Mz2Vykrmn5aB]{Pancada}</p>",
+          "value": "<p style=\"text-align:justify\">Duas pancadas por ação. Ignora 10 de RD (automático). Quem é atingido fica sangrando (Fort CD 22 evita).</p><p class=\"cdr-ref\"><i>No sistema:</i> @UUID[Compendium.tormenta20.habilidades-de-criaturas.Item.K5G1Mz2Vykrmn5aB]{Pancada}</p>",
           "unidentified": ""
         },
         "source": "Coração de Rubi — O Segredo das Minas",
@@ -822,7 +823,7 @@
             "type": "dano",
             "parts": [
               [
-                "2d6+10",
+                "2d6+12",
                 "impacto",
                 ""
               ],
@@ -1069,7 +1070,7 @@
       "img": "systems/tormenta20/icons/poderes/ameacas/dilacerar.webp",
       "system": {
         "description": {
-          "value": "<p style=\"text-align:justify\">As pancadas do guardião ignoram 10 pontos de redução de dano. Além disso, uma criatura atingida pela pancada do guardião de rubi fica sangrando (Fort CD 20 evita).<br><b>Automação:</b> a RD é ignorada sozinha; aplique \"Sangrando\" pelo cartão em quem falhar.</p>",
+          "value": "<p style=\"text-align:justify\">As pancadas do guardião ignoram 10 pontos de redução de dano. Além disso, uma criatura atingida pela pancada do guardião de rubi fica sangrando (Fort CD 22 evita).<br><b>Automação:</b> a RD é ignorada sozinha; aplique \"Sangrando\" pelo cartão em quem falhar.</p>",
           "unidentified": ""
         },
         "source": "Coração de Rubi — O Segredo das Minas",

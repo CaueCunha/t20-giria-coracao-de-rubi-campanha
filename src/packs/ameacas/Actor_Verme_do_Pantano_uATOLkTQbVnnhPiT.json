@@ -176,7 +176,7 @@
       "equipamento": "",
       "tesouro": "Nenhum.",
       "biography": {
-        "value": "<p style=\"text-align:justify\">Verme gigante nativo do pântano, de pele escura, lisa e pegajosa, que vê aventureiros como um hynne vê um assado. Evento 11 da travessia: dois engolem os zumbis e se viram contra o grupo.</p>",
+        "value": "<p style=\"text-align:justify\">Verme gigante nativo do pântano, de pele escura, lisa e pegajosa, que vê aventureiros como um hynne vê um assado. Evento 11 da travessia: três (livro: dois) engolem os zumbis e se viram contra o grupo.</p>",
         "public": ""
       },
       "origem": "",
@@ -758,10 +758,11 @@
     "giriarpg-coracao-de-rubi": {
       "ato": "patamar2",
       "antigo": "patamar2-ameacas",
-      "assinatura": "82b4791e",
+      "assinatura": "9a4a095c",
       "assinaturas": [
         "91673d69",
-        "82b4791e"
+        "82b4791e",
+        "9a4a095c"
       ]
     }
   },

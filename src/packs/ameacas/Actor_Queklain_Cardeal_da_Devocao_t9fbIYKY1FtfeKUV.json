@@ -93,10 +93,10 @@
     },
     "attributes": {
       "nd": "19",
-      "cd": 47,
+      "cd": 49,
       "pv": {
-        "value": 916,
-        "max": 916,
+        "value": 1282,
+        "max": 1282,
         "temp": 0,
         "min": 0
       },
@@ -171,12 +171,12 @@
       "tipo": "mon",
       "raca": "Lefeu",
       "resistencias": "redução de dano 20",
-      "ataquescac": "Machado de guerra x2 +54 (3d6+28, 19/x3, mais 1d6 matéria vermelha).",
+      "ataquescac": "Machado de guerra x2 +56 (3d6+30, 19/x3, mais 1d6 matéria vermelha).",
       "ataquesad": "",
       "equipamento": "Machado de guerra aumentado de matéria vermelha, atroz, preciso e drenante.",
       "tesouro": "Nenhum.",
       "biography": {
-        "value": "<p style=\"text-align:justify\">Goradar, o anão Paladino Único de Beluhga e líder dos Escolhidos da Dragoa-Rainha. Com a morte da deusa, vagou pelas Uivantes e foi seduzido por Aharadak. Armadura completa de placas vermelhas, elmo fechado, machado enorme; quatro almas acorrentadas flutuam presas à armadura e uma corrente imensa sai das costas até o Grande Templo. Pomposo e arrogante, voz metálica. Parte 2, Cena 4. Derrotado, deixa a Essência da Devoção (cristal vermelho em cruz).</p>",
+        "value": "<p><b>Ficha para 6 personagens:</b> PV 1282 (livro: 916), +2 em testes e dano e CD 49 (livro: 47).</p><p style=\"text-align:justify\">Goradar, o anão Paladino Único de Beluhga e líder dos Escolhidos da Dragoa-Rainha. Com a morte da deusa, vagou pelas Uivantes e foi seduzido por Aharadak. Armadura completa de placas vermelhas, elmo fechado, machado enorme; quatro almas acorrentadas flutuam presas à armadura e uma corrente imensa sai das costas até o Grande Templo. Pomposo e arrogante, voz metálica. Parte 2, Cena 4. Derrotado, deixa a Essência da Devoção (cristal vermelho em cruz).</p>",
         "public": ""
       },
       "origem": "",
@@ -426,7 +426,7 @@
       },
       "conh": {
         "treinado": false,
-        "outros": 6,
+        "outros": 8,
         "custom": false,
         "label": "",
         "atributo": "int",
@@ -446,7 +446,7 @@
       },
       "dipl": {
         "treinado": false,
-        "outros": 6,
+        "outros": 8,
         "custom": false,
         "label": "",
         "atributo": "car",
@@ -466,7 +466,7 @@
       },
       "fort": {
         "treinado": false,
-        "outros": 8,
+        "outros": 10,
         "custom": false,
         "label": "",
         "atributo": "con",
@@ -496,7 +496,7 @@
       },
       "inic": {
         "treinado": false,
-        "outros": 6,
+        "outros": 8,
         "custom": false,
         "label": "",
         "atributo": "des",
@@ -516,7 +516,7 @@
       },
       "intu": {
         "treinado": false,
-        "outros": 6,
+        "outros": 8,
         "custom": false,
         "label": "",
         "atributo": "sab",
@@ -556,7 +556,7 @@
       },
       "luta": {
         "treinado": false,
-        "outros": 32,
+        "outros": 34,
         "custom": false,
         "label": "",
         "atributo": "for",
@@ -586,7 +586,7 @@
       },
       "perc": {
         "treinado": false,
-        "outros": 5,
+        "outros": 7,
         "custom": false,
         "label": "",
         "atributo": "sab",
@@ -606,7 +606,7 @@
       },
       "pont": {
         "treinado": false,
-        "outros": 0,
+        "outros": 2,
         "custom": false,
         "label": "",
         "atributo": "des",
@@ -616,7 +616,7 @@
       },
       "refl": {
         "treinado": false,
-        "outros": 16,
+        "outros": 18,
         "custom": false,
         "label": "",
         "atributo": "des",
@@ -626,7 +626,7 @@
       },
       "reli": {
         "treinado": false,
-        "outros": 6,
+        "outros": 8,
         "custom": false,
         "label": "",
         "atributo": "sab",
@@ -646,7 +646,7 @@
       },
       "vont": {
         "treinado": false,
-        "outros": 12,
+        "outros": 14,
         "custom": false,
         "label": "",
         "atributo": "sab",
@@ -758,11 +758,12 @@
     "giriarpg-coracao-de-rubi": {
       "ato": "patamar4",
       "antigo": "patamar4-ameacas",
-      "assinatura": "31b4532f",
+      "assinatura": "24f3a690",
       "assinaturas": [
         "bbe37409",
         "01d7f785",
-        "31b4532f"
+        "31b4532f",
+        "24f3a690"
       ]
     }
   },
@@ -985,7 +986,7 @@
             "type": "dano",
             "parts": [
               [
-                "3d6+28",
+                "3d6+30",
                 "corte",
                 ""
               ],
@@ -1080,7 +1081,7 @@
       "img": "icons/svg/skull.svg",
       "system": {
         "description": {
-          "value": "<p style=\"text-align:justify\">Os fantasmas da armadura agarram até quatro criaturas em alcance médio (teste +28). No fim do turno, cada agarrada sofre 3d6 de ácido e 3d6 de trevas e perde 2d8 PM. Cada alma: Defesa 26, 56 PV, mesmas imunidades, só pode ser atacada por quem ela agarra e causa 3d6 (metade ácido, metade trevas) a quem a acerta corpo a corpo.</p>",
+          "value": "<p style=\"text-align:justify\">Os fantasmas da armadura agarram até quatro criaturas em alcance médio (teste +30). No fim do turno, cada agarrada sofre 3d6+2 de ácido e 3d6 de trevas e perde 2d8 PM. Cada alma: Defesa 26, 56 PV, mesmas imunidades, só pode ser atacada por quem ela agarra e causa 3d6 (metade ácido, metade trevas) a quem a acerta corpo a corpo.</p>",
           "unidentified": ""
         },
         "source": "Coração de Rubi — Horizonte de Sangue",
@@ -1112,7 +1113,7 @@
             "type": "formula",
             "parts": [
               [
-                "1d20+28",
+                "1d20+30",
                 "",
                 ""
               ]
@@ -1126,7 +1127,7 @@
             "type": "dano",
             "parts": [
               [
-                "3d6",
+                "3d6+2",
                 "acido",
                 ""
               ]
@@ -1354,7 +1355,7 @@
       "img": "icons/svg/skull.svg",
       "system": {
         "description": {
-          "value": "<p style=\"text-align:justify\">Onda de energia da Tormenta: 8d6 de trevas em todos os não lefeu em alcance médio (Von CD 47 reduz à metade).</p>",
+          "value": "<p style=\"text-align:justify\">Onda de energia da Tormenta: 8d6+2 de trevas em todos os não lefeu em alcance médio (Von CD 49 reduz à metade).</p>",
           "unidentified": ""
         },
         "source": "Coração de Rubi — Horizonte de Sangue",
@@ -1386,7 +1387,7 @@
             "type": "dano",
             "parts": [
               [
-                "8d6",
+                "8d6+2",
                 "trevas",
                 ""
               ]
@@ -1501,7 +1502,7 @@
       "img": "icons/svg/book.svg",
       "system": {
         "description": {
-          "value": "<p style=\"text-align:justify\">Criaturas que comecem o turno em alcance curto ou que vejam a criatura pela primeira vez na cena perdem 3d10 PM (Vontade CD 47 evita).</p><p class=\"cdr-ref\"><i>No sistema:</i> @UUID[Compendium.tormenta20.habilidades-de-criaturas.Item.8nFwKzbB32HSlNC5]{Insanidade da Tormenta}</p>",
+          "value": "<p style=\"text-align:justify\">Criaturas que comecem o turno em alcance curto ou que vejam a criatura pela primeira vez na cena perdem 3d10 PM (Vontade CD 49 evita).</p><p class=\"cdr-ref\"><i>No sistema:</i> @UUID[Compendium.tormenta20.habilidades-de-criaturas.Item.8nFwKzbB32HSlNC5]{Insanidade da Tormenta}</p>",
           "unidentified": ""
         },
         "source": "Coração de Rubi — Horizonte de Sangue",

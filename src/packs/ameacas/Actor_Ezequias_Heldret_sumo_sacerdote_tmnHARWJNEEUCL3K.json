@@ -93,10 +93,10 @@
     },
     "attributes": {
       "nd": "20",
-      "cd": 51,
+      "cd": 53,
       "pv": {
-        "value": 900,
-        "max": 900,
+        "value": 1260,
+        "max": 1260,
         "temp": 0,
         "min": 0
       },
@@ -169,12 +169,12 @@
       "tipo": "mon",
       "raca": "Lefeu",
       "resistencias": "redução de dano 20, resistência a magia divina +5",
-      "ataquescac": "Coração de Rubi x2 +50 (1d8+35 mais os efeitos de um Coração da Tormenta por 1d4 rodadas).",
+      "ataquescac": "Coração de Rubi x2 +52 (1d8+37 mais os efeitos de um Coração da Tormenta por 1d4 rodadas).",
       "ataquesad": "",
       "equipamento": "Coração de Rubi.",
       "tesouro": "Dobro.",
       "biography": {
-        "value": "<p style=\"text-align:justify\">Epílogo. Em sua nova forma, Ezequias é o elo entre Arton e os lefeu: simetria perfeita e exótica que fascina, corpo em mutação constante. Amável e diplomático, fala com empolgação das maravilhas lefeu e de \"evoluir\" Arton. Sumo-sacerdote de Aharadak e regente de Ahar'kadhan. Só para mestres que queiram continuar a história; Ofício (engenhoqueiro) +36.</p>",
+        "value": "<p><b>Ficha para 6 personagens:</b> PV 1260 (livro: 900), +2 em testes e dano e CD 53 (livro: 51).</p><p style=\"text-align:justify\">Epílogo. Em sua nova forma, Ezequias é o elo entre Arton e os lefeu: simetria perfeita e exótica que fascina, corpo em mutação constante. Amável e diplomático, fala com empolgação das maravilhas lefeu e de \"evoluir\" Arton. Sumo-sacerdote de Aharadak e regente de Ahar'kadhan. Só para mestres que queiram continuar a história; Ofício (engenhoqueiro) +38.</p>",
         "public": ""
       },
       "origem": "",
@@ -424,7 +424,7 @@
       },
       "conh": {
         "treinado": false,
-        "outros": 8,
+        "outros": 10,
         "custom": false,
         "label": "",
         "atributo": "int",
@@ -444,7 +444,7 @@
       },
       "dipl": {
         "treinado": false,
-        "outros": 8,
+        "outros": 10,
         "custom": false,
         "label": "",
         "atributo": "car",
@@ -464,7 +464,7 @@
       },
       "fort": {
         "treinado": false,
-        "outros": 5,
+        "outros": 7,
         "custom": false,
         "label": "",
         "atributo": "con",
@@ -494,7 +494,7 @@
       },
       "inic": {
         "treinado": false,
-        "outros": 14,
+        "outros": 16,
         "custom": false,
         "label": "",
         "atributo": "des",
@@ -514,7 +514,7 @@
       },
       "intu": {
         "treinado": false,
-        "outros": 8,
+        "outros": 10,
         "custom": false,
         "label": "",
         "atributo": "sab",
@@ -554,7 +554,7 @@
       },
       "luta": {
         "treinado": false,
-        "outros": 35,
+        "outros": 37,
         "custom": false,
         "label": "",
         "atributo": "for",
@@ -564,7 +564,7 @@
       },
       "mist": {
         "treinado": false,
-        "outros": 8,
+        "outros": 10,
         "custom": false,
         "label": "",
         "atributo": "int",
@@ -584,7 +584,7 @@
       },
       "perc": {
         "treinado": false,
-        "outros": 11,
+        "outros": 13,
         "custom": false,
         "label": "",
         "atributo": "sab",
@@ -604,7 +604,7 @@
       },
       "pont": {
         "treinado": false,
-        "outros": 0,
+        "outros": 2,
         "custom": false,
         "label": "",
         "atributo": "des",
@@ -614,7 +614,7 @@
       },
       "refl": {
         "treinado": false,
-        "outros": 21,
+        "outros": 23,
         "custom": false,
         "label": "",
         "atributo": "des",
@@ -624,7 +624,7 @@
       },
       "reli": {
         "treinado": false,
-        "outros": 8,
+        "outros": 10,
         "custom": false,
         "label": "",
         "atributo": "sab",
@@ -644,7 +644,7 @@
       },
       "vont": {
         "treinado": false,
-        "outros": 16,
+        "outros": 18,
         "custom": false,
         "label": "",
         "atributo": "sab",
@@ -756,11 +756,12 @@
     "giriarpg-coracao-de-rubi": {
       "ato": "patamar4",
       "antigo": "patamar4-ameacas",
-      "assinatura": "47de1f0b",
+      "assinatura": "2fb3e39e",
       "assinaturas": [
         "73e9e94b",
         "da6f85d7",
-        "47de1f0b"
+        "47de1f0b",
+        "2fb3e39e"
       ]
     }
   },
@@ -822,7 +823,7 @@
             "type": "dano",
             "parts": [
               [
-                "1d8+35",
+                "1d8+37",
                 "perfuracao",
                 ""
               ],
@@ -1389,7 +1390,7 @@
             "type": "formula",
             "parts": [
               [
-                "1d20+36",
+                "1d20+38",
                 "",
                 ""
               ]
@@ -1438,7 +1439,7 @@
       "img": "icons/svg/eye.svg",
       "system": {
         "description": {
-          "value": "<p style=\"text-align:justify\">Vislumbrá-lo faz a criatura perder 3d12 PM e ficar fascinada (Von CD 51 evita e imuniza pela cena; falha por 10+: pasma por 1d4 rodadas).</p>",
+          "value": "<p style=\"text-align:justify\">Vislumbrá-lo faz a criatura perder 3d12 PM e ficar fascinada (Von CD 53 evita e imuniza pela cena; falha por 10+: pasma por 1d4 rodadas).</p>",
           "unidentified": ""
         },
         "source": "Coração de Rubi — Horizonte de Sangue",

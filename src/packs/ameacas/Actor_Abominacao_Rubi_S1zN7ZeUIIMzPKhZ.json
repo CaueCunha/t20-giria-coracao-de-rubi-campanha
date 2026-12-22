@@ -93,10 +93,10 @@
     },
     "attributes": {
       "nd": "8",
-      "cd": 26,
+      "cd": 28,
       "pv": {
-        "value": 322,
-        "max": 322,
+        "value": 451,
+        "max": 451,
         "temp": 0,
         "min": 0
       },
@@ -171,12 +171,12 @@
       "tipo": "con",
       "raca": "",
       "resistencias": "cura acelerada 10, fortificação 75%, imunidade a atordoamento e paralisia",
-      "ataquescac": "Duas garras +26 (1d6+12), pancada +26 (2d6+12 mais sangramento) e mordida +26 (1d8+12, x3, mais atordoamento).",
+      "ataquescac": "Duas garras +28 (1d6+14), pancada +28 (2d6+14 mais sangramento) e mordida +28 (1d8+14, x3, mais atordoamento).",
       "ataquesad": "",
       "equipamento": "",
       "tesouro": "Nenhum.",
       "biography": {
-        "value": "<p style=\"text-align:justify\">O último experimento de Tallaka: troll e construto fundidos com aço-rubi (Int —). Andar 4, área 7 (o cofre). Depois da luta: corpo de Tallaka, 2 pedaços de aço-rubi, 10 flechas de aço-rubi, machado anão certeiro e preciso de aço-rubi e tesouro de ND 8.</p>",
+        "value": "<p><b>Ficha para 6 personagens:</b> PV 451 (livro: 322), +2 em testes e dano e CD 28 (livro: 26).</p><p style=\"text-align:justify\">O último experimento de Tallaka: troll e construto fundidos com aço-rubi (Int —). Andar 4, área 7 (o cofre). Depois da luta: corpo de Tallaka, 2 pedaços de aço-rubi, 10 flechas de aço-rubi, machado anão certeiro e preciso de aço-rubi e tesouro de ND 8.</p>",
         "public": ""
       },
       "origem": "",
@@ -469,7 +469,7 @@
       },
       "fort": {
         "treinado": false,
-        "outros": 12,
+        "outros": 14,
         "custom": false,
         "label": "",
         "atributo": "con",
@@ -499,7 +499,7 @@
       },
       "inic": {
         "treinado": false,
-        "outros": 4,
+        "outros": 6,
         "custom": false,
         "label": "",
         "atributo": "des",
@@ -559,7 +559,7 @@
       },
       "luta": {
         "treinado": false,
-        "outros": 14,
+        "outros": 16,
         "custom": false,
         "label": "",
         "atributo": "for",
@@ -589,7 +589,7 @@
       },
       "perc": {
         "treinado": false,
-        "outros": 7,
+        "outros": 9,
         "custom": false,
         "label": "",
         "atributo": "sab",
@@ -609,7 +609,7 @@
       },
       "pont": {
         "treinado": false,
-        "outros": 0,
+        "outros": 2,
         "custom": false,
         "label": "",
         "atributo": "des",
@@ -619,7 +619,7 @@
       },
       "refl": {
         "treinado": false,
-        "outros": 4,
+        "outros": 6,
         "custom": false,
         "label": "",
         "atributo": "des",
@@ -649,7 +649,7 @@
       },
       "vont": {
         "treinado": false,
-        "outros": 10,
+        "outros": 12,
         "custom": false,
         "label": "",
         "atributo": "sab",
@@ -766,9 +766,10 @@
     "giriarpg-coracao-de-rubi": {
       "ato": "patamar1",
       "antigo": "patamar1-ameacas",
-      "assinatura": "64003d22",
+      "assinatura": "78a35bf0",
       "assinaturas": [
-        "64003d22"
+        "64003d22",
+        "78a35bf0"
       ]
     }
   },
@@ -830,7 +831,7 @@
             "type": "dano",
             "parts": [
               [
-                "1d6+12",
+                "1d6+14",
                 "corte",
                 ""
               ],
@@ -933,7 +934,7 @@
       "img": "systems/tormenta20/icons/poderes/ameacas/pancada.webp",
       "system": {
         "description": {
-          "value": "<p style=\"text-align:justify\">Ignora 15 de RD (automático). Sangrando (Fort CD 26 evita).</p><p class=\"cdr-ref\"><i>No sistema:</i> @UUID[Compendium.tormenta20.habilidades-de-criaturas.Item.K5G1Mz2Vykrmn5aB]{Pancada}</p>",
+          "value": "<p style=\"text-align:justify\">Ignora 15 de RD (automático). Sangrando (Fort CD 28 evita).</p><p class=\"cdr-ref\"><i>No sistema:</i> @UUID[Compendium.tormenta20.habilidades-de-criaturas.Item.K5G1Mz2Vykrmn5aB]{Pancada}</p>",
           "unidentified": ""
         },
         "source": "Coração de Rubi — O Segredo das Minas",
@@ -968,7 +969,7 @@
             "type": "dano",
             "parts": [
               [
-                "2d6+12",
+                "2d6+14",
                 "impacto",
                 ""
               ],
@@ -1215,7 +1216,7 @@
       "img": "systems/tormenta20/icons/poderes/ameacas/mordida.webp",
       "system": {
         "description": {
-          "value": "<p style=\"text-align:justify\">Atordoado por uma rodada (Fort CD 26 evita), uma vez por cena por criatura.</p><p class=\"cdr-ref\"><i>No sistema:</i> @UUID[Compendium.tormenta20.habilidades-de-criaturas.Item.D0wp4XltbdzsgGEW]{Mordida}</p>",
+          "value": "<p style=\"text-align:justify\">Atordoado por uma rodada (Fort CD 28 evita), uma vez por cena por criatura.</p><p class=\"cdr-ref\"><i>No sistema:</i> @UUID[Compendium.tormenta20.habilidades-de-criaturas.Item.D0wp4XltbdzsgGEW]{Mordida}</p>",
           "unidentified": ""
         },
         "source": "Coração de Rubi — O Segredo das Minas",
@@ -1250,7 +1251,7 @@
             "type": "dano",
             "parts": [
               [
-                "1d8+12",
+                "1d8+14",
                 "perfuracao",
                 ""
               ],
@@ -1422,7 +1423,7 @@
       "img": "systems/tormenta20/icons/poderes/ameacas/dilacerar.webp",
       "system": {
         "description": {
-          "value": "<p style=\"text-align:justify\">Se a abominação rubi acerta os dois ataques de garra em uma mesma criatura na mesma rodada, causa mais 2d6+12 pontos de dano.<br><b>Automação:</b> clique quando as duas garras acertarem o mesmo alvo.</p><p class=\"cdr-ref\"><i>No sistema:</i> @UUID[Compendium.tormenta20.habilidades-de-criaturas.Item.UfiSxW66wQpnTlis]{Dilacerar}</p>",
+          "value": "<p style=\"text-align:justify\">Se a abominação rubi acerta os dois ataques de garra em uma mesma criatura na mesma rodada, causa mais 2d6+14 pontos de dano.<br><b>Automação:</b> clique quando as duas garras acertarem o mesmo alvo.</p><p class=\"cdr-ref\"><i>No sistema:</i> @UUID[Compendium.tormenta20.habilidades-de-criaturas.Item.UfiSxW66wQpnTlis]{Dilacerar}</p>",
           "unidentified": ""
         },
         "source": "Coração de Rubi — O Segredo das Minas",
@@ -1454,7 +1455,7 @@
             "type": "dano",
             "parts": [
               [
-                "2d6+12",
+                "2d6+14",
                 "corte",
                 ""
               ]
@@ -1503,7 +1504,7 @@
       "img": "systems/tormenta20/icons/poderes/ameacas/mordida.webp",
       "system": {
         "description": {
-          "value": "<p style=\"text-align:justify\">Uma criatura atingida pela mordida da abominação fica atordoada por uma rodada (Fort CD 26 evita). Uma mesma criatura só pode ser atordoada por esta habilidade uma vez por cena.<br><b>Automação:</b> aplique \"Atordoado (1 rodada)\" pelo cartão da mordida.</p>",
+          "value": "<p style=\"text-align:justify\">Uma criatura atingida pela mordida da abominação fica atordoada por uma rodada (Fort CD 28 evita). Uma mesma criatura só pode ser atordoada por esta habilidade uma vez por cena.<br><b>Automação:</b> aplique \"Atordoado (1 rodada)\" pelo cartão da mordida.</p>",
           "unidentified": ""
         },
         "source": "Coração de Rubi — O Segredo das Minas",
@@ -1569,7 +1570,7 @@
       "img": "systems/tormenta20/icons/poderes/ameacas/dilacerar.webp",
       "system": {
         "description": {
-          "value": "<p style=\"text-align:justify\">As pancadas da abominação ignoram 15 pontos de redução de dano. Além disso, uma criatura atingida pela pancada fica sangrando (Fort CD 26 evita).<br><b>Automação:</b> a RD é ignorada sozinha; aplique \"Sangrando\" pelo cartão.</p>",
+          "value": "<p style=\"text-align:justify\">As pancadas da abominação ignoram 15 pontos de redução de dano. Além disso, uma criatura atingida pela pancada fica sangrando (Fort CD 28 evita).<br><b>Automação:</b> a RD é ignorada sozinha; aplique \"Sangrando\" pelo cartão.</p>",
           "unidentified": ""
         },
         "source": "Coração de Rubi — O Segredo das Minas",
