@@ -422,7 +422,7 @@
 
 ## Campanha (ferramentas do mestre e artefatos dos jogadores)
 
-- Poderes: 1 documento(s)
+- Poderes: 7 documento(s)
 - Macros: 9 documento(s)
 
 ### Ligações com o sistema e o Giria T20 (0)
@@ -436,7 +436,7 @@
 ## Compêndios
 
 - `ameacas` (Ameaças e NPCs): 105 documento(s), 22 pasta(s)
-- `poderes` (Poderes): 12 documento(s), 12 pasta(s)
+- `poderes` (Poderes): 18 documento(s), 12 pasta(s)
 - `itens` (Itens): 56 documento(s), 10 pasta(s)
 - `diarios` (Diários): 22 documento(s), 10 pasta(s)
 - `tabelas` (Tabelas): 4 documento(s), 7 pasta(s)

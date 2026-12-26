@@ -4,7 +4,7 @@ Este é o conteúdo da campanha **Coração de Rubi** (Tormenta20) num módulo d
 
 | Compêndio | Patamar 1 · Iniciante | Patamar 2 · Veterano | Patamar 3 · Campeão | Patamar 4 · Lenda | Campanha |
 |---|---|---|---|---|---|
-| **Ameaças e NPCs**, **Poderes**, **Itens**, **Diários**, **Tabelas**, **Macros** | A1 · Forja de Heróis, A2 · O Segredo das Minas | A3 · Blefe Fatal, A4 · Caravana Cartesiana | A5 · Mentes Malignas | A6 · Horizonte de Sangue | ferramentas do mestre e o Dado de Aniversário |
+| **Ameaças e NPCs**, **Poderes**, **Itens**, **Diários**, **Tabelas**, **Macros** | A1 · Forja de Heróis, A2 · O Segredo das Minas | A3 · Blefe Fatal, A4 · Caravana Cartesiana | A5 · Mentes Malignas | A6 · Horizonte de Sangue | ferramentas do mestre, o Dado de Aniversário e as Promessas do Shimba |
 
 É um módulo da família **Giria**: o que já existe no [Giria T20](https://github.com/CaueCunha/giria-t20) não é duplicado aqui (veja [Ligação com o sistema e o Giria T20](#ligação-com-o-sistema-e-o-giria-t20)). A contagem de cada compêndio está em [`build/relatorio.md`](build/relatorio.md).
 
@@ -90,9 +90,9 @@ Usam o cartão: A1 · O Julgamento, A3 · Partida de Wyrt (turno e Bebida Amarga
 
 ### O que fica aqui e o que fica no Giria T20
 
-Este módulo ajuda o **mestre** a rodar a campanha e traz os **artefatos da campanha** que os jogadores usam (parceiros K e Lonien, itens de aço-rubi, o poder Dado de Aniversário). Regras gerais de personagem (poderes, magias e itens dos livros) ficam no **Giria T20**, a base dos jogadores em todas as campanhas. Por isso Armas da Destruição, Caminhos do Arcanista, Devoto de Nimb e Missa: Elevação do Espírito não estão aqui.
+Este módulo ajuda o **mestre** a rodar a campanha e traz os **artefatos da campanha** que os jogadores usam (parceiros K e Lonien, itens de aço-rubi, os poderes Dado de Aniversário e Promessas do funeral do Shimba). Regras gerais de personagem (poderes, magias e itens dos livros) ficam no **Giria T20**, a base dos jogadores em todas as campanhas. Por isso Armas da Destruição, Caminhos do Arcanista, Devoto de Nimb e Missa: Elevação do Espírito não estão aqui.
 
-A pasta **Campanha** traz o poder **Dado de Aniversário** com a macro **PJ · Dado de Aniversário — Rolar novamente** e as ferramentas do mestre: **CdR · Teste estendido**, **CdR · Aço-rubi (aplicar ou remover)**, **CdR · Corrigir aprimoramentos antigos**, **CdR · Corrigir condições (T20 1.6.5)** e **CdR · Diagnóstico de condições**.
+A pasta **Campanha** traz o poder **Dado de Aniversário** com a macro **PJ · Dado de Aniversário — Rolar novamente**, os seis poderes **Promessa de ...** (as promessas dos personagens no funeral do Shimba, ainda sem bônus) e as ferramentas do mestre: **CdR · Teste estendido**, **CdR · Aço-rubi (aplicar ou remover)**, **CdR · Corrigir aprimoramentos antigos**, **CdR · Corrigir condições (T20 1.6.5)** e **CdR · Diagnóstico de condições**.
 
 ### Ligação com o sistema e o Giria T20
 

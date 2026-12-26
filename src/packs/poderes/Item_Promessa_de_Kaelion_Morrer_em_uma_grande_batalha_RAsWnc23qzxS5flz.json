@@ -1,0 +1,79 @@
+{
+  "name": "Promessa de Kaelion: Morrer em uma grande batalha",
+  "type": "poder",
+  "img": "icons/weapons/swords/greatsword-guard-gold-worn.webp",
+  "folder": "gTeFpWRIClm5tB7J",
+  "flags": {
+    "world": {
+      "cdr": "pjs",
+      "cdrRole": "promessaKaelion"
+    },
+    "giriarpg-coracao-de-rubi": {
+      "ato": "campanha",
+      "antigo": "campanha-itens",
+      "assinatura": "5af52015",
+      "assinaturas": [
+        "5af52015"
+      ]
+    }
+  },
+  "system": {
+    "description": {
+      "value": "<p><em>Promessa feita por Kaelion no funeral de Sir Shimba Lionhart.</em></p>\n<p><strong>Morrer em uma grande batalha.</strong></p>",
+      "unidentified": ""
+    },
+    "source": "Poder customizado — mesa Coração de Rubi",
+    "tipo": "geral",
+    "subtipo": "Customizado",
+    "ativacao": {
+      "execucao": "passive",
+      "custo": 0,
+      "qtd": "",
+      "condicao": "",
+      "special": ""
+    },
+    "duracao": {
+      "value": 0,
+      "units": "perm",
+      "special": ""
+    },
+    "alcance": "self",
+    "rolls": [],
+    "origin": "",
+    "tags": [],
+    "rolltags": [],
+    "automationtags": [],
+    "chatFlavor": "",
+    "chatGif": "",
+    "range": {
+      "units": "",
+      "value": 0
+    },
+    "area": "",
+    "efeito": "",
+    "resistencia": {
+      "txt": "",
+      "pericia": "",
+      "atributo": "",
+      "bonus": 0
+    }
+  },
+  "_id": "RAsWnc23qzxS5flz",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14.366",
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.4",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "effects": [],
+  "_key": "!items!RAsWnc23qzxS5flz"
+}

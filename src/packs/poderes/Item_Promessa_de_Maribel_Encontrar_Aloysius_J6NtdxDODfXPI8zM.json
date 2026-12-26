@@ -1,0 +1,79 @@
+{
+  "name": "Promessa de Maribel: Encontrar Aloysius",
+  "type": "poder",
+  "img": "icons/sundries/lights/lantern-iron-yellow.webp",
+  "folder": "gTeFpWRIClm5tB7J",
+  "flags": {
+    "world": {
+      "cdr": "pjs",
+      "cdrRole": "promessaMaribel"
+    },
+    "giriarpg-coracao-de-rubi": {
+      "ato": "campanha",
+      "antigo": "campanha-itens",
+      "assinatura": "ce94f457",
+      "assinaturas": [
+        "ce94f457"
+      ]
+    }
+  },
+  "system": {
+    "description": {
+      "value": "<p><em>Promessa feita por Maribel no funeral de Sir Shimba Lionhart.</em></p>\n<p><strong>Encontrar Aloysius.</strong></p>",
+      "unidentified": ""
+    },
+    "source": "Poder customizado — mesa Coração de Rubi",
+    "tipo": "geral",
+    "subtipo": "Customizado",
+    "ativacao": {
+      "execucao": "passive",
+      "custo": 0,
+      "qtd": "",
+      "condicao": "",
+      "special": ""
+    },
+    "duracao": {
+      "value": 0,
+      "units": "perm",
+      "special": ""
+    },
+    "alcance": "self",
+    "rolls": [],
+    "origin": "",
+    "tags": [],
+    "rolltags": [],
+    "automationtags": [],
+    "chatFlavor": "",
+    "chatGif": "",
+    "range": {
+      "units": "",
+      "value": 0
+    },
+    "area": "",
+    "efeito": "",
+    "resistencia": {
+      "txt": "",
+      "pericia": "",
+      "atributo": "",
+      "bonus": 0
+    }
+  },
+  "_id": "J6NtdxDODfXPI8zM",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14.366",
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.4",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "effects": [],
+  "_key": "!items!J6NtdxDODfXPI8zM"
+}

@@ -39,7 +39,7 @@ export const ATOS = [
 		id: "campanha",
 		rotulo: "Campanha (ferramentas do mestre e artefatos dos jogadores)",
 		cor: "#6b5a2f",
-		geradores: ["pjs-dado-de-aniversario"],
+		geradores: ["pjs-dado-de-aniversario", "pjs-promessas-do-shimba"],
 		/** Macros avulsas: o arquivo inteiro (ou o comando) vira o comando da macro. */
 		macros: [
 			{ comando: '// Puxa do compêndio para o mundo só as aventuras escolhidas (nada é substituído).\ngame.modules.get("giriarpg-coracao-de-rubi")?.api?.abrirPuxar();', nome: "CdR · Puxar do compêndio", img: "icons/svg/download.svg", role: "importador" },
